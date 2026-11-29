@@ -1703,7 +1703,130 @@
     "image": "./assets/img/instructor-profile/podcast6.png",
 "audio": "./assets/audio/podcast-sample.mp3"  }
 ]
-  
+  ,"reviewsTeacher1": [
+  {
+    "id": 1,
+    "instructorId": 1,
+    "name": "Emily Carter",
+    "date": "Nov 10, 2026",
+    "rating": 5,
+    "comment": "John explains difficult texts in a way that finally makes sense. His essay feedback improved my grades within a month."
+  },
+  {
+    "id": 2,
+    "instructorId": 1,
+    "name": "Daniel Moore",
+    "date": "Nov 3, 2026",
+    "rating": 5,
+    "comment": "Clear, organized and always encouraging. The notes he shares after each class are a lifesaver before exams."
+  },
+  {
+    "id": 3,
+    "instructorId": 1,
+    "name": "Sophie Bennett",
+    "date": "Oct 27, 2026",
+    "rating": 4,
+    "comment": "Great discussions and a lot of useful reading. I would love a few more practice assignments."
+  },
+  {
+    "id": 4,
+    "instructorId": 1,
+    "name": "Liam Walker",
+    "date": "Oct 19, 2026",
+    "rating": 5,
+    "comment": "The podcast episodes and the course together gave me a much deeper understanding of Victorian novels."
+  },
+  {
+    "id": 5,
+    "instructorId": 1,
+    "name": "Olivia Hughes",
+    "date": "Oct 12, 2026",
+    "rating": 4,
+    "comment": "Friendly and patient. The pace is sometimes fast, but the recordings make it easy to catch up."
+  },
+  {
+    "id": 6,
+    "instructorId": 1,
+    "name": "Noah Turner",
+    "date": "Oct 4, 2026",
+    "rating": 5,
+    "comment": "One of the best teachers I have had. He connects classic literature to real life and keeps every class interesting."
+  }
+],
+"coursesTeacher1": [
+  {
+    "id": 1,
+    "instructorId": 1,
+    "title": "Introduction to Literary Analysis",
+    "description": "Learn how to read closely, find themes and support your ideas with evidence.",
+    "level": "Beginner",
+    "lessons": 18,
+    "hours": 9,
+    "students": 420,
+    "rating": 4.9,
+    "price": 49
+  },
+  {
+    "id": 2,
+    "instructorId": 1,
+    "title": "Victorian Novels in Depth",
+    "description": "Dickens, the Brontës and Eliot: class, society and the art of the serial novel.",
+    "level": "Intermediate",
+    "lessons": 24,
+    "hours": 14,
+    "students": 310,
+    "rating": 4.8,
+    "price": 69
+  },
+  {
+    "id": 3,
+    "instructorId": 1,
+    "title": "Romantic Poetry Workshop",
+    "description": "Read and discuss Wordsworth, Keats and Shelley, then write your own responses.",
+    "level": "Intermediate",
+    "lessons": 16,
+    "hours": 8,
+    "students": 275,
+    "rating": 4.9,
+    "price": 59
+  },
+  {
+    "id": 4,
+    "instructorId": 1,
+    "title": "Academic Essay Writing",
+    "description": "From thesis to conclusion: a clear method for strong literary essays.",
+    "level": "Beginner",
+    "lessons": 12,
+    "hours": 6,
+    "students": 530,
+    "rating": 4.7,
+    "price": 39
+  },
+  {
+    "id": 5,
+    "instructorId": 1,
+    "title": "Modern Drama and Performance",
+    "description": "Analyze scripts, stage directions and how plays change when they are performed.",
+    "level": "Advanced",
+    "lessons": 20,
+    "hours": 12,
+    "students": 190,
+    "rating": 4.8,
+    "price": 79
+  },
+  {
+    "id": 6,
+    "instructorId": 1,
+    "title": "Critical Theory for Beginners",
+    "description": "A friendly introduction to the main ways scholars interpret literature.",
+    "level": "Advanced",
+    "lessons": 22,
+    "hours": 13,
+    "students": 160,
+    "rating": 4.6,
+    "price": 89
+  }
+]
 }
 
  

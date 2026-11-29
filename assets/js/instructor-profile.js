@@ -329,3 +329,92 @@ xml2.onerror=()=>{
     
 }
 xml2.send(null)
+
+
+// start section review
+let reviewsBox=document.querySelector(".reviews-teacher1")
+
+let xml3=new XMLHttpRequest()
+xml3.open("get","http://localhost:3000/reviewsTeacher1")
+xml3.responseType="json"
+xml3.onload=()=>{
+xml3.response.forEach((elem)=>{
+reviewsBox.innerHTML += `
+    <div class="flex w-full sm:w-[48%] xl:w-[30%]">
+        <div class="flex w-full flex-col gap-3 rounded-xl bg-white p-4 shadow-[0_0_10px_rgba(0,0,0,0.15)] md:gap-4 xl:p-5">
+
+            <div class="flex items-center gap-3">
+                <div class="flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-[#49BBBD33] text-lg font-bold text-[#49BBBD]">
+                    ${elem.name.charAt(0)}
+                </div>
+                <div class="flex flex-col">
+                    <h3 class="text-base font-semibold text-slate-900">${elem.name}</h3>
+                    <span class="text-xs text-gray-500">${elem.date}</span>
+                </div>
+            </div>
+
+            <div class="text-sm text-yellow-400">
+                ${'<i class="fa-solid fa-star"></i>'.repeat(elem.rating)}${'<i class="fa-regular fa-star"></i>'.repeat(5 - elem.rating)}
+            </div>
+
+            <p class="text-sm leading-6 text-gray-600 md:text-base">${elem.comment}</p>
+        </div>
+    </div>
+`
+})
+}
+xml3.onerror=()=>{
+    console.log("error");
+    
+}
+xml3.send(null)
+
+
+// strt section course
+let coursesBox=document.querySelector(".courses-teacher1")
+
+let xml4=new XMLHttpRequest()
+xml4.open("get","http://localhost:3000/coursesTeacher1")
+xml4.responseType="json"
+xml4.onload=()=>{
+xml4.response.forEach((elem)=>{
+coursesBox.innerHTML += `
+    <div class="flex w-full sm:w-[48%] xl:w-[30%]">
+        <div class="flex w-full flex-col overflow-hidden rounded-xl bg-white shadow-[0_0_10px_rgba(0,0,0,0.15)]">
+
+            <div class="flex h-28 items-center justify-center bg-[#49BBBD33] md:h-32">
+                <i class="fa-solid fa-graduation-cap text-4xl text-[#49BBBD] md:text-5xl"></i>
+            </div>
+
+            <div class="flex flex-1 flex-col gap-3 p-4 xl:p-5">
+                <div class="flex items-center justify-between text-xs md:text-sm">
+                    <span class="rounded-full bg-[#49BBBD33] px-3 py-0.5 font-medium text-[#49BBBD]">${elem.level}</span>
+                    <span class="text-gray-600"><i class="fa-solid fa-star mr-1 text-yellow-400"></i>${elem.rating}</span>
+                </div>
+
+                <h3 class="text-base font-semibold text-slate-900 md:text-lg">${elem.title}</h3>
+                <p class="line-clamp-2 text-sm text-gray-600">${elem.description}</p>
+
+                <div class="flex flex-wrap gap-x-4 gap-y-1 text-xs text-gray-500 md:text-sm">
+                    <span><i class="fa-regular fa-circle-play mr-1"></i>${elem.lessons} lessons</span>
+                    <span><i class="fa-regular fa-clock mr-1"></i>${elem.hours} hours</span>
+                    <span><i class="fa-solid fa-user-group mr-1"></i>${elem.students}</span>
+                </div>
+
+                <div class="mt-auto flex items-center justify-between gap-3 pt-2">
+                    <span class="text-xl font-bold text-[#49BBBD] md:text-2xl">${elem.price}$</span>
+                    <a href="course-detail.html?id=${elem.id}"
+                        class="rounded-md border border-[#49BBBD] px-4 py-2 text-sm font-medium text-[#49BBBD] transition hover:bg-[#49BBBD] hover:text-white md:text-base">
+                        View Course
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+`})
+}
+xml4.onerror=()=>{
+    console.log("error");
+    
+}
+xml4.send(null)
