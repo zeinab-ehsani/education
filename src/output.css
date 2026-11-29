@@ -6,6 +6,8 @@
     --font-sans: "Poppins", "Estedad", sans-serif;
     --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono",
       "Courier New", monospace;
+    --color-red-600: oklch(57.7% 0.245 27.325);
+    --color-sky-600: oklch(58.8% 0.158 241.966);
     --color-slate-900: oklch(20.8% 0.042 265.755);
     --color-gray-100: oklch(96.7% 0.003 264.542);
     --color-gray-200: oklch(92.8% 0.006 264.531);
@@ -3521,6 +3523,12 @@
   }
   .text-gray-700 {
     color: var(--color-gray-700);
+  }
+  .text-red-600 {
+    color: var(--color-red-600);
+  }
+  .text-sky-600 {
+    color: var(--color-sky-600);
   }
   .text-slate-900 {
     color: var(--color-slate-900);
