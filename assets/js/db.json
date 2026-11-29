@@ -1466,6 +1466,180 @@
   "image": "./assets/img/instructor-profile/book18.jpg",
   "price": 24
 }
+],
+"notesTeacher1": [
+  {
+    "id": 1,
+    "instructorId": 1,
+    "title": "Key Themes in Literature: Semester 1",
+    "type": "Summary",
+    "pages": 15,
+    "format": "PDF",
+    "file": "./assets/files/key-themes.pdf"
+  },
+  {
+    "id": 2,
+    "instructorId": 1,
+    "title": "Character Analysis Deep Dive: Great Expectations",
+    "type": "Study Guide",
+    "pages": 28,
+    "format": "PDF",
+    "file": "./assets/files/character-analysis.pdf"
+  },
+  {
+    "id": 3,
+    "instructorId": 1,
+    "title": "Literary Devices Cheat Sheet",
+    "type": "Reference",
+    "pages": 4,
+    "format": "PDF",
+    "file": "./assets/files/literary-devices.pdf"
+  },
+  {
+    "id": 4,
+    "instructorId": 1,
+    "title": "Romanticism vs. Victorian Age: Comparison",
+    "type": "Summary",
+    "pages": 12,
+    "format": "PDF",
+    "file": "./assets/files/romanticism-victorian.pdf"
+  },
+  {
+    "id": 5,
+    "instructorId": 1,
+    "title": "Plot Structure & Narrative Arcs: Analysis",
+    "type": "Study Guide",
+    "pages": 19,
+    "format": "PDF",
+    "file": "./assets/files/plot-structure.pdf"
+  },
+  {
+    "id": 6,
+    "instructorId": 1,
+    "title": "Key Quotations: Modern American Fiction",
+    "type": "Reference",
+    "pages": 6,
+    "format": "PDF",
+    "file": "./assets/files/key-quotations.pdf"
+  }
+],
+"projectsTeacher1": [
+  {
+    "id": 1,
+    "instructorId": 1,
+    "title": "Modernist Poetry Anthology",
+    "description": "A collaborative digital collection of early 20th-century poetry and analysis.",
+    "category": "Literature Research",
+    "tags": ["Research", "Group Project", "Intermediate"],
+    "image": "./assets/img/instructor-profile/1.jpg"
+  },
+  {
+    "id": 2,
+    "instructorId": 1,
+    "title": "Victorian Era Digital Archive",
+    "description": "A curated digital repository of Victorian literature, culture, and societal history.",
+    "category": "Literature Research",
+    "tags": ["Research", "Archive", "Advanced"],
+    "image": "./assets/img/instructor-profile/pro4.png"
+  },
+  {
+    "id": 3,
+    "instructorId": 1,
+    "title": "Interactive Character Map",
+    "description": "A visual, interactive tool tracing character relationships in complex novels.",
+    "category": "Case Studies",
+    "tags": ["Creative", "Individual", "Beginner"],
+    "image": "./assets/img/instructor-profile/2pro.jpg"
+  },
+  {
+    "id": 4,
+    "instructorId": 1,
+    "title": "Comparative Literature Essay",
+    "description": "A deep dive comparing thematic elements between classic and modern literature.",
+    "category": "Literature Research",
+    "tags": ["Writing", "Analysis", "Advanced"],
+    "image": "./assets/img/instructor-profile/pro3.jpg"
+  },
+  {
+    "id": 5,
+    "instructorId": 1,
+    "title": "Drama Script Adaptation",
+    "description": "Transforming classic literary narratives into engaging stage and screenplays.",
+    "category": "Creative Writing",
+    "tags": ["Creative", "Group Project", "Intermediate"],
+    "image": "./assets/img/instructor-profile/pro5.png"
+  },
+  {
+    "id": 6,
+    "instructorId": 1,
+    "title": "Literary Criticism Portfolio",
+    "description": "A comprehensive collection of academic essays and critical interpretations.",
+    "category": "Capstone",
+    "tags": ["Research", "Individual", "Advanced"],
+    "image": "./assets/img/instructor-profile/pro6.png"
+  }
+],
+"notesTeacher1": [
+  {
+    "id": 1,
+    "instructorId": 1,
+    "title": "Key Themes in Literature: Semester 1",
+    "type": "Summary",
+    "category": "Literature 101",
+    "pages": 15,
+    "format": "PDF",
+    "file": "./assets/files/key-themes.pdf"
+  },
+  {
+    "id": 2,
+    "instructorId": 1,
+    "title": "Character Analysis Deep Dive: Great Expectations",
+    "type": "Study Guide",
+    "category": "Advanced Lit",
+    "pages": 28,
+    "format": "PDF",
+    "file": "./assets/files/character-analysis.pdf"
+  },
+  {
+    "id": 3,
+    "instructorId": 1,
+    "title": "Literary Devices Cheat Sheet",
+    "type": "Reference",
+    "category": "Cheat Sheets",
+    "pages": 4,
+    "format": "PDF",
+    "file": "./assets/files/literary-devices.pdf"
+  },
+  {
+    "id": 4,
+    "instructorId": 1,
+    "title": "Romanticism vs. Victorian Age: Comparison",
+    "type": "Summary",
+    "category": "Summary Sheets",
+    "pages": 12,
+    "format": "PDF",
+    "file": "./assets/files/romanticism-victorian.pdf"
+  },
+  {
+    "id": 5,
+    "instructorId": 1,
+    "title": "Plot Structure & Narrative Arcs: Analysis",
+    "type": "Study Guide",
+    "category": "Advanced Lit",
+    "pages": 19,
+    "format": "PDF",
+    "file": "./assets/files/plot-structure.pdf"
+  },
+  {
+    "id": 6,
+    "instructorId": 1,
+    "title": "Key Quotations: Modern American Fiction",
+    "type": "Reference",
+    "category": "Cheat Sheets",
+    "pages": 6,
+    "format": "PDF",
+    "file": "./assets/files/key-quotations.pdf"
+  }
 ]
   
 }
