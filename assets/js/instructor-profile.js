@@ -216,7 +216,7 @@ projectsBox.innerHTML+=`
                 class="aspect-[16/10] w-full rounded-lg object-cover transition-all duration-500 ease-out hover:scale-105">
 
             <div class="flex flex-col gap-1">
-                <h3 class="text-base font-bold text-slate-900 md:text-lg">${elem.title}</h3>
+                <h3 class="text-base font-bold text-slate-900 dark:text-[#f5f5f5] md:text-lg">${elem.title}</h3>
                 <p class="line-clamp-3 text-sm text-gray-600">${elem.description}</p>
             </div>
 
@@ -263,7 +263,7 @@ notesBox.innerHTML += `
 
             <div class="flex items-start gap-2">
  ${noteIcons[elem.type]}
-                 <h3 class="text-base font-semibold text-slate-900 md:text-lg">${elem.title}</h3>
+                 <h3 class="text-base font-semibold text-slate-900 dark:text-[#f5f5f5] md:text-lg">${elem.title}</h3>
             </div>
 
             <div class="flex flex-col gap-1 text-sm text-gray-600 md:text-base">
@@ -286,3 +286,46 @@ xml1.onerror=()=>{
     
 }
 xml1.send(null)
+
+// start section padcast
+
+let podcastsBox=document.querySelector(".podcasts-teacher1")
+ let xml2=new XMLHttpRequest()
+
+xml2.open("get","http://localhost:3000/podcastsTeacher1")
+xml2.responseType="json"
+xml2.onload=()=>{
+xml2.response.forEach((elem)=>{
+podcastsBox.innerHTML += `
+    <div class="flex w-full xl:w-[48%]">
+        <div class="flex w-full flex-col gap-4 rounded-xl bg-white dark:bg-[#0A0A0A]  p-3 shadow-[0_0_10px_rgba(0,0,0,0.15)] sm:flex-row md:p-4">
+
+         <div class="flex aspect-square w-full shrink-0 items-center justify-center rounded-lg bg-[#49BBBD33] sm:w-36 md:w-40">
+    <i class="fa-solid fa-podcast text-5xl text-[#49BBBD] md:text-6xl"></i>
+</div>
+            <div class="flex flex-1 flex-col gap-2">
+                <div class="flex items-center justify-between gap-2 text-xs md:text-sm">
+                    <span class="rounded-full bg-[#49BBBD33] px-3 py-0.5 font-medium text-[#49BBBD]">EP ${elem.episode}</span>
+                    <span class="text-gray-500">${elem.date}</span>
+                </div>
+
+                <h3 class="text-base font-semibold text-slate-900 dark:text-[#f5f5f5] md:text-lg">${elem.title}</h3>
+                <p class="line-clamp-2 text-sm text-gray-600">${elem.description}</p>
+
+                <div class="mt-auto flex items-center justify-between pt-2">
+                    <span class="text-sm text-gray-500"><i class="fa-regular fa-clock mr-1"></i>${elem.duration}</span>
+                   <a href="${elem.audio}" download
+    class="flex h-10 w-10 items-center justify-center rounded-full bg-[#49BBBD] text-white transition hover:opacity-80 md:h-11 md:w-11">
+    <i class="fa-solid fa-download"></i>
+</a>
+                </div>
+            </div>
+        </div>
+    </div>
+`})
+}
+xml2.onerror=()=>{
+    console.log("error");
+    
+}
+xml2.send(null)

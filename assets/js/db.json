@@ -1640,6 +1640,68 @@
     "format": "PDF",
     "file": "./assets/files/key-quotations.pdf"
   }
+],
+"podcastsTeacher1": [
+  {
+    "id": 1,
+    "instructorId": 1,
+    "title": "Why We Still Read Dickens",
+    "episode": 12,
+    "duration": "32 min",
+    "date": "Nov 12, 2026",
+    "description": "How Victorian novels still shape the way we think about class, ambition and growing up.",
+    "image": "./assets/img/instructor-profile/podcast1.png",
+"audio": "./assets/audio/podcast-sample.mp3"  },
+  {
+    "id": 2,
+    "instructorId": 1,
+    "title": "Poetry in the Age of Social Media",
+    "episode": 11,
+    "duration": "27 min",
+    "date": "Nov 5, 2026",
+    "description": "Does short-form writing make poetry better, worse or simply different?",
+    "image": "./assets/img/instructor-profile/podcast2.png",
+"audio": "./assets/audio/podcast-sample.mp3"  },
+  {
+    "id": 3,
+    "instructorId": 1,
+    "title": "How to Write a Strong Literary Essay",
+    "episode": 10,
+    "duration": "41 min",
+    "date": "Oct 29, 2026",
+    "description": "From thesis statement to final paragraph: a step-by-step approach for students.",
+    "image": "./assets/img/instructor-profile/podcast3.png",
+"audio": "./assets/audio/podcast-sample.mp3"  },
+  {
+    "id": 4,
+    "instructorId": 1,
+    "title": "The Unreliable Narrator Explained",
+    "episode": 9,
+    "duration": "35 min",
+    "date": "Oct 22, 2026",
+    "description": "What happens when the storyteller cannot be trusted, and why writers love it.",
+    "image": "./assets/img/instructor-profile/podcast4.png",
+"audio": "./assets/audio/podcast-sample.mp3"  },
+  {
+    "id": 5,
+    "instructorId": 1,
+    "title": "Romantic Poets and the Power of Nature",
+    "episode": 8,
+    "duration": "29 min",
+    "date": "Oct 15, 2026",
+    "description": "Wordsworth, Keats and Shelley on imagination, emotion and the natural world.",
+    "image": "./assets/img/instructor-profile/podcast5.png",
+"audio": "./assets/audio/podcast-sample.mp3"  },
+  {
+    "id": 6,
+    "instructorId": 1,
+    "title": "Studying Smarter: Notes for Literature Exams",
+    "episode": 7,
+    "duration": "38 min",
+    "date": "Oct 8, 2026",
+    "description": "Practical ways to organize notes, quotations and themes before an exam.",
+    "image": "./assets/img/instructor-profile/podcast6.png",
+"audio": "./assets/audio/podcast-sample.mp3"  }
 ]
   
 }
