@@ -259,7 +259,7 @@ xml1.onload=()=>{
 xml1.response.forEach((elem)=>{
 notesBox.innerHTML += `
     <div class="flex w-full sm:w-[48%] xl:w-[30%]">
-        <div class="flex w-full flex-col gap-3 rounded-xl bg-white p-4 shadow-[0_0_10px_rgba(0,0,0,0.15)] md:gap-4 xl:p-5">
+        <div class="flex w-full flex-col gap-3 rounded-xl bg-white dark:bg-[#0A0A0A] p-4 shadow-[0_0_10px_rgba(0,0,0,0.15)] md:gap-4 xl:p-5">
 
             <div class="flex items-start gap-2">
  ${noteIcons[elem.type]}
@@ -341,14 +341,14 @@ xml3.onload=()=>{
 xml3.response.forEach((elem)=>{
 reviewsBox.innerHTML += `
     <div class="flex w-full sm:w-[48%] xl:w-[30%]">
-        <div class="flex w-full flex-col gap-3 rounded-xl bg-white p-4 shadow-[0_0_10px_rgba(0,0,0,0.15)] md:gap-4 xl:p-5">
+        <div class="flex w-full flex-col gap-3 rounded-xl bg-white dark:bg-[#0A0A0A] p-4 shadow-[0_0_10px_rgba(0,0,0,0.15)] md:gap-4 xl:p-5">
 
             <div class="flex items-center gap-3">
                 <div class="flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-[#49BBBD33] text-lg font-bold text-[#49BBBD]">
                     ${elem.name.charAt(0)}
                 </div>
                 <div class="flex flex-col">
-                    <h3 class="text-base font-semibold text-slate-900">${elem.name}</h3>
+                    <h3 class="text-base font-semibold text-slate-900 dark:text-[#f5f5f5]">${elem.name}</h3>
                     <span class="text-xs text-gray-500">${elem.date}</span>
                 </div>
             </div>
@@ -370,7 +370,7 @@ xml3.onerror=()=>{
 xml3.send(null)
 
 
-// strt section course
+// start section course
 let coursesBox=document.querySelector(".courses-teacher1")
 
 let xml4=new XMLHttpRequest()
@@ -380,7 +380,7 @@ xml4.onload=()=>{
 xml4.response.forEach((elem)=>{
 coursesBox.innerHTML += `
     <div class="flex w-full sm:w-[48%] xl:w-[30%]">
-        <div class="flex w-full flex-col overflow-hidden rounded-xl bg-white shadow-[0_0_10px_rgba(0,0,0,0.15)]">
+        <div class="flex w-full flex-col overflow-hidden rounded-xl bg-white dark:bg-[#0A0A0A] shadow-[0_0_10px_rgba(0,0,0,0.15)]">
 
             <div class="flex h-28 items-center justify-center bg-[#49BBBD33] md:h-32">
                 <i class="fa-solid fa-graduation-cap text-4xl text-[#49BBBD] md:text-5xl"></i>
