@@ -1,0 +1,291 @@
+// let main=document.querySelector(".main")
+
+// let xml=new XMLHttpRequest()
+// xml.open("get","")
+// xml.responseType="json"
+// xml.onload=()=>{
+// xml.response.forEach((elem) => {
+//     main.innerHTML+=
+//     `
+    
+    
+    
+    
+    
+//     `
+// });
+// }
+
+// xml.onerror=()=>{
+//     console.log("error");
+    
+// }
+// xml.send(null)
+
+
+
+const urlParams = new URLSearchParams(window.location.search);
+
+const courseId = urlParams.get("id");
+
+console.log(courseId);
+
+
+
+fetch("http://localhost:3000/allProducts")
+  .then((response) => response.json())
+  .then((data) => {
+
+    const course = data.find((elem) => elem.id == courseId);
+
+    console.log(course);
+
+
+
+       document.querySelector(".course-details").innerHTML = `
+    <section class="hero">
+        <img src="${course.img}" alt=""
+            class="h-[200px] w-full object-cover sm:h-[280px] md:h-[360px] xl:h-[490px]">
+    </section>
+
+    <section class="relative mx-auto w-full max-w-[1200px] px-4 pb-12 sm:px-6 md:pb-16 lg:px-8 2xl:max-w-[1320px]">
+
+        <div class="flex flex-col items-start gap-6 lg:flex-row lg:gap-8 lg:justify-between">
+
+            <div class="w-full min-w-0 lg:w-fit lg:pt-8 xl:pt-10">
+
+                <div id="tabs" class="mb-6 flex flex-wrap gap-3 sm:gap-5 lg:mb-10">
+
+                    <button
+                        class="btn h-auto min-h-0 rounded-lg border-0 bg-[#E5E5E5] px-3 py-2 text-[14px] font-bold text-[#777] shadow-none hover:bg-[#48B8BE] hover:text-white sm:px-4 sm:text-[16px] md:px-6 md:py-3 md:text-[20px]"   data-tab="overview">
+                        Overview
+                    </button>
+                    <button
+                        class="btn h-auto min-h-0 rounded-lg border-0 bg-[#E5E5E5] px-3 py-2 text-[14px] font-bold text-[#777] shadow-none hover:bg-[#48B8BE] hover:text-white sm:px-4 sm:text-[16px] md:px-6 md:py-3 md:text-[20px]"  data-tab="curriculum">
+                        Curriculum
+                    </button>
+                    <button
+                        class="btn h-auto min-h-0 rounded-lg border-0 bg-[#E5E5E5] px-3 py-2 text-[14px] font-bold text-[#777] shadow-none hover:bg-[#48B8BE] hover:text-white sm:px-4 sm:text-[16px] md:px-6 md:py-3 md:text-[20px]"  data-tab="instructor" >
+                        Instructor
+                    </button>
+
+                    <button
+                        class="btn h-auto min-h-0 rounded-lg border-0 bg-[#48B8BE] px-3 py-2 text-[14px] font-bold text-white shadow-none sm:px-4 sm:text-[16px] md:px-6 md:py-3 md:text-[20px]"  data-tab="reviews">
+                        Reviews
+                    </button>
+
+                </div>
+                <div id="tab-content"></div>
+
+            </div>
+
+            <aside
+                class="relative z-10 order-first -mt-[70px] w-full shrink-0 self-center sm:-mt-[100px] md:w-[420px] lg:order-last lg:-mt-[160px] lg:w-[340px] lg:self-start xl:-mt-[240px] xl:w-[380px]">
+
+                <div class="card w-full rounded-[20px] bg-white p-3 shadow-sm xl:p-4">
+
+                    <img id="course-img" src=${course.img} alt="Course"
+                        class="h-[160px] w-full rounded-[12px] object-cover md:h-[180px] xl:h-[200px] ">
+
+                    <div class="mt-3 flex flex-wrap items-center gap-x-3 gap-y-1">
+                        <span id="price-current" class="text-[22px] font-bold text-[#111] xl:text-2xl ">$${course.price}</span>
+                        <span id="price-old" class="text-[14px] text-[#888] line-through font-semibold">$${course.oldPrice}</span>
+                        <span id="price-discount" class="text-[14px] text-[#777] font-semibold">50% Off</span>
+                    </div>
+
+                    <p class="mt-4 text-center text-[10px] text-[#48B8BE] xl:text-xs">
+                        <span id="hours-left">11</span> hour left at this price
+                    </p>
+
+                    <button
+                        class="btn mt-4 h-[30px] min-h-0 w-full rounded-lg border-0 bg-[#48B8BE] text-[10px] font-medium text-white shadow-none hover:bg-[#3da7ad] xl:h-[36px] xl:text-xs">
+                        Buy Now
+                    </button>
+
+                    <div class="my-4 h-px bg-[#BDBDBD]"></div>
+
+                    <section>
+                        <h3 class="text-[15px] font-semibold text-[#222] xl:text-base">This Course included</h3>
+
+                        <ul id="included-list" class="mt-3 flex flex-col gap-2 text-[9px] text-[#777] xl:text-xs">
+                            <li class="flex items-center gap-2"><span class="text-[#48B8BE]">
+                                    <img src="./assets/img/course-details/1.svg" alt="">
+                                </span>Money Back Guarantee</li>
+                            <li class="flex items-center gap-2"><span class="text-[#48B8BE]">
+
+                                    <img src="./assets/img/course-details/2.svg" alt="">
+
+                                </span>Access on all devices</li>
+                            <li class="flex items-center gap-2"><span class="text-[#48B8BE]">
+                                    <img src="./assets/img/course-details/3.svg" alt="">
+
+                                </span>Certification of completion</li>
+                            <li class="flex items-center gap-2">
+                                <span class="text-[#48B8BE]">
+                                    <img src="./assets/img/course-details/4.svg" alt="">
+
+                                </span>
+                                <span><span id="modules">32</span> Modules</span>
+                            </li>
+                        </ul>
+                    </section>
+
+                    <div class="my-5 h-px bg-[#BDBDBD]"></div>
+
+                    <section>
+                        <h3 class="text-[15px] font-semibold text-[#222] xl:text-base">Training 5 or more people</h3>
+
+                        <p id="training-text" class="mt-3 text-[9px] leading-4 text-[#777] xl:text-xs xl:leading-5">
+                            Class, launched less than a year ago by Blackboard
+                            co-founder Michael Chasen, integrates exclusively...
+                        </p>
+                    </section>
+
+                    <div class="my-5 h-px bg-[#BDBDBD]"></div>
+
+                    <section>
+                        <h3 class="text-[15px] font-semibold text-[#222] xl:text-base">Share this course</h3>
+
+                        <div class="mt-4 flex flex-wrap items-center gap-3">
+
+                            <button class="btn btn-circle h-7 min-h-0 w-7 border-0 bg-transparent p-0 shadow-none">
+                                <span class="text-[12px] text-[#68708A]">
+
+                                    <img src="./assets/img/course-details/twitter.svg" alt="">
+                                </span>
+                            </button>
+
+                            <button class="btn btn-circle h-7 min-h-0 w-7 border-0 bg-transparent p-0 shadow-none">
+                                <span class="text-[12px] text-[#68708A]">
+
+                                    <img src="./assets/img/course-details/facebook.svg" alt="">
+
+                                </span>
+                            </button>
+
+                            <button class="btn btn-circle h-7 min-h-0 w-7 border-0 bg-transparent p-0 shadow-none">
+                                <span class="text-[12px] text-red-500">
+                                    <img src="./assets/img/course-details/youtube.svg" alt="">
+
+                                </span>
+                            </button>
+
+                            <button class="btn btn-circle h-7 min-h-0 w-7 border-0 bg-transparent p-0 shadow-none">
+                                <span class="text-[12px] text-[#68708A]">
+                                    <img src="./assets/img/course-details/instagram.svg" alt="">
+
+                                </span>
+                            </button>
+
+                            <button class="btn btn-circle h-7 min-h-0 w-7 border-0 bg-transparent p-0 shadow-none">
+                                <span class="text-[12px] text-[#68708A]">
+                                    <img src="./assets/img/course-details/telegram.svg" alt="">
+
+                                </span>
+                            </button>
+                            <button class="btn btn-circle h-7 min-h-0 w-7 border-0 bg-transparent p-0 shadow-none">
+                                <span class="text-[12px] text-[#68708A]">
+                                    <img src="./assets/img/course-details/whatsapp.svg" alt="">
+
+                                </span>
+                            </button>
+
+                        </div>
+                    </section>
+
+                </div>
+
+            </aside>
+
+        </div>
+
+    </section>
+
+
+`; document.querySelector("#tab-content").innerHTML = `
+
+    <div class="rounded-[10px] bg-[#E1F1FF] p-5 sm:p-6 xl:p-8">
+
+        <h2 class="text-[22px] font-bold text-[#222] xl:text-2xl">
+            Course Overview
+        </h2>
+
+        <p class="mt-4 text-[14px] leading-7 text-[#777] xl:text-base">
+            ${course.description}
+        </p>
+
+        <div class="mt-8">
+
+            <h3 class="text-[18px] font-bold text-[#222]">
+                What You'll Learn?
+            </h3>
+
+            <ul class="mt-4 flex flex-col gap-3 text-[14px] text-[#555]">
+
+                <li class="flex items-center gap-2">
+                    <span class="text-[#48B8BE]">✓</span>
+                    Understand the core concepts step by step
+                </li>
+
+                <li class="flex items-center gap-2">
+                    <span class="text-[#48B8BE]">✓</span>
+                    Apply what you learn with real-world examples
+                </li>
+
+                <li class="flex items-center gap-2">
+                    <span class="text-[#48B8BE]">✓</span>
+                    Build practical projects to strengthen your skills
+                </li>
+
+                <li class="flex items-center gap-2">
+                    <span class="text-[#48B8BE]">✓</span>
+                    Get expert tips and best practices
+                </li>
+
+            </ul>
+
+        </div>
+
+        <div class="mt-8">
+
+            <h3 class="text-[18px] font-bold text-[#222]">
+                Course Information
+            </h3>
+
+            <div class="mt-4 flex flex-wrap gap-4">
+
+                <div class="rounded-lg bg-white p-4">
+                    <p class="text-xs text-[#777]">Category</p>
+                    <p class="mt-1 font-semibold">
+                        ${course.category}
+                    </p>
+                </div>
+
+                <div class="rounded-lg bg-white p-4">
+                    <p class="text-xs text-[#777]">Duration</p>
+                    <p class="mt-1 font-semibold">
+                        ${course.duration}
+                    </p>
+                </div>
+
+                <div class="rounded-lg bg-white p-4">
+                    <p class="text-xs text-[#777]">Language</p>
+                    <p class="mt-1 font-semibold">
+                        ${course.language}
+                    </p>
+                </div>
+
+                <div class="rounded-lg bg-white p-4">
+                    <p class="text-xs text-[#777]">Learning Type</p>
+                    <p class="mt-1 font-semibold">
+                        ${course.learningType}
+                    </p>
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+`; })

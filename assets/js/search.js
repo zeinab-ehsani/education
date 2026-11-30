@@ -19,7 +19,7 @@ function render(products){
 
     products.forEach((elem) => {
         container.innerHTML+=`
-          <a href="./course-detail.html?id=${elem.id}"
+          <a href="./course-details.html?id=${elem.id}"
    class="flex-none w-full sm:w-[calc(50%-10px)] lg:w-[calc(33.333%-13.34px)] xl:w-[calc(25%-15px)]">
     <div class="h-full bg-white dark:bg-[#0A0A0A]  rounded-[20px] p-3 md:p-4 2xl:p-[18px] shadow-[0px_19px_47px_#2F327D1A] dark:shadow-none flex flex-col gap-2 md:gap-3">
 
