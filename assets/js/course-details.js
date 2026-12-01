@@ -1,27 +1,3 @@
-// let main=document.querySelector(".main")
-
-// let xml=new XMLHttpRequest()
-// xml.open("get","")
-// xml.responseType="json"
-// xml.onload=()=>{
-// xml.response.forEach((elem) => {
-//     main.innerHTML+=
-//     `
-    
-    
-    
-    
-    
-//     `
-// });
-// }
-
-// xml.onerror=()=>{
-//     console.log("error");
-    
-// }
-// xml.send(null)
-
 
 
 const urlParams = new URLSearchParams(window.location.search);
@@ -33,16 +9,16 @@ console.log(courseId);
 
 
 fetch("http://localhost:3000/allProducts")
-  .then((response) => response.json())
-  .then((data) => {
+    .then((response) => response.json())
+    .then((data) => {
 
-    const course = data.find((elem) => elem.id == courseId);
+        const course = data.find((elem) => elem.id == courseId);
 
-    console.log(course);
+        console.log(course);
 
 
 
-       document.querySelector(".course-details").innerHTML = `
+        document.querySelector(".course-details").innerHTML = `
     <section class="hero">
         <img src="${course.img}" alt=""
             class="h-[200px] w-full object-cover sm:h-[280px] md:h-[360px] xl:h-[490px]">
@@ -69,10 +45,10 @@ fetch("http://localhost:3000/allProducts")
                         Instructor
                     </button>
 
-                    <button
-                        class="btn h-auto min-h-0 rounded-lg border-0 bg-[#48B8BE] px-3 py-2 text-[14px] font-bold text-white shadow-none sm:px-4 sm:text-[16px] md:px-6 md:py-3 md:text-[20px]"  data-tab="reviews">
-                        Reviews
-                    </button>
+                   <button
+    class="btn h-auto min-h-0 rounded-lg border-0 bg-[#E5E5E5] px-3 py-2 text-[14px] font-bold text-[#777] shadow-none hover:bg-[#48B8BE] hover:text-white sm:px-4 sm:text-[16px] md:px-6 md:py-3 md:text-[20px]" data-tab="reviews">
+    Reviews
+</button>
 
                 </div>
                 <div id="tab-content"></div>
@@ -202,90 +178,108 @@ fetch("http://localhost:3000/allProducts")
     </section>
 
 
-`; document.querySelector("#tab-content").innerHTML = `
+`;        const box = "rounded-[10px] bg-[#E1F1FF] p-5 sm:p-6 xl:p-8";
 
-    <div class="rounded-[10px] bg-[#E1F1FF] p-5 sm:p-6 xl:p-8">
+        const tabs = {
+            overview: (c) => `
+    <div class="${box}">
+      <h2 class="text-[22px] font-bold text-[#222] xl:text-2xl">Course Overview</h2>
+      <p class="mt-4 text-[14px] leading-7 text-[#777] xl:text-base">${c.overview?.about || c.description}</p>
 
-        <h2 class="text-[22px] font-bold text-[#222] xl:text-2xl">
-            Course Overview
-        </h2>
+      <h3 class="mt-8 text-[18px] font-bold text-[#222]">What You'll Learn?</h3>
+      <ul class="mt-4 flex flex-col gap-3 text-[14px] text-[#555]">
+        ${(c.overview?.learn || ["Understand the core concepts step by step", "Apply what you learn with real-world examples"])
+                    .map((t) => `<li class="flex items-center gap-2"><span class="text-[#48B8BE]">✓</span>${t}</li>`).join("")}
+      </ul>
 
-        <p class="mt-4 text-[14px] leading-7 text-[#777] xl:text-base">
-            ${course.description}
-        </p>
+      <h3 class="mt-8 text-[18px] font-bold text-[#222]">Course Information</h3>
+      <div class="mt-4 flex flex-wrap gap-4">
+        ${[["Category", c.category], ["Duration", c.duration], ["Language", c.language], ["Learning Type", c.learningType]]
+                    .map(([k, v]) => `
+            <div class="rounded-lg bg-white p-4">
+              <p class="text-xs text-[#777]">${k}</p>
+              <p class="mt-1 font-semibold">${v}</p>
+            </div>`).join("")}
+      </div>
+    </div>`,
 
-        <div class="mt-8">
+            curriculum: (c) => `
+    <div class="${box}">
+      <h2 class="text-[22px] font-bold text-[#222] xl:text-2xl">Course Curriculum</h2>
+      <div class="mt-6 flex flex-col gap-3">
+        ${(c.curriculum || []).map((m, i) => `
+          <div class="flex flex-wrap items-center justify-between gap-2 rounded-lg bg-white p-4">
+            <h3 class="font-semibold text-[#222]">${String(i + 1).padStart(2, "0")}. ${m.title}</h3>
+            <p class="text-sm text-[#777]">${m.lessons} lessons · ${m.duration}</p>
+          </div>`).join("")}
+      </div>
+    </div>`,
 
-            <h3 class="text-[18px] font-bold text-[#222]">
-                What You'll Learn?
-            </h3>
-
-            <ul class="mt-4 flex flex-col gap-3 text-[14px] text-[#555]">
-
-                <li class="flex items-center gap-2">
-                    <span class="text-[#48B8BE]">✓</span>
-                    Understand the core concepts step by step
-                </li>
-
-                <li class="flex items-center gap-2">
-                    <span class="text-[#48B8BE]">✓</span>
-                    Apply what you learn with real-world examples
-                </li>
-
-                <li class="flex items-center gap-2">
-                    <span class="text-[#48B8BE]">✓</span>
-                    Build practical projects to strengthen your skills
-                </li>
-
-                <li class="flex items-center gap-2">
-                    <span class="text-[#48B8BE]">✓</span>
-                    Get expert tips and best practices
-                </li>
-
-            </ul>
-
+            instructor: (c) => `
+    <div class="${box}">
+      <h2 class="text-[22px] font-bold text-[#222] xl:text-2xl">Instructor</h2>
+      <div class="mt-6 flex flex-col items-start gap-4 sm:flex-row sm:items-center">
+        <img src="${c.teacherImage}" alt="" class="h-20 w-20 rounded-full object-cover">
+        <div>
+          <h3 class="font-semibold text-[#222]">${c.teacher}</h3>
+          <p class="text-sm text-[#48B8BE]">${c.instructor?.title || ""}</p>
         </div>
+      </div>
+      <p class="mt-4 text-[14px] leading-7 text-[#777]">${c.instructor?.bio || ""}</p>
+    </div>`,
 
-        <div class="mt-8">
-
-            <h3 class="text-[18px] font-bold text-[#222]">
-                Course Information
-            </h3>
-
-            <div class="mt-4 flex flex-wrap gap-4">
-
-                <div class="rounded-lg bg-white p-4">
-                    <p class="text-xs text-[#777]">Category</p>
-                    <p class="mt-1 font-semibold">
-                        ${course.category}
-                    </p>
-                </div>
-
-                <div class="rounded-lg bg-white p-4">
-                    <p class="text-xs text-[#777]">Duration</p>
-                    <p class="mt-1 font-semibold">
-                        ${course.duration}
-                    </p>
-                </div>
-
-                <div class="rounded-lg bg-white p-4">
-                    <p class="text-xs text-[#777]">Language</p>
-                    <p class="mt-1 font-semibold">
-                        ${course.language}
-                    </p>
-                </div>
-
-                <div class="rounded-lg bg-white p-4">
-                    <p class="text-xs text-[#777]">Learning Type</p>
-                    <p class="mt-1 font-semibold">
-                        ${course.learningType}
-                    </p>
-                </div>
-
+            reviews: (c) => `
+    <div class="${box}">
+      <div class="flex flex-col gap-6 sm:flex-row sm:items-center">
+        <div class="rounded-lg bg-white p-5 text-center">
+          <p class="font-semibold text-[#777]">${c.rating?.average ?? 4} out of 5</p>
+          <p class="mt-2 text-[#F6B100]">★★★★★</p>
+        </div>
+        <div class="flex w-full min-w-0 flex-col gap-2">
+          ${(c.rating?.bars || [80, 80, 80, 80, 80]).map((w, i) => `
+            <div class="flex items-center gap-3 text-xs text-[#777]">
+              <span class="w-12 shrink-0">${5 - i} Stars</span>
+              <div class="h-1.5 flex-1 rounded bg-white"><div class="h-full rounded bg-[#48B8BE]" style="width:${w}%"></div></div>
+            </div>`).join("")}
+        </div>
+      </div>
+      <div class="mt-8 flex flex-col gap-6">
+        ${(c.reviews || []).map((r) => `
+          <div class="border-b border-[#BDBDBD] pb-4">
+            <div class="flex items-center justify-between gap-2">
+              <span class="font-semibold text-[#222]">${r.name}</span>
+              <span class="text-xs text-[#777]">${r.time}</span>
             </div>
+            <p class="mt-2 text-sm text-[#777]">${r.text}</p>
+          </div>`).join("")}
+      </div>
+    </div>`,
+        };
 
-        </div>
+        const tabContent = document.querySelector("#tab-content");
+        const tabButtons = document.querySelectorAll("#tabs [data-tab]");
+        const ACTIVE = ["bg-[#48B8BE]", "text-white"];
+        const IDLE = ["bg-[#E5E5E5]", "text-[#777]"];
 
-    </div>
+        function showTab(name) {
+            if (!tabs[name]) name = "overview";
+            tabContent.innerHTML = tabs[name](course);
 
-`; })
+            tabButtons.forEach((btn) => {
+                const on = btn.dataset.tab === name;
+                btn.classList.remove(...(on ? IDLE : ACTIVE));
+                btn.classList.add(...(on ? ACTIVE : IDLE));
+            });
+
+            history.replaceState(null, "", "#" + name);
+        }
+
+        tabButtons.forEach((btn) => btn.addEventListener("click", () => showTab(btn.dataset.tab)));
+        showTab(location.hash.slice(1) || "overview");
+
+    }
+
+
+
+
+    )

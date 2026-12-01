@@ -1,451 +1,955 @@
 {
-   "products": [
-  {
-    "tabTitle": "Photoshop",
-    "titleDetails": "Adobe Photoshop for Beginners",
-    "textDetails": "Learn photo editing, retouching and layer-based design from scratch with hands-on projects.",
-    "price": "$120",
-    "img": "./assets/img/img-home/Rectangle 34.svg",
-    "category": "Graphic Design",
-    "language": "English",
-    "partner": "Adobe",
-    "program": "Short Course",
-    "availability": "Available",
-    "learningType": "Online"
-  },
-  {
-    "tabTitle": "Illustrator",
-    "titleDetails": "Vector Illustration with Illustrator",
-    "textDetails": "Create logos, icons and scalable artwork using the pen tool, shapes and color palettes.",
-    "price": "$140",
-    "img": "./assets/img/img-home/doreh2.svg",
-    "category": "Graphic Design",
-    "language": "English",
-    "partner": "Adobe",
-    "program": "Short Course",
-    "availability": "Starting Soon",
-    "learningType": "Self-paced"
-  },
-  {
-    "tabTitle": "UI Design",
-    "titleDetails": "UI Design Fundamentals",
-    "textDetails": "Understand layout, typography and color systems to design clean and modern interfaces.",
-    "price": "$200",
-    "img": "./assets/img/img-home/dovreh3.svg",
-    "category": "UI/UX Design",
-    "language": "Persian",
-    "partner": "Coursera",
-    "program": "Certificate",
-    "availability": "Available",
-    "learningType": "Online"
-  },
-  {
-    "tabTitle": "Figma",
-    "titleDetails": "Figma from Zero to Pro",
-    "textDetails": "Build responsive designs, components and prototypes in Figma step by step.",
-    "price": "$180",
-    "img": "./assets/img/img-home/dovreh4.svg",
-    "category": "UI/UX Design",
-    "language": "English",
-    "partner": "Figma",
-    "program": "Certificate",
-    "availability": "Available",
-    "learningType": "Self-paced"
-  },
-  {
-    "tabTitle": "Typography",
-    "titleDetails": "The Art of Typography",
-    "textDetails": "Learn how to choose, pair and arrange fonts to make your designs readable and beautiful.",
-    "price": "$90",
-    "img": "./assets/img/img-home/doreh2.svg",
-    "category": "Graphic Design",
-    "language": "Persian",
-    "partner": "Udemy",
-    "program": "Short Course",
-    "availability": "Full",
-    "learningType": "In-person"
-  },
-  {
-    "tabTitle": "Branding",
-    "titleDetails": "Brand Identity Design",
-    "textDetails": "Design a complete brand identity including logo, colors, typography and style guide.",
-    "price": "$250",
-    "img": "./assets/img/img-home/dovreh3.svg",
-    "category": "Branding",
-    "language": "English",
-    "partner": "Coursera",
-    "program": "Diploma",
-    "availability": "Starting Soon",
-    "learningType": "Online"
-  },
-  {
-    "tabTitle": "Motion",
-    "titleDetails": "Intro to Motion Graphics",
-    "textDetails": "Bring your designs to life with basic animation principles and After Effects workflows.",
-    "price": "$300",
-    "img": "./assets/img/img-home/dovreh4.svg",
-    "category": "Motion Graphics",
-    "language": "English",
-    "partner": "Adobe",
-    "program": "Diploma",
-    "availability": "Available",
-    "learningType": "In-person"
-  }
-],
-    
-
-
-"cardBook2": [
-  {
-    "tabTitle": "Photography",
-    "titleDetails": "Photography for Beginners",
-    "textDetails": "Learn camera basics, exposure, composition and lighting to take better photos from day one.",
-    "price": "$110",
-    "img": "./assets/img/img-home/ph1.jpg",
-    "category": "Photography",
-    "language": "English",
-    "partner": "Udemy",
-    "program": "Short Course",
-    "availability": "Available",
-    "learningType": "Online"
-  },
-  {
-    "tabTitle": "Lightroom",
-    "titleDetails": "Photo Editing with Lightroom",
-    "textDetails": "Master color correction, presets and batch editing to give your photos a professional look.",
-    "price": "$130",
-    "img": "./assets/img/img-home/ph2.jpg",
-    "category": "Photography",
-    "language": "Persian",
-    "partner": "Adobe",
-    "program": "Short Course",
-    "availability": "Available",
-    "learningType": "Self-paced"
-  },
-  {
-    "tabTitle": "Portrait",
-    "titleDetails": "Portrait Photography Essentials",
-    "textDetails": "Work with natural and studio light, posing and backgrounds to capture great portraits.",
-    "price": "$160",
-    "img": "./assets/img/img-home/ph3.jpg",
-    "category": "Photography",
-    "language": "English",
-    "partner": "Coursera",
-    "program": "Certificate",
-    "availability": "Starting Soon",
-    "learningType": "In-person"
-  },
-  {
-    "tabTitle": "Video",
-    "titleDetails": "Video Shooting and Storytelling",
-    "textDetails": "Plan, shoot and frame short videos that tell a clear story with simple equipment.",
-    "price": "$190",
-    "img": "./assets/img/img-home/ph4.jpg",
-    "category": "Video Production",
-    "language": "Persian",
-    "partner": "Udemy",
-    "program": "Certificate",
-    "availability": "Available",
-    "learningType": "Online"
-  },
-  {
-    "tabTitle": "Editing",
-    "titleDetails": "Video Editing with Premiere Pro",
-    "textDetails": "Cut, arrange and polish your footage with transitions, audio and color grading.",
-    "price": "$220",
-    "img": "./assets/img/img-home/ph5.jpg",
-    "category": "Video Production",
-    "language": "English",
-    "partner": "Adobe",
-    "program": "Diploma",
-    "availability": "Full",
-    "learningType": "Online"
-  },
-  {
-    "tabTitle": "Drone",
-    "titleDetails": "Aerial Photography with Drones",
-    "textDetails": "Learn safe drone flying and how to capture stunning aerial photos and footage.",
-    "price": "$270",
-    "img": "./assets/img/img-home/ph1.jpg",
-    "category": "Photography",
-    "language": "English",
-    "partner": "Coursera",
-    "program": "Diploma",
-    "availability": "Starting Soon",
-    "learningType": "In-person"
-  }
-],
-"cardBook3": [
-  {
-    "tabTitle": "English",
-    "titleDetails": "English Conversation Practice",
-    "textDetails": "Improve your speaking and listening with daily dialogues and real-life situations.",
-    "price": "$100",
-    "img": "./assets/img/img-home/lan1.jpg",
-    "category": "Languages",
-    "language": "English",
-    "partner": "Cambridge",
-    "program": "Short Course",
-    "availability": "Available",
-    "learningType": "Online"
-  },
-  {
-    "tabTitle": "IELTS",
-    "titleDetails": "IELTS Preparation Course",
-    "textDetails": "Practice all four IELTS skills with sample tests, tips and personal feedback.",
-    "price": "$180",
-    "img": "./assets/img/img-home/lan2.jpg",
-    "category": "Languages",
-    "language": "Persian",
-    "partner": "British Council",
-    "program": "Certificate",
-    "availability": "Available",
-    "learningType": "In-person"
-  },
-  {
-    "tabTitle": "German",
-    "titleDetails": "German for Beginners",
-    "textDetails": "Learn basic grammar, vocabulary and pronunciation to start speaking German confidently.",
-    "price": "$130",
-    "img": "./assets/img/img-home/lan3.jpg",
-    "category": "Languages",
-    "language": "English",
-    "partner": "Goethe Institut",
-    "program": "Short Course",
-    "availability": "Starting Soon",
-    "learningType": "Online"
-  },
-  {
-    "tabTitle": "French",
-    "titleDetails": "French Made Simple",
-    "textDetails": "Build a solid foundation in French with short lessons, audio and speaking exercises.",
-    "price": "$130",
-    "img": "./assets/img/img-home/lan4.jpg",
-    "category": "Languages",
-    "language": "Persian",
-    "partner": "Alliance Française",
-    "program": "Short Course",
-    "availability": "Full",
-    "learningType": "Self-paced"
-  },
-  {
-    "tabTitle": "Spanish",
-    "titleDetails": "Spanish from Scratch",
-    "textDetails": "Start speaking Spanish quickly with practical phrases and fun, easy exercises.",
-    "price": "$120",
-    "img": "./assets/img/img-home/lan5.jpg",
-    "category": "Languages",
-    "language": "English",
-    "partner": "Udemy",
-    "program": "Short Course",
-    "availability": "Available",
-    "learningType": "Self-paced"
-  },
-  {
-    "tabTitle": "Business",
-    "titleDetails": "Business English Essentials",
-    "textDetails": "Learn emails, meetings and presentations vocabulary for the international workplace.",
-    "price": "$210",
-    "img": "./assets/img/img-home/lan6.jpg",
-    "category": "Business",
-    "language": "English",
-    "partner": "Coursera",
-    "program": "Diploma",
-    "availability": "Starting Soon",
-    "learningType": "Online"
-  }
-],
-
-"course": [
-  {
-    "imgCourse": "./assets/img/Course/card1.svg",
-    "titlecourse": "AWS Certified Solutions Architect",
-    "category": "Development",
-    "language": "English",
-    "partner": "Amazon",
-    "program": "Certificate",
-    "availability": "Available",
-    "learningType": "Online"
-  },
-  {
-    "imgCourse": "./assets/img/Course/card2.svg",
-    "titlecourse": "AWS Certified Solutions Architect",
-    "category": "Development",
-    "language": "Persian",
-    "partner": "Amazon",
-    "program": "Certificate",
-    "availability": "Starting Soon",
-    "learningType": "Self-paced"
-  },
-  {
-    "imgCourse": "./assets/img/Course/card3.png",
-    "titlecourse": "AWS Certified Solutions Architect",
-    "category": "Development",
-    "language": "English",
-    "partner": "Amazon",
-    "program": "Diploma",
-    "availability": "Full",
-    "learningType": "In-person"
-  }
-],
-
-
-"welcomeCourses": [
-  {
-    "id": 1,
-    "title": "AWS Certified Solutions Architect",
-    "image": "./assets/img/Course/card1.svg",
-    "teacher": "Lina",
-    "teacherImage": "./assets/img/Course/linaprofile.svg",
-    "completed": 5,
-    "total": 7
-  },
-  {
-    "id": 2,
-    "title": "UI/UX Design Fundamentals",
-    "image": "./assets/img/Course/card2.svg",
-    "teacher": "Lina",
-    "teacherImage": "./assets/img/Course/linaprofile.svg",
-    "completed": 2,
-    "total": 10
-  },
-  {
-    "id": 3,
-    "title": "JavaScript from Zero to Hero",
-    "image": "./assets/img/Course/card3.png",
-    "teacher": "Lina",
-    "teacherImage": "./assets/img/Course/linaprofile.svg",
-    "completed": 8,
-    "total": 12
-  },
-  {
-    "id": 4,
-    "title": "Digital Marketing Masterclass",
-    "image": "./assets/img/Course/card1.svg",
-    "teacher": "Lina",
-    "teacherImage": "./assets/img/Course/linaprofile.svg",
-    "completed": 1,
-    "total": 6
-  },
-  {
-    "id": 5,
-    "title": "Portrait Photography",
-    "image": "./assets/img/Course/card2.svg",
-    "teacher": "Lina",
-    "teacherImage": "./assets/img/Course/linaprofile.svg",
-    "completed": 4,
-    "total": 5
-  },
-  {
-    "id": 6,
-    "title": "Business Strategy 101",
-    "image": "./assets/img/Course/card3.png",
-    "teacher": "Lina",
-    "teacherImage": "./assets/img/Course/linaprofile.svg",
-    "completed": 3,
-    "total": 9
-  }
-],
-
-
-
-"categories": [
-  {
-    "id": 1,
-    "name": "Design",
-    "color": "#C7EBEA",
-    "img": "./assets/img/Course/categori1.svg",
-    "description": "UI/UX, graphic and brand design courses taught by working designers."
-  },
-  {
-    "id": 2,
-    "name": "Development",
-    "color": "#CFD4FA",
-    "img": "./assets/img/Course/categori2.svg",
-    "description": "Web, mobile and cloud development from your first line of code to production."
-  },
-  {
-    "id": 3,
-    "name": "Data Science",
-    "color": "#E3EEFF",
-    "img": "./assets/img/Course/categori3.svg",
-    "description": "Analyse data with Python and SQL and get started with machine learning."
-  },
-  {
-    "id": 4,
-    "name": "Business",
-    "color": "#AEF0E6",
-    "img": "./assets/img/Course/categori4.svg",
-    "description": "Management, strategy and negotiation skills for teams and founders."
-  },
-  {
-    "id": 5,
-    "name": "Marketing",
-    "color": "#FFDDB2",
-    "img": "./assets/img/Course/categori5.svg",
-    "description": "Digital marketing, SEO and social media strategies that grow audiences."
-  },
-  {
-    "id": 6,
-    "name": "Photography",
-    "color": "#F9CFCB",
-    "img": "./assets/img/Course/categori6.svg",
-    "description": "Learn composition, lighting and editing with hands-on assignments."
-  },
-  {
-    "id": 7,
-    "name": "Acting",
-    "color": "#BDBDC9",
-    "img": "./assets/img/Course/categori7.svg",
-    "description": "Build confidence on camera and on stage with voice and movement training."
-  },
-  {
-    "id": 8,
-    "name": "Finance",
-    "color": "#AEF0E6",
-    "img": "./assets/img/Course/categori8.svg",
-    "description": "Personal finance, accounting and investing explained in plain language."
-  }
-]  ,
-
-"courses": [
-  { "id": 1,  "title": "UI/UX Design Fundamentals",     "categoryId": 1, "category": "Design",       "duration": "3 Month", "description": "Learn user research, wireframing and prototyping from scratch.",                      "teacher": "Sophia Martin",  "teacherImage": "https://i.pravatar.cc/150?img=11", "oldPrice": 100, "price": 80, "img": "./assets/img/Course/recommend2.jpg", "recommended": true,  "language": "English", "partner": "Google",    "program": "Certificate",  "availability": "Available", "count":"80",    "learningType": "Online" },
-  { "id": 2,  "title": "Brand Identity Design",         "categoryId": 1, "category": "Design",       "duration": "2 Month", "description": "Create a logo, colour palette and brand guidelines for a real company.",              "teacher": "Daniel Reyes",   "teacherImage": "https://i.pravatar.cc/150?img=12", "oldPrice": 120, "price": 90, "img": "./assets/img/Course/ho.jpg", "recommended": false, "language": "Persian", "partner": "Adobe",     "program": "Short Course", "availability": "Starting Soon","count":"30", "learningType": "Self-paced" },
-  { "id": 3,  "title": "JavaScript from Zero to Hero",  "categoryId": 2, "category": "Development",  "duration": "3 Month", "description": "Master the fundamentals of JavaScript with hands-on projects.",                       "teacher": "Priya Nair",     "teacherImage": "https://i.pravatar.cc/150?img=13", "oldPrice": 90,  "price": 69, "img": "./assets/img/Course/recommend1.jpg", "recommended": true,  "language": "English", "partner": "Coursera",  "program": "Certificate",  "availability": "Available","count":"70",     "learningType": "Online" },
-  { "id": 4,  "title": "AWS Certified Solutions Architect", "categoryId": 2, "category": "Development", "duration": "4 Month", "description": "Prepare for the AWS exam with guided labs and practice questions.",              "teacher": "Marcus Webb",    "teacherImage": "https://i.pravatar.cc/150?img=14", "oldPrice": 140, "price": 99, "img": "./assets/img/Course/recommend3.jpg", "recommended": true,  "language": "English", "partner": "Amazon",    "program": "Diploma",      "availability": "Available", "count":"40",    "learningType": "In-person" },
-  { "id": 5,  "title": "Python for Data Analysis",      "categoryId": 3, "category": "Data Science", "duration": "3 Month", "description": "Clean, explore and visualise real datasets with pandas and Matplotlib.",              "teacher": "Elena Petrova",  "teacherImage": "https://i.pravatar.cc/150?img=15", "oldPrice": 100, "price": 79, "img": "./assets/img/Course/recommend4.jpg", "recommended": true,  "language": "Persian", "partner": "Udemy",     "program": "Certificate",  "availability": "Starting Soon", "count":"30", "learningType": "Online" },
-  { "id": 6,  "title": "SQL Essentials",                "categoryId": 3, "category": "Data Science", "duration": "2 Month", "description": "Query and combine data with confidence using SQL.",                                  "teacher": "Elena Petrova",  "teacherImage": "https://i.pravatar.cc/150?img=15", "oldPrice": 70,  "price": 49, "img": "./assets/img/Course/card3.png", "recommended": false, "language": "English", "partner": "Microsoft", "program": "Short Course", "availability": "Available",     "count":"30", "learningType": "Self-paced" },
-  { "id": 7,  "title": "Project Management Essentials", "categoryId": 4, "category": "Business",     "duration": "2 Month", "description": "Plan, run and deliver projects on time and on budget.",                              "teacher": "James Okafor",   "teacherImage": "https://i.pravatar.cc/150?img=16", "oldPrice": 90,  "price": 69, "img": "./assets/img/Course/card1.svg", "recommended": true,  "language": "English", "partner": "LinkedIn",  "program": "Certificate",  "availability": "Full",          "count":"40", "learningType": "Online" },
-  { "id": 8,  "title": "Negotiation Skills",            "categoryId": 4, "category": "Business",     "duration": "1 Month", "description": "Prepare and run negotiations with clear, practical frameworks.",                     "teacher": "James Okafor",   "teacherImage": "https://i.pravatar.cc/150?img=16", "oldPrice": 70,  "price": 49, "img": "./assets/img/Course/card2.svg", "recommended": false, "language": "Persian", "partner": "Coursera",  "program": "Short Course", "availability": "Available",     "count":"50", "learningType": "In-person" },
-  { "id": 9,  "title": "Digital Marketing Masterclass", "categoryId": 5, "category": "Marketing",    "duration": "3 Month", "description": "A complete introduction to SEO, content, email and paid advertising.",               "teacher": "Hannah Schmidt", "teacherImage": "https://i.pravatar.cc/150?img=17", "oldPrice": 120, "price": 89, "img": "./assets/img/Course/card3.png", "recommended": true,  "language": "English", "partner": "Meta",      "program": "Diploma",      "availability": "Starting Soon", "count":"60", "learningType": "Online" },
-  { "id": 10, "title": "SEO Step by Step",              "categoryId": 5, "category": "Marketing",    "duration": "2 Month", "description": "Rank higher with keyword research and on-page optimisation.",                        "teacher": "Hannah Schmidt", "teacherImage": "https://i.pravatar.cc/150?img=17", "oldPrice": 80,  "price": 59, "img": "./assets/img/Course/card1.svg", "recommended": false, "language": "Persian", "partner": "Google",    "program": "Short Course", "availability": "Available",     "count":"70", "learningType": "Self-paced" },
-  { "id": 11, "title": "Portrait Photography",          "categoryId": 6, "category": "Photography",  "duration": "2 Month", "description": "Shoot flattering portraits with natural and studio light.",                          "teacher": "Kenji Watanabe", "teacherImage": "https://i.pravatar.cc/150?img=18", "oldPrice": 80,  "price": 59, "img": "./assets/img/Course/card2.svg", "recommended": true,  "language": "English", "partner": "Adobe",     "program": "Certificate",  "availability": "Available",     "count":"80", "learningType": "In-person" },
-  { "id": 12, "title": "Lightroom Editing Workflow",    "categoryId": 6, "category": "Photography",  "duration": "1 Month", "description": "Organise, edit and export your photos faster with a repeatable workflow.",           "teacher": "Kenji Watanabe", "teacherImage": "https://i.pravatar.cc/150?img=18", "oldPrice": 70,  "price": 49, "img": "./assets/img/Course/card3.png", "recommended": false, "language": "Persian", "partner": "Adobe",     "program": "Short Course", "availability": "Starting Soon", "count":"90", "learningType": "Online" },
-  { "id": 13, "title": "Acting for Camera",             "categoryId": 7, "category": "Acting",       "duration": "2 Month", "description": "Adapt your acting to the screen with self-tapes and scene study.",                   "teacher": "Olivia Bennett", "teacherImage": "https://i.pravatar.cc/150?img=19", "oldPrice": 100, "price": 79, "img": "./assets/img/Course/card1.svg", "recommended": false, "language": "English", "partner": "Udemy",     "program": "Diploma",      "availability": "Full",          "count":"80", "learningType": "In-person" },
-  { "id": 14, "title": "Voice and Speech Training",     "categoryId": 7, "category": "Acting",       "duration": "2 Month", "description": "Strengthen breath, tone and clarity with daily vocal exercises.",                    "teacher": "Olivia Bennett", "teacherImage": "https://i.pravatar.cc/150?img=19", "oldPrice": 80,  "price": 59, "img": "./assets/img/Course/card2.svg", "recommended": false, "language": "Persian", "partner": "Udemy",     "program": "Short Course", "availability": "Available",     "count":"10", "learningType": "Self-paced" },
-  { "id": 15, "title": "Personal Finance Fundamentals", "categoryId": 8, "category": "Finance",      "duration": "2 Month", "description": "Budget, save and manage debt with a clear and simple plan.",                         "teacher": "Omar Haddad",    "teacherImage": "https://i.pravatar.cc/150?img=20", "oldPrice": 70,  "price": 49, "img": "./assets/img/Course/card3.png", "recommended": true,  "language": "English", "partner": "LinkedIn",  "program": "Certificate",  "availability": "Available",     "count":"20", "learningType": "Online" },
-  { "id": 16, "title": "Investing for Beginners",       "categoryId": 8, "category": "Finance",      "duration": "2 Month", "description": "Understand risk, diversification and long-term investing.",                          "teacher": "Omar Haddad",    "teacherImage": "https://i.pravatar.cc/150?img=20", "oldPrice": 80,  "price": 59, "img": "./assets/img/Course/card1.svg", "recommended": false, "language": "Persian", "partner": "Coursera",  "program": "Diploma",      "availability": "Starting Soon", "count":"30", "learningType": "Self-paced" }
-],
-
-"development": [
-  { "id": 17,  "title": "Time Management and Deep Focus",       "categoryId": 9, "category": "Personal Development", "duration": "1 Month", "description": "Build daily routines, eliminate distractions and plan realistic weekly priorities.", "teacher": "Claire Bennett", "teacherImage": "https://i.pravatar.cc/150?img=21", "oldPrice": 90,  "price": 69, "img": "./assets/img/Course/development1.jpg", "recommended": false, "language": "English", "partner": "Coursera",  "program": "Short Course", "availability": "Available",     "learningType": "Online" },
-  { "id": 18,  "title": "Effective Communication and Speaking", "categoryId": 9, "category": "Personal Development", "duration": "2 Month", "description": "Express ideas clearly in meetings, presentations and everyday conversations.",    "teacher": "Claire Bennett", "teacherImage": "https://i.pravatar.cc/150?img=21", "oldPrice": 100, "price": 75, "img": "./assets/img/Course/development2.jpg", "recommended": true,  "language": "Persian", "partner": "LinkedIn",  "program": "Certificate",  "availability": "Starting Soon", "learningType": "In-person" },
-  { "id": 19,  "title": "Goal Setting and Habit Building",      "categoryId": 9, "category": "Personal Development", "duration": "1 Month", "description": "Turn long-term goals into steady daily habits with simple tracking systems.",     "teacher": "Liam Gallagher", "teacherImage": "https://i.pravatar.cc/150?img=22", "oldPrice": 80,  "price": 59, "img": "./assets/img/Course/development3.jpg", "recommended": false, "language": "English", "partner": "Udemy",     "program": "Short Course", "availability": "Available",     "learningType": "Self-paced" },
-  { "id": 20,  "title": "Critical Thinking and Self-Learning",  "categoryId": 9, "category": "Personal Development", "duration": "2 Month", "description": "Evaluate information objectively, question assumptions and learn independently.", "teacher": "Liam Gallagher", "teacherImage": "https://i.pravatar.cc/150?img=22", "oldPrice": 110, "price": 79, "img": "./assets/img/Course/development4.jpg", "recommended": true,  "language": "Persian", "partner": "Coursera",  "program": "Diploma",      "availability": "Full",          "learningType": "Online" },
-  { "id": 21,  "title": "Problem Solving and Decision Making",  "categoryId": 9, "category": "Personal Development", "duration": "2 Month", "description": "Break down complex problems and make confident choices under uncertainty.",       "teacher": "Nadia Mansour",  "teacherImage": "https://i.pravatar.cc/150?img=23", "oldPrice": 95,  "price": 69, "img": "./assets/img/Course/development5.jpg", "recommended": false, "language": "English", "partner": "Microsoft", "program": "Certificate",  "availability": "Available",     "learningType": "In-person" },
-  { "id": 22,  "title": "Resilience and Stress Management",     "categoryId": 9, "category": "Personal Development", "duration": "1 Month", "description": "Stay calm under pressure and recover steadily during demanding periods.",         "teacher": "Nadia Mansour",  "teacherImage": "https://i.pravatar.cc/150?img=23", "oldPrice": 85,  "price": 65, "img": "./assets/img/Course/cours1.svg", "recommended": false, "language": "Persian", "partner": "Google",    "program": "Short Course", "availability": "Starting Soon", "learningType": "Self-paced" }
-],
-
-"studentViewing":[
-  { "id": 3,  "title": "JavaScript from Zero to Hero",  "categoryId": 2, "category": "Development",          "duration": "3 Month", "description": "Master the fundamentals of JavaScript with hands-on projects.",                       "teacher": "Priya Nair",     "teacherImage": "https://i.pravatar.cc/150?img=13", "oldPrice": 90,  "price": 69, "img": "./assets/img/Course/recommend1.jpg",               "recommended": true  },
-  { "id": 5,  "title": "Python for Data Analysis",      "categoryId": 3, "category": "Data Science",         "duration": "3 Month", "description": "Clean, explore and visualise real datasets with pandas and Matplotlib.",              "teacher": "Elena Petrova",  "teacherImage": "https://i.pravatar.cc/150?img=15", "oldPrice": 100, "price": 79, "img": "./assets/img/Course/recommend4.jpg",               "recommended": true  },
-  { "id": 7,  "title": "Project Management Essentials", "categoryId": 4, "category": "Business",             "duration": "2 Month", "description": "Plan, run and deliver projects on time and on budget.",                              "teacher": "James Okafor",   "teacherImage": "https://i.pravatar.cc/150?img=16", "oldPrice": 90,  "price": 69, "img": "./assets/img/Course/card1.svg",                      "recommended": true  },
-  { "id": 9,  "title": "Digital Marketing Masterclass", "categoryId": 5, "category": "Marketing",            "duration": "3 Month", "description": "A complete introduction to SEO, content, email and paid advertising.",               "teacher": "Hannah Schmidt", "teacherImage": "https://i.pravatar.cc/150?img=17", "oldPrice": 120, "price": 89, "img": "./assets/img/Course/card3.png",                      "recommended": true  },
-  { "id": 11, "title": "Portrait Photography",          "categoryId": 6, "category": "Photography",          "duration": "2 Month", "description": "Shoot flattering portraits with natural and studio light.",                          "teacher": "Kenji Watanabe", "teacherImage": "https://i.pravatar.cc/150?img=18", "oldPrice": 80,  "price": 59, "img": "./assets/img/Course/card2.svg",                      "recommended": true  },
-  { "id": 15, "title": "Personal Finance Fundamentals", "categoryId": 8, "category": "Finance",              "duration": "2 Month", "description": "Budget, save and manage debt with a clear and simple plan.",                         "teacher": "Omar Haddad",    "teacherImage": "https://i.pravatar.cc/150?img=20", "oldPrice": 70,  "price": 49, "img": "./assets/img/Course/card3.png",                      "recommended": true  },
-  { "id": 18, "title": "Effective Communication and Speaking",    "categoryId": 9, "category": "Personal Development", "duration": "2 Month", "description": "Express ideas clearly in meetings, presentations and everyday conversations.",       "teacher": "Claire Bennett", "teacherImage": "https://i.pravatar.cc/150?img=21", "oldPrice": 100, "price": 75, "img": "./assets/img/Course/development2.jpg", "recommended": true  },
-  { "id": 20, "title": "Critical Thinking and Self-Learning",     "categoryId": 9, "category": "Personal Development", "duration": "2 Month", "description": "Evaluate information objectively, question assumptions and learn independently.",      "teacher": "Liam Gallagher", "teacherImage": "https://i.pravatar.cc/150?img=22", "oldPrice": 110, "price": 79, "img": "./assets/img/Course/development4.jpg",  "recommended": true  }
-],
+  "products": [
+    {
+      "tabTitle": "Photoshop",
+      "titleDetails": "Adobe Photoshop for Beginners",
+      "textDetails": "Learn photo editing, retouching and layer-based design from scratch with hands-on projects.",
+      "price": "$120",
+      "img": "./assets/img/img-home/Rectangle 34.svg",
+      "category": "Graphic Design",
+      "language": "English",
+      "partner": "Adobe",
+      "program": "Short Course",
+      "availability": "Available",
+      "learningType": "Online"
+    },
+    {
+      "tabTitle": "Illustrator",
+      "titleDetails": "Vector Illustration with Illustrator",
+      "textDetails": "Create logos, icons and scalable artwork using the pen tool, shapes and color palettes.",
+      "price": "$140",
+      "img": "./assets/img/img-home/doreh2.svg",
+      "category": "Graphic Design",
+      "language": "English",
+      "partner": "Adobe",
+      "program": "Short Course",
+      "availability": "Starting Soon",
+      "learningType": "Self-paced"
+    },
+    {
+      "tabTitle": "UI Design",
+      "titleDetails": "UI Design Fundamentals",
+      "textDetails": "Understand layout, typography and color systems to design clean and modern interfaces.",
+      "price": "$200",
+      "img": "./assets/img/img-home/dovreh3.svg",
+      "category": "UI/UX Design",
+      "language": "Persian",
+      "partner": "Coursera",
+      "program": "Certificate",
+      "availability": "Available",
+      "learningType": "Online"
+    },
+    {
+      "tabTitle": "Figma",
+      "titleDetails": "Figma from Zero to Pro",
+      "textDetails": "Build responsive designs, components and prototypes in Figma step by step.",
+      "price": "$180",
+      "img": "./assets/img/img-home/dovreh4.svg",
+      "category": "UI/UX Design",
+      "language": "English",
+      "partner": "Figma",
+      "program": "Certificate",
+      "availability": "Available",
+      "learningType": "Self-paced"
+    },
+    {
+      "tabTitle": "Typography",
+      "titleDetails": "The Art of Typography",
+      "textDetails": "Learn how to choose, pair and arrange fonts to make your designs readable and beautiful.",
+      "price": "$90",
+      "img": "./assets/img/img-home/doreh2.svg",
+      "category": "Graphic Design",
+      "language": "Persian",
+      "partner": "Udemy",
+      "program": "Short Course",
+      "availability": "Full",
+      "learningType": "In-person"
+    },
+    {
+      "tabTitle": "Branding",
+      "titleDetails": "Brand Identity Design",
+      "textDetails": "Design a complete brand identity including logo, colors, typography and style guide.",
+      "price": "$250",
+      "img": "./assets/img/img-home/dovreh3.svg",
+      "category": "Branding",
+      "language": "English",
+      "partner": "Coursera",
+      "program": "Diploma",
+      "availability": "Starting Soon",
+      "learningType": "Online"
+    },
+    {
+      "tabTitle": "Motion",
+      "titleDetails": "Intro to Motion Graphics",
+      "textDetails": "Bring your designs to life with basic animation principles and After Effects workflows.",
+      "price": "$300",
+      "img": "./assets/img/img-home/dovreh4.svg",
+      "category": "Motion Graphics",
+      "language": "English",
+      "partner": "Adobe",
+      "program": "Diploma",
+      "availability": "Available",
+      "learningType": "In-person"
+    }
+  ],
+  "cardBook2": [
+    {
+      "tabTitle": "Photography",
+      "titleDetails": "Photography for Beginners",
+      "textDetails": "Learn camera basics, exposure, composition and lighting to take better photos from day one.",
+      "price": "$110",
+      "img": "./assets/img/img-home/ph1.jpg",
+      "category": "Photography",
+      "language": "English",
+      "partner": "Udemy",
+      "program": "Short Course",
+      "availability": "Available",
+      "learningType": "Online"
+    },
+    {
+      "tabTitle": "Lightroom",
+      "titleDetails": "Photo Editing with Lightroom",
+      "textDetails": "Master color correction, presets and batch editing to give your photos a professional look.",
+      "price": "$130",
+      "img": "./assets/img/img-home/ph2.jpg",
+      "category": "Photography",
+      "language": "Persian",
+      "partner": "Adobe",
+      "program": "Short Course",
+      "availability": "Available",
+      "learningType": "Self-paced"
+    },
+    {
+      "tabTitle": "Portrait",
+      "titleDetails": "Portrait Photography Essentials",
+      "textDetails": "Work with natural and studio light, posing and backgrounds to capture great portraits.",
+      "price": "$160",
+      "img": "./assets/img/img-home/ph3.jpg",
+      "category": "Photography",
+      "language": "English",
+      "partner": "Coursera",
+      "program": "Certificate",
+      "availability": "Starting Soon",
+      "learningType": "In-person"
+    },
+    {
+      "tabTitle": "Video",
+      "titleDetails": "Video Shooting and Storytelling",
+      "textDetails": "Plan, shoot and frame short videos that tell a clear story with simple equipment.",
+      "price": "$190",
+      "img": "./assets/img/img-home/ph4.jpg",
+      "category": "Video Production",
+      "language": "Persian",
+      "partner": "Udemy",
+      "program": "Certificate",
+      "availability": "Available",
+      "learningType": "Online"
+    },
+    {
+      "tabTitle": "Editing",
+      "titleDetails": "Video Editing with Premiere Pro",
+      "textDetails": "Cut, arrange and polish your footage with transitions, audio and color grading.",
+      "price": "$220",
+      "img": "./assets/img/img-home/ph5.jpg",
+      "category": "Video Production",
+      "language": "English",
+      "partner": "Adobe",
+      "program": "Diploma",
+      "availability": "Full",
+      "learningType": "Online"
+    },
+    {
+      "tabTitle": "Drone",
+      "titleDetails": "Aerial Photography with Drones",
+      "textDetails": "Learn safe drone flying and how to capture stunning aerial photos and footage.",
+      "price": "$270",
+      "img": "./assets/img/img-home/ph1.jpg",
+      "category": "Photography",
+      "language": "English",
+      "partner": "Coursera",
+      "program": "Diploma",
+      "availability": "Starting Soon",
+      "learningType": "In-person"
+    }
+  ],
+  "cardBook3": [
+    {
+      "tabTitle": "English",
+      "titleDetails": "English Conversation Practice",
+      "textDetails": "Improve your speaking and listening with daily dialogues and real-life situations.",
+      "price": "$100",
+      "img": "./assets/img/img-home/lan1.jpg",
+      "category": "Languages",
+      "language": "English",
+      "partner": "Cambridge",
+      "program": "Short Course",
+      "availability": "Available",
+      "learningType": "Online"
+    },
+    {
+      "tabTitle": "IELTS",
+      "titleDetails": "IELTS Preparation Course",
+      "textDetails": "Practice all four IELTS skills with sample tests, tips and personal feedback.",
+      "price": "$180",
+      "img": "./assets/img/img-home/lan2.jpg",
+      "category": "Languages",
+      "language": "Persian",
+      "partner": "British Council",
+      "program": "Certificate",
+      "availability": "Available",
+      "learningType": "In-person"
+    },
+    {
+      "tabTitle": "German",
+      "titleDetails": "German for Beginners",
+      "textDetails": "Learn basic grammar, vocabulary and pronunciation to start speaking German confidently.",
+      "price": "$130",
+      "img": "./assets/img/img-home/lan3.jpg",
+      "category": "Languages",
+      "language": "English",
+      "partner": "Goethe Institut",
+      "program": "Short Course",
+      "availability": "Starting Soon",
+      "learningType": "Online"
+    },
+    {
+      "tabTitle": "French",
+      "titleDetails": "French Made Simple",
+      "textDetails": "Build a solid foundation in French with short lessons, audio and speaking exercises.",
+      "price": "$130",
+      "img": "./assets/img/img-home/lan4.jpg",
+      "category": "Languages",
+      "language": "Persian",
+      "partner": "Alliance Française",
+      "program": "Short Course",
+      "availability": "Full",
+      "learningType": "Self-paced"
+    },
+    {
+      "tabTitle": "Spanish",
+      "titleDetails": "Spanish from Scratch",
+      "textDetails": "Start speaking Spanish quickly with practical phrases and fun, easy exercises.",
+      "price": "$120",
+      "img": "./assets/img/img-home/lan5.jpg",
+      "category": "Languages",
+      "language": "English",
+      "partner": "Udemy",
+      "program": "Short Course",
+      "availability": "Available",
+      "learningType": "Self-paced"
+    },
+    {
+      "tabTitle": "Business",
+      "titleDetails": "Business English Essentials",
+      "textDetails": "Learn emails, meetings and presentations vocabulary for the international workplace.",
+      "price": "$210",
+      "img": "./assets/img/img-home/lan6.jpg",
+      "category": "Business",
+      "language": "English",
+      "partner": "Coursera",
+      "program": "Diploma",
+      "availability": "Starting Soon",
+      "learningType": "Online"
+    }
+  ],
+  "course": [
+    {
+      "imgCourse": "./assets/img/Course/card1.svg",
+      "titlecourse": "AWS Certified Solutions Architect",
+      "category": "Development",
+      "language": "English",
+      "partner": "Amazon",
+      "program": "Certificate",
+      "availability": "Available",
+      "learningType": "Online"
+    },
+    {
+      "imgCourse": "./assets/img/Course/card2.svg",
+      "titlecourse": "AWS Certified Solutions Architect",
+      "category": "Development",
+      "language": "Persian",
+      "partner": "Amazon",
+      "program": "Certificate",
+      "availability": "Starting Soon",
+      "learningType": "Self-paced"
+    },
+    {
+      "imgCourse": "./assets/img/Course/card3.png",
+      "titlecourse": "AWS Certified Solutions Architect",
+      "category": "Development",
+      "language": "English",
+      "partner": "Amazon",
+      "program": "Diploma",
+      "availability": "Full",
+      "learningType": "In-person"
+    }
+  ],
+  "welcomeCourses": [
+    {
+      "id": 1,
+      "title": "AWS Certified Solutions Architect",
+      "image": "./assets/img/Course/card1.svg",
+      "teacher": "Lina",
+      "teacherImage": "./assets/img/Course/linaprofile.svg",
+      "completed": 5,
+      "total": 7
+    },
+    {
+      "id": 2,
+      "title": "UI/UX Design Fundamentals",
+      "image": "./assets/img/Course/card2.svg",
+      "teacher": "Lina",
+      "teacherImage": "./assets/img/Course/linaprofile.svg",
+      "completed": 2,
+      "total": 10
+    },
+    {
+      "id": 3,
+      "title": "JavaScript from Zero to Hero",
+      "image": "./assets/img/Course/card3.png",
+      "teacher": "Lina",
+      "teacherImage": "./assets/img/Course/linaprofile.svg",
+      "completed": 8,
+      "total": 12
+    },
+    {
+      "id": 4,
+      "title": "Digital Marketing Masterclass",
+      "image": "./assets/img/Course/card1.svg",
+      "teacher": "Lina",
+      "teacherImage": "./assets/img/Course/linaprofile.svg",
+      "completed": 1,
+      "total": 6
+    },
+    {
+      "id": 5,
+      "title": "Portrait Photography",
+      "image": "./assets/img/Course/card2.svg",
+      "teacher": "Lina",
+      "teacherImage": "./assets/img/Course/linaprofile.svg",
+      "completed": 4,
+      "total": 5
+    },
+    {
+      "id": 6,
+      "title": "Business Strategy 101",
+      "image": "./assets/img/Course/card3.png",
+      "teacher": "Lina",
+      "teacherImage": "./assets/img/Course/linaprofile.svg",
+      "completed": 3,
+      "total": 9
+    }
+  ],
+  "categories": [
+    {
+      "id": 1,
+      "name": "Design",
+      "color": "#C7EBEA",
+      "img": "./assets/img/Course/categori1.svg",
+      "description": "UI/UX, graphic and brand design courses taught by working designers."
+    },
+    {
+      "id": 2,
+      "name": "Development",
+      "color": "#CFD4FA",
+      "img": "./assets/img/Course/categori2.svg",
+      "description": "Web, mobile and cloud development from your first line of code to production."
+    },
+    {
+      "id": 3,
+      "name": "Data Science",
+      "color": "#E3EEFF",
+      "img": "./assets/img/Course/categori3.svg",
+      "description": "Analyse data with Python and SQL and get started with machine learning."
+    },
+    {
+      "id": 4,
+      "name": "Business",
+      "color": "#AEF0E6",
+      "img": "./assets/img/Course/categori4.svg",
+      "description": "Management, strategy and negotiation skills for teams and founders."
+    },
+    {
+      "id": 5,
+      "name": "Marketing",
+      "color": "#FFDDB2",
+      "img": "./assets/img/Course/categori5.svg",
+      "description": "Digital marketing, SEO and social media strategies that grow audiences."
+    },
+    {
+      "id": 6,
+      "name": "Photography",
+      "color": "#F9CFCB",
+      "img": "./assets/img/Course/categori6.svg",
+      "description": "Learn composition, lighting and editing with hands-on assignments."
+    },
+    {
+      "id": 7,
+      "name": "Acting",
+      "color": "#BDBDC9",
+      "img": "./assets/img/Course/categori7.svg",
+      "description": "Build confidence on camera and on stage with voice and movement training."
+    },
+    {
+      "id": 8,
+      "name": "Finance",
+      "color": "#AEF0E6",
+      "img": "./assets/img/Course/categori8.svg",
+      "description": "Personal finance, accounting and investing explained in plain language."
+    }
+  ],
+  "courses": [
+    {
+      "id": 1,
+      "title": "UI/UX Design Fundamentals",
+      "categoryId": 1,
+      "category": "Design",
+      "duration": "3 Month",
+      "description": "Learn user research, wireframing and prototyping from scratch.",
+      "teacher": "Sophia Martin",
+      "teacherImage": "https://i.pravatar.cc/150?img=11",
+      "oldPrice": 100,
+      "price": 80,
+      "img": "./assets/img/Course/recommend2.jpg",
+      "recommended": true,
+      "language": "English",
+      "partner": "Google",
+      "program": "Certificate",
+      "availability": "Available",
+      "count": "80",
+      "learningType": "Online"
+    },
+    {
+      "id": 2,
+      "title": "Brand Identity Design",
+      "categoryId": 1,
+      "category": "Design",
+      "duration": "2 Month",
+      "description": "Create a logo, colour palette and brand guidelines for a real company.",
+      "teacher": "Daniel Reyes",
+      "teacherImage": "https://i.pravatar.cc/150?img=12",
+      "oldPrice": 120,
+      "price": 90,
+      "img": "./assets/img/Course/ho.jpg",
+      "recommended": false,
+      "language": "Persian",
+      "partner": "Adobe",
+      "program": "Short Course",
+      "availability": "Starting Soon",
+      "count": "30",
+      "learningType": "Self-paced"
+    },
+    {
+      "id": 3,
+      "title": "JavaScript from Zero to Hero",
+      "categoryId": 2,
+      "category": "Development",
+      "duration": "3 Month",
+      "description": "Master the fundamentals of JavaScript with hands-on projects.",
+      "teacher": "Priya Nair",
+      "teacherImage": "https://i.pravatar.cc/150?img=13",
+      "oldPrice": 90,
+      "price": 69,
+      "img": "./assets/img/Course/recommend1.jpg",
+      "recommended": true,
+      "language": "English",
+      "partner": "Coursera",
+      "program": "Certificate",
+      "availability": "Available",
+      "count": "70",
+      "learningType": "Online"
+    },
+    {
+      "id": 4,
+      "title": "AWS Certified Solutions Architect",
+      "categoryId": 2,
+      "category": "Development",
+      "duration": "4 Month",
+      "description": "Prepare for the AWS exam with guided labs and practice questions.",
+      "teacher": "Marcus Webb",
+      "teacherImage": "https://i.pravatar.cc/150?img=14",
+      "oldPrice": 140,
+      "price": 99,
+      "img": "./assets/img/Course/recommend3.jpg",
+      "recommended": true,
+      "language": "English",
+      "partner": "Amazon",
+      "program": "Diploma",
+      "availability": "Available",
+      "count": "40",
+      "learningType": "In-person"
+    },
+    {
+      "id": 5,
+      "title": "Python for Data Analysis",
+      "categoryId": 3,
+      "category": "Data Science",
+      "duration": "3 Month",
+      "description": "Clean, explore and visualise real datasets with pandas and Matplotlib.",
+      "teacher": "Elena Petrova",
+      "teacherImage": "https://i.pravatar.cc/150?img=15",
+      "oldPrice": 100,
+      "price": 79,
+      "img": "./assets/img/Course/recommend4.jpg",
+      "recommended": true,
+      "language": "Persian",
+      "partner": "Udemy",
+      "program": "Certificate",
+      "availability": "Starting Soon",
+      "count": "30",
+      "learningType": "Online"
+    },
+    {
+      "id": 6,
+      "title": "SQL Essentials",
+      "categoryId": 3,
+      "category": "Data Science",
+      "duration": "2 Month",
+      "description": "Query and combine data with confidence using SQL.",
+      "teacher": "Elena Petrova",
+      "teacherImage": "https://i.pravatar.cc/150?img=15",
+      "oldPrice": 70,
+      "price": 49,
+      "img": "./assets/img/Course/card3.png",
+      "recommended": false,
+      "language": "English",
+      "partner": "Microsoft",
+      "program": "Short Course",
+      "availability": "Available",
+      "count": "30",
+      "learningType": "Self-paced"
+    },
+    {
+      "id": 7,
+      "title": "Project Management Essentials",
+      "categoryId": 4,
+      "category": "Business",
+      "duration": "2 Month",
+      "description": "Plan, run and deliver projects on time and on budget.",
+      "teacher": "James Okafor",
+      "teacherImage": "https://i.pravatar.cc/150?img=16",
+      "oldPrice": 90,
+      "price": 69,
+      "img": "./assets/img/Course/card1.svg",
+      "recommended": true,
+      "language": "English",
+      "partner": "LinkedIn",
+      "program": "Certificate",
+      "availability": "Full",
+      "count": "40",
+      "learningType": "Online"
+    },
+    {
+      "id": 8,
+      "title": "Negotiation Skills",
+      "categoryId": 4,
+      "category": "Business",
+      "duration": "1 Month",
+      "description": "Prepare and run negotiations with clear, practical frameworks.",
+      "teacher": "James Okafor",
+      "teacherImage": "https://i.pravatar.cc/150?img=16",
+      "oldPrice": 70,
+      "price": 49,
+      "img": "./assets/img/Course/card2.svg",
+      "recommended": false,
+      "language": "Persian",
+      "partner": "Coursera",
+      "program": "Short Course",
+      "availability": "Available",
+      "count": "50",
+      "learningType": "In-person"
+    },
+    {
+      "id": 9,
+      "title": "Digital Marketing Masterclass",
+      "categoryId": 5,
+      "category": "Marketing",
+      "duration": "3 Month",
+      "description": "A complete introduction to SEO, content, email and paid advertising.",
+      "teacher": "Hannah Schmidt",
+      "teacherImage": "https://i.pravatar.cc/150?img=17",
+      "oldPrice": 120,
+      "price": 89,
+      "img": "./assets/img/Course/card3.png",
+      "recommended": true,
+      "language": "English",
+      "partner": "Meta",
+      "program": "Diploma",
+      "availability": "Starting Soon",
+      "count": "60",
+      "learningType": "Online"
+    },
+    {
+      "id": 10,
+      "title": "SEO Step by Step",
+      "categoryId": 5,
+      "category": "Marketing",
+      "duration": "2 Month",
+      "description": "Rank higher with keyword research and on-page optimisation.",
+      "teacher": "Hannah Schmidt",
+      "teacherImage": "https://i.pravatar.cc/150?img=17",
+      "oldPrice": 80,
+      "price": 59,
+      "img": "./assets/img/Course/card1.svg",
+      "recommended": false,
+      "language": "Persian",
+      "partner": "Google",
+      "program": "Short Course",
+      "availability": "Available",
+      "count": "70",
+      "learningType": "Self-paced"
+    },
+    {
+      "id": 11,
+      "title": "Portrait Photography",
+      "categoryId": 6,
+      "category": "Photography",
+      "duration": "2 Month",
+      "description": "Shoot flattering portraits with natural and studio light.",
+      "teacher": "Kenji Watanabe",
+      "teacherImage": "https://i.pravatar.cc/150?img=18",
+      "oldPrice": 80,
+      "price": 59,
+      "img": "./assets/img/Course/card2.svg",
+      "recommended": true,
+      "language": "English",
+      "partner": "Adobe",
+      "program": "Certificate",
+      "availability": "Available",
+      "count": "80",
+      "learningType": "In-person"
+    },
+    {
+      "id": 12,
+      "title": "Lightroom Editing Workflow",
+      "categoryId": 6,
+      "category": "Photography",
+      "duration": "1 Month",
+      "description": "Organise, edit and export your photos faster with a repeatable workflow.",
+      "teacher": "Kenji Watanabe",
+      "teacherImage": "https://i.pravatar.cc/150?img=18",
+      "oldPrice": 70,
+      "price": 49,
+      "img": "./assets/img/Course/card3.png",
+      "recommended": false,
+      "language": "Persian",
+      "partner": "Adobe",
+      "program": "Short Course",
+      "availability": "Starting Soon",
+      "count": "90",
+      "learningType": "Online"
+    },
+    {
+      "id": 13,
+      "title": "Acting for Camera",
+      "categoryId": 7,
+      "category": "Acting",
+      "duration": "2 Month",
+      "description": "Adapt your acting to the screen with self-tapes and scene study.",
+      "teacher": "Olivia Bennett",
+      "teacherImage": "https://i.pravatar.cc/150?img=19",
+      "oldPrice": 100,
+      "price": 79,
+      "img": "./assets/img/Course/card1.svg",
+      "recommended": false,
+      "language": "English",
+      "partner": "Udemy",
+      "program": "Diploma",
+      "availability": "Full",
+      "count": "80",
+      "learningType": "In-person"
+    },
+    {
+      "id": 14,
+      "title": "Voice and Speech Training",
+      "categoryId": 7,
+      "category": "Acting",
+      "duration": "2 Month",
+      "description": "Strengthen breath, tone and clarity with daily vocal exercises.",
+      "teacher": "Olivia Bennett",
+      "teacherImage": "https://i.pravatar.cc/150?img=19",
+      "oldPrice": 80,
+      "price": 59,
+      "img": "./assets/img/Course/card2.svg",
+      "recommended": false,
+      "language": "Persian",
+      "partner": "Udemy",
+      "program": "Short Course",
+      "availability": "Available",
+      "count": "10",
+      "learningType": "Self-paced"
+    },
+    {
+      "id": 15,
+      "title": "Personal Finance Fundamentals",
+      "categoryId": 8,
+      "category": "Finance",
+      "duration": "2 Month",
+      "description": "Budget, save and manage debt with a clear and simple plan.",
+      "teacher": "Omar Haddad",
+      "teacherImage": "https://i.pravatar.cc/150?img=20",
+      "oldPrice": 70,
+      "price": 49,
+      "img": "./assets/img/Course/card3.png",
+      "recommended": true,
+      "language": "English",
+      "partner": "LinkedIn",
+      "program": "Certificate",
+      "availability": "Available",
+      "count": "20",
+      "learningType": "Online"
+    },
+    {
+      "id": 16,
+      "title": "Investing for Beginners",
+      "categoryId": 8,
+      "category": "Finance",
+      "duration": "2 Month",
+      "description": "Understand risk, diversification and long-term investing.",
+      "teacher": "Omar Haddad",
+      "teacherImage": "https://i.pravatar.cc/150?img=20",
+      "oldPrice": 80,
+      "price": 59,
+      "img": "./assets/img/Course/card1.svg",
+      "recommended": false,
+      "language": "Persian",
+      "partner": "Coursera",
+      "program": "Diploma",
+      "availability": "Starting Soon",
+      "count": "30",
+      "learningType": "Self-paced"
+    }
+  ],
+  "development": [
+    {
+      "id": 17,
+      "title": "Time Management and Deep Focus",
+      "categoryId": 9,
+      "category": "Personal Development",
+      "duration": "1 Month",
+      "description": "Build daily routines, eliminate distractions and plan realistic weekly priorities.",
+      "teacher": "Claire Bennett",
+      "teacherImage": "https://i.pravatar.cc/150?img=21",
+      "oldPrice": 90,
+      "price": 69,
+      "img": "./assets/img/Course/development1.jpg",
+      "recommended": false,
+      "language": "English",
+      "partner": "Coursera",
+      "program": "Short Course",
+      "availability": "Available",
+      "learningType": "Online"
+    },
+    {
+      "id": 18,
+      "title": "Effective Communication and Speaking",
+      "categoryId": 9,
+      "category": "Personal Development",
+      "duration": "2 Month",
+      "description": "Express ideas clearly in meetings, presentations and everyday conversations.",
+      "teacher": "Claire Bennett",
+      "teacherImage": "https://i.pravatar.cc/150?img=21",
+      "oldPrice": 100,
+      "price": 75,
+      "img": "./assets/img/Course/development2.jpg",
+      "recommended": true,
+      "language": "Persian",
+      "partner": "LinkedIn",
+      "program": "Certificate",
+      "availability": "Starting Soon",
+      "learningType": "In-person"
+    },
+    {
+      "id": 19,
+      "title": "Goal Setting and Habit Building",
+      "categoryId": 9,
+      "category": "Personal Development",
+      "duration": "1 Month",
+      "description": "Turn long-term goals into steady daily habits with simple tracking systems.",
+      "teacher": "Liam Gallagher",
+      "teacherImage": "https://i.pravatar.cc/150?img=22",
+      "oldPrice": 80,
+      "price": 59,
+      "img": "./assets/img/Course/development3.jpg",
+      "recommended": false,
+      "language": "English",
+      "partner": "Udemy",
+      "program": "Short Course",
+      "availability": "Available",
+      "learningType": "Self-paced"
+    },
+    {
+      "id": 20,
+      "title": "Critical Thinking and Self-Learning",
+      "categoryId": 9,
+      "category": "Personal Development",
+      "duration": "2 Month",
+      "description": "Evaluate information objectively, question assumptions and learn independently.",
+      "teacher": "Liam Gallagher",
+      "teacherImage": "https://i.pravatar.cc/150?img=22",
+      "oldPrice": 110,
+      "price": 79,
+      "img": "./assets/img/Course/development4.jpg",
+      "recommended": true,
+      "language": "Persian",
+      "partner": "Coursera",
+      "program": "Diploma",
+      "availability": "Full",
+      "learningType": "Online"
+    },
+    {
+      "id": 21,
+      "title": "Problem Solving and Decision Making",
+      "categoryId": 9,
+      "category": "Personal Development",
+      "duration": "2 Month",
+      "description": "Break down complex problems and make confident choices under uncertainty.",
+      "teacher": "Nadia Mansour",
+      "teacherImage": "https://i.pravatar.cc/150?img=23",
+      "oldPrice": 95,
+      "price": 69,
+      "img": "./assets/img/Course/development5.jpg",
+      "recommended": false,
+      "language": "English",
+      "partner": "Microsoft",
+      "program": "Certificate",
+      "availability": "Available",
+      "learningType": "In-person"
+    },
+    {
+      "id": 22,
+      "title": "Resilience and Stress Management",
+      "categoryId": 9,
+      "category": "Personal Development",
+      "duration": "1 Month",
+      "description": "Stay calm under pressure and recover steadily during demanding periods.",
+      "teacher": "Nadia Mansour",
+      "teacherImage": "https://i.pravatar.cc/150?img=23",
+      "oldPrice": 85,
+      "price": 65,
+      "img": "./assets/img/Course/cours1.svg",
+      "recommended": false,
+      "language": "Persian",
+      "partner": "Google",
+      "program": "Short Course",
+      "availability": "Starting Soon",
+      "learningType": "Self-paced"
+    }
+  ],
+  "studentViewing": [
+    {
+      "id": 3,
+      "title": "JavaScript from Zero to Hero",
+      "categoryId": 2,
+      "category": "Development",
+      "duration": "3 Month",
+      "description": "Master the fundamentals of JavaScript with hands-on projects.",
+      "teacher": "Priya Nair",
+      "teacherImage": "https://i.pravatar.cc/150?img=13",
+      "oldPrice": 90,
+      "price": 69,
+      "img": "./assets/img/Course/recommend1.jpg",
+      "recommended": true
+    },
+    {
+      "id": 5,
+      "title": "Python for Data Analysis",
+      "categoryId": 3,
+      "category": "Data Science",
+      "duration": "3 Month",
+      "description": "Clean, explore and visualise real datasets with pandas and Matplotlib.",
+      "teacher": "Elena Petrova",
+      "teacherImage": "https://i.pravatar.cc/150?img=15",
+      "oldPrice": 100,
+      "price": 79,
+      "img": "./assets/img/Course/recommend4.jpg",
+      "recommended": true
+    },
+    {
+      "id": 7,
+      "title": "Project Management Essentials",
+      "categoryId": 4,
+      "category": "Business",
+      "duration": "2 Month",
+      "description": "Plan, run and deliver projects on time and on budget.",
+      "teacher": "James Okafor",
+      "teacherImage": "https://i.pravatar.cc/150?img=16",
+      "oldPrice": 90,
+      "price": 69,
+      "img": "./assets/img/Course/card1.svg",
+      "recommended": true
+    },
+    {
+      "id": 9,
+      "title": "Digital Marketing Masterclass",
+      "categoryId": 5,
+      "category": "Marketing",
+      "duration": "3 Month",
+      "description": "A complete introduction to SEO, content, email and paid advertising.",
+      "teacher": "Hannah Schmidt",
+      "teacherImage": "https://i.pravatar.cc/150?img=17",
+      "oldPrice": 120,
+      "price": 89,
+      "img": "./assets/img/Course/card3.png",
+      "recommended": true
+    },
+    {
+      "id": 11,
+      "title": "Portrait Photography",
+      "categoryId": 6,
+      "category": "Photography",
+      "duration": "2 Month",
+      "description": "Shoot flattering portraits with natural and studio light.",
+      "teacher": "Kenji Watanabe",
+      "teacherImage": "https://i.pravatar.cc/150?img=18",
+      "oldPrice": 80,
+      "price": 59,
+      "img": "./assets/img/Course/card2.svg",
+      "recommended": true
+    },
+    {
+      "id": 15,
+      "title": "Personal Finance Fundamentals",
+      "categoryId": 8,
+      "category": "Finance",
+      "duration": "2 Month",
+      "description": "Budget, save and manage debt with a clear and simple plan.",
+      "teacher": "Omar Haddad",
+      "teacherImage": "https://i.pravatar.cc/150?img=20",
+      "oldPrice": 70,
+      "price": 49,
+      "img": "./assets/img/Course/card3.png",
+      "recommended": true
+    },
+    {
+      "id": 18,
+      "title": "Effective Communication and Speaking",
+      "categoryId": 9,
+      "category": "Personal Development",
+      "duration": "2 Month",
+      "description": "Express ideas clearly in meetings, presentations and everyday conversations.",
+      "teacher": "Claire Bennett",
+      "teacherImage": "https://i.pravatar.cc/150?img=21",
+      "oldPrice": 100,
+      "price": 75,
+      "img": "./assets/img/Course/development2.jpg",
+      "recommended": true
+    },
+    {
+      "id": 20,
+      "title": "Critical Thinking and Self-Learning",
+      "categoryId": 9,
+      "category": "Personal Development",
+      "duration": "2 Month",
+      "description": "Evaluate information objectively, question assumptions and learn independently.",
+      "teacher": "Liam Gallagher",
+      "teacherImage": "https://i.pravatar.cc/150?img=22",
+      "oldPrice": 110,
+      "price": 79,
+      "img": "./assets/img/Course/development4.jpg",
+      "recommended": true
+    }
+  ],
   "allProducts": [
     {
       "id": 1,
@@ -1267,7 +1771,7 @@
     {
       "id": 44,
       "title": "Resilience and Stress Management",
-      "img": "./assets/img/Course/development6.jpg",
+      "img": "./assets/img/Course/cours1.svg",
       "price": 65,
       "oldPrice": 85,
       "description": "Stay calm under pressure and recover steadily during demanding periods.",
@@ -1281,7 +1785,64 @@
       "availability": "Starting Soon",
       "learningType": "Self-paced",
       "recommended": false,
-      "section": "development"
+      "section": "development",
+      "overview": {
+        "about": "Learn practical techniques to stay calm under pressure, manage daily stress and recover quickly after demanding periods. The course combines short lessons with simple daily exercises you can apply right away.",
+        "learn": [
+          "Recognize the early signs of stress and burnout",
+          "Use breathing and focus techniques to stay calm",
+          "Build daily habits that improve your resilience",
+          "Recover faster after setbacks and busy periods"
+        ]
+      },
+      "curriculum": [
+        {
+          "title": "Understanding Stress",
+          "lessons": 5,
+          "duration": "45m"
+        },
+        {
+          "title": "Calming Techniques",
+          "lessons": 7,
+          "duration": "1h 10m"
+        },
+        {
+          "title": "Building Daily Habits",
+          "lessons": 6,
+          "duration": "55m"
+        },
+        {
+          "title": "Recovery and Balance",
+          "lessons": 6,
+          "duration": "50m"
+        }
+      ],
+      "instructor": {
+        "title": "Personal Development Coach",
+        "bio": "Tomara has years of experience coaching people to manage stress and build healthy routines. Her lessons are short, practical and easy to follow."
+      },
+      "rating": {
+        "average": 4,
+        "bars": [
+          80,
+          65,
+          40,
+          20,
+          10
+        ]
+      },
+      "reviews": [
+        {
+          "name": "Lina",
+          "time": "3 Month",
+          "text": "Very practical course. The daily exercises helped me stay calm during busy weeks."
+        },
+        {
+          "name": "Sara",
+          "time": "1 Month",
+          "text": "Short lessons and clear explanations. I could apply everything right away."
+        }
+      ]
     }
   ],
   "instructors": [
@@ -1341,508 +1902,522 @@
     }
   ],
   "booksTeacher1": [
-  {
-    "id": 1,
-    "instructorId": 1,
-    "title": "Build Your Dream Network",
-    "image": "./assets/img/instructor-profile/book-techer1.svg",
-    "price": 24
-  },
-  {
-    "id": 2,
-    "instructorId": 1,
-    "title": "Visible Learning for Literacy",
-    "image": "./assets/img/instructor-profile/book-techer2.svg",
-    "price": 24
-  },
-  {
-    "id": 3,
-    "instructorId": 1,
-    "title": "The New Rules of Work",
-    "image": "./assets/img/instructor-profile/book-techer3.svg",
-    "price": 24
-  },
-  {
-    "id": 4,
-    "instructorId": 1,
-    "title": "Pivot",
-    "image": "./assets/img/instructor-profile/book-techer4.svg",
-    "price": 24
-  },
-  {
-    "id": 5,
-    "instructorId": 1,
-    "title": "Learning & Development",
-    "image": "./assets/img/instructor-profile/book-techer5.svg",
-    "price": 24
-  },
-  {
-    "id": 6,
-    "instructorId": 1,
-    "title": "Visible Learning Workbook",
-    "image": "./assets/img/instructor-profile/book-techer6.svg",
-    "price": 24
-  },{
-  "id": 7,
-  "instructorId": 1,
-  "title": "Atomic Habits",
-  "image": "./assets/img/instructor-profile/book-teacher1-7.jpg",
-  "price": 24
-},
-{
-  "id": 8,
-  "instructorId": 1,
-  "title": "Deep Work",
-  "image": "./assets/img/instructor-profile/bppk-teacher1-8.jpg",
-  "price": 24
-},
-{
-  "id": 9,
-  "instructorId": 1,
-  "title": "Drive",
-  "image": "./assets/img/instructor-profile/book-teacher1-9jpg.jpg",
-  "price": 24
-},
-{
-  "id": 10,
-  "instructorId": 1,
-  "title": "Mindset",
-  "image": "./assets/img/instructor-profile/book-techer1-10.jpg",
-  "price": 24
-},
-{
-  "id": 11,
-  "instructorId": 1,
-  "title": "Make It Stick",
-  "image": "./assets/img/instructor-profile/bppk-techer1-11.jpg",
-  "price": 24
-},
-{
-  "id": 12,
-  "instructorId": 1,
-  "title": "Grit",
-  "image": "./assets/img/instructor-profile/book-techer1-12.jpg",
-  "price": 24
-},
-{
-  "id": 13,
-  "instructorId": 1,
-  "title": "Thinking, Fast and Slow",
-  "image": "./assets/img/instructor-profile/book13.jpg",
-  "price": 24
-},
-{
-  "id": 14,
-  "instructorId": 1,
-  "title": "Range",
-  "image": "./assets/img/instructor-profile/book14.jpg",
-  "price": 24
-},
-{
-  "id": 15,
-  "instructorId": 1,
-  "title": "Educated",
-  "image": "./assets/img/instructor-profile/book15.jpg",
-  "price": 24
-},
-{
-  "id": 16,
-  "instructorId": 1,
-  "title": "Quiet",
-  "image": "./assets/img/instructor-profile/book16.jpg",
-  "price": 24
-},
-{
-  "id": 17,
-  "instructorId": 1,
-  "title": "Outliers",
-  "image": "./assets/img/instructor-profile/book117.jpg",
-  "price": 24
-},
-{
-  "id": 18,
-  "instructorId": 1,
-  "title": "The Power of Habit",
-  "image": "./assets/img/instructor-profile/book18.jpg",
-  "price": 24
+    {
+      "id": 1,
+      "instructorId": 1,
+      "title": "Build Your Dream Network",
+      "image": "./assets/img/instructor-profile/book-techer1.svg",
+      "price": 24
+    },
+    {
+      "id": 2,
+      "instructorId": 1,
+      "title": "Visible Learning for Literacy",
+      "image": "./assets/img/instructor-profile/book-techer2.svg",
+      "price": 24
+    },
+    {
+      "id": 3,
+      "instructorId": 1,
+      "title": "The New Rules of Work",
+      "image": "./assets/img/instructor-profile/book-techer3.svg",
+      "price": 24
+    },
+    {
+      "id": 4,
+      "instructorId": 1,
+      "title": "Pivot",
+      "image": "./assets/img/instructor-profile/book-techer4.svg",
+      "price": 24
+    },
+    {
+      "id": 5,
+      "instructorId": 1,
+      "title": "Learning & Development",
+      "image": "./assets/img/instructor-profile/book-techer5.svg",
+      "price": 24
+    },
+    {
+      "id": 6,
+      "instructorId": 1,
+      "title": "Visible Learning Workbook",
+      "image": "./assets/img/instructor-profile/book-techer6.svg",
+      "price": 24
+    },
+    {
+      "id": 7,
+      "instructorId": 1,
+      "title": "Atomic Habits",
+      "image": "./assets/img/instructor-profile/book-teacher1-7.jpg",
+      "price": 24
+    },
+    {
+      "id": 8,
+      "instructorId": 1,
+      "title": "Deep Work",
+      "image": "./assets/img/instructor-profile/bppk-teacher1-8.jpg",
+      "price": 24
+    },
+    {
+      "id": 9,
+      "instructorId": 1,
+      "title": "Drive",
+      "image": "./assets/img/instructor-profile/book-teacher1-9jpg.jpg",
+      "price": 24
+    },
+    {
+      "id": 10,
+      "instructorId": 1,
+      "title": "Mindset",
+      "image": "./assets/img/instructor-profile/book-techer1-10.jpg",
+      "price": 24
+    },
+    {
+      "id": 11,
+      "instructorId": 1,
+      "title": "Make It Stick",
+      "image": "./assets/img/instructor-profile/bppk-techer1-11.jpg",
+      "price": 24
+    },
+    {
+      "id": 12,
+      "instructorId": 1,
+      "title": "Grit",
+      "image": "./assets/img/instructor-profile/book-techer1-12.jpg",
+      "price": 24
+    },
+    {
+      "id": 13,
+      "instructorId": 1,
+      "title": "Thinking, Fast and Slow",
+      "image": "./assets/img/instructor-profile/book13.jpg",
+      "price": 24
+    },
+    {
+      "id": 14,
+      "instructorId": 1,
+      "title": "Range",
+      "image": "./assets/img/instructor-profile/book14.jpg",
+      "price": 24
+    },
+    {
+      "id": 15,
+      "instructorId": 1,
+      "title": "Educated",
+      "image": "./assets/img/instructor-profile/book15.jpg",
+      "price": 24
+    },
+    {
+      "id": 16,
+      "instructorId": 1,
+      "title": "Quiet",
+      "image": "./assets/img/instructor-profile/book16.jpg",
+      "price": 24
+    },
+    {
+      "id": 17,
+      "instructorId": 1,
+      "title": "Outliers",
+      "image": "./assets/img/instructor-profile/book117.jpg",
+      "price": 24
+    },
+    {
+      "id": 18,
+      "instructorId": 1,
+      "title": "The Power of Habit",
+      "image": "./assets/img/instructor-profile/book18.jpg",
+      "price": 24
+    }
+  ],
+  "notesTeacher1": [
+    {
+      "id": 1,
+      "instructorId": 1,
+      "title": "Key Themes in Literature: Semester 1",
+      "type": "Summary",
+      "pages": 15,
+      "format": "PDF",
+      "file": "./assets/files/key-themes.pdf"
+    },
+    {
+      "id": 2,
+      "instructorId": 1,
+      "title": "Character Analysis Deep Dive: Great Expectations",
+      "type": "Study Guide",
+      "pages": 28,
+      "format": "PDF",
+      "file": "./assets/files/character-analysis.pdf"
+    },
+    {
+      "id": 3,
+      "instructorId": 1,
+      "title": "Literary Devices Cheat Sheet",
+      "type": "Reference",
+      "pages": 4,
+      "format": "PDF",
+      "file": "./assets/files/literary-devices.pdf"
+    },
+    {
+      "id": 4,
+      "instructorId": 1,
+      "title": "Romanticism vs. Victorian Age: Comparison",
+      "type": "Summary",
+      "pages": 12,
+      "format": "PDF",
+      "file": "./assets/files/romanticism-victorian.pdf"
+    },
+    {
+      "id": 5,
+      "instructorId": 1,
+      "title": "Plot Structure & Narrative Arcs: Analysis",
+      "type": "Study Guide",
+      "pages": 19,
+      "format": "PDF",
+      "file": "./assets/files/plot-structure.pdf"
+    },
+    {
+      "id": 6,
+      "instructorId": 1,
+      "title": "Key Quotations: Modern American Fiction",
+      "type": "Reference",
+      "pages": 6,
+      "format": "PDF",
+      "file": "./assets/files/key-quotations.pdf"
+    }
+  ],
+  "projectsTeacher1": [
+    {
+      "id": 1,
+      "instructorId": 1,
+      "title": "Modernist Poetry Anthology",
+      "description": "A collaborative digital collection of early 20th-century poetry and analysis.",
+      "category": "Literature Research",
+      "tags": [
+        "Research",
+        "Group Project",
+        "Intermediate"
+      ],
+      "image": "./assets/img/instructor-profile/1.jpg"
+    },
+    {
+      "id": 2,
+      "instructorId": 1,
+      "title": "Victorian Era Digital Archive",
+      "description": "A curated digital repository of Victorian literature, culture, and societal history.",
+      "category": "Literature Research",
+      "tags": [
+        "Research",
+        "Archive",
+        "Advanced"
+      ],
+      "image": "./assets/img/instructor-profile/pro4.png"
+    },
+    {
+      "id": 3,
+      "instructorId": 1,
+      "title": "Interactive Character Map",
+      "description": "A visual, interactive tool tracing character relationships in complex novels.",
+      "category": "Case Studies",
+      "tags": [
+        "Creative",
+        "Individual",
+        "Beginner"
+      ],
+      "image": "./assets/img/instructor-profile/2pro.jpg"
+    },
+    {
+      "id": 4,
+      "instructorId": 1,
+      "title": "Comparative Literature Essay",
+      "description": "A deep dive comparing thematic elements between classic and modern literature.",
+      "category": "Literature Research",
+      "tags": [
+        "Writing",
+        "Analysis",
+        "Advanced"
+      ],
+      "image": "./assets/img/instructor-profile/pro3.jpg"
+    },
+    {
+      "id": 5,
+      "instructorId": 1,
+      "title": "Drama Script Adaptation",
+      "description": "Transforming classic literary narratives into engaging stage and screenplays.",
+      "category": "Creative Writing",
+      "tags": [
+        "Creative",
+        "Group Project",
+        "Intermediate"
+      ],
+      "image": "./assets/img/instructor-profile/pro5.png"
+    },
+    {
+      "id": 6,
+      "instructorId": 1,
+      "title": "Literary Criticism Portfolio",
+      "description": "A comprehensive collection of academic essays and critical interpretations.",
+      "category": "Capstone",
+      "tags": [
+        "Research",
+        "Individual",
+        "Advanced"
+      ],
+      "image": "./assets/img/instructor-profile/pro6.png"
+    }
+  ],
+  "notesTeacher1": [
+    {
+      "id": 1,
+      "instructorId": 1,
+      "title": "Key Themes in Literature: Semester 1",
+      "type": "Summary",
+      "category": "Literature 101",
+      "pages": 15,
+      "format": "PDF",
+      "file": "./assets/files/key-themes.pdf"
+    },
+    {
+      "id": 2,
+      "instructorId": 1,
+      "title": "Character Analysis Deep Dive: Great Expectations",
+      "type": "Study Guide",
+      "category": "Advanced Lit",
+      "pages": 28,
+      "format": "PDF",
+      "file": "./assets/files/character-analysis.pdf"
+    },
+    {
+      "id": 3,
+      "instructorId": 1,
+      "title": "Literary Devices Cheat Sheet",
+      "type": "Reference",
+      "category": "Cheat Sheets",
+      "pages": 4,
+      "format": "PDF",
+      "file": "./assets/files/literary-devices.pdf"
+    },
+    {
+      "id": 4,
+      "instructorId": 1,
+      "title": "Romanticism vs. Victorian Age: Comparison",
+      "type": "Summary",
+      "category": "Summary Sheets",
+      "pages": 12,
+      "format": "PDF",
+      "file": "./assets/files/romanticism-victorian.pdf"
+    },
+    {
+      "id": 5,
+      "instructorId": 1,
+      "title": "Plot Structure & Narrative Arcs: Analysis",
+      "type": "Study Guide",
+      "category": "Advanced Lit",
+      "pages": 19,
+      "format": "PDF",
+      "file": "./assets/files/plot-structure.pdf"
+    },
+    {
+      "id": 6,
+      "instructorId": 1,
+      "title": "Key Quotations: Modern American Fiction",
+      "type": "Reference",
+      "category": "Cheat Sheets",
+      "pages": 6,
+      "format": "PDF",
+      "file": "./assets/files/key-quotations.pdf"
+    }
+  ],
+  "podcastsTeacher1": [
+    {
+      "id": 1,
+      "instructorId": 1,
+      "title": "Why We Still Read Dickens",
+      "episode": 12,
+      "duration": "32 min",
+      "date": "Nov 12, 2026",
+      "description": "How Victorian novels still shape the way we think about class, ambition and growing up.",
+      "image": "./assets/img/instructor-profile/podcast1.png",
+      "audio": "./assets/audio/podcast-sample.mp3"
+    },
+    {
+      "id": 2,
+      "instructorId": 1,
+      "title": "Poetry in the Age of Social Media",
+      "episode": 11,
+      "duration": "27 min",
+      "date": "Nov 5, 2026",
+      "description": "Does short-form writing make poetry better, worse or simply different?",
+      "image": "./assets/img/instructor-profile/podcast2.png",
+      "audio": "./assets/audio/podcast-sample.mp3"
+    },
+    {
+      "id": 3,
+      "instructorId": 1,
+      "title": "How to Write a Strong Literary Essay",
+      "episode": 10,
+      "duration": "41 min",
+      "date": "Oct 29, 2026",
+      "description": "From thesis statement to final paragraph: a step-by-step approach for students.",
+      "image": "./assets/img/instructor-profile/podcast3.png",
+      "audio": "./assets/audio/podcast-sample.mp3"
+    },
+    {
+      "id": 4,
+      "instructorId": 1,
+      "title": "The Unreliable Narrator Explained",
+      "episode": 9,
+      "duration": "35 min",
+      "date": "Oct 22, 2026",
+      "description": "What happens when the storyteller cannot be trusted, and why writers love it.",
+      "image": "./assets/img/instructor-profile/podcast4.png",
+      "audio": "./assets/audio/podcast-sample.mp3"
+    },
+    {
+      "id": 5,
+      "instructorId": 1,
+      "title": "Romantic Poets and the Power of Nature",
+      "episode": 8,
+      "duration": "29 min",
+      "date": "Oct 15, 2026",
+      "description": "Wordsworth, Keats and Shelley on imagination, emotion and the natural world.",
+      "image": "./assets/img/instructor-profile/podcast5.png",
+      "audio": "./assets/audio/podcast-sample.mp3"
+    },
+    {
+      "id": 6,
+      "instructorId": 1,
+      "title": "Studying Smarter: Notes for Literature Exams",
+      "episode": 7,
+      "duration": "38 min",
+      "date": "Oct 8, 2026",
+      "description": "Practical ways to organize notes, quotations and themes before an exam.",
+      "image": "./assets/img/instructor-profile/podcast6.png",
+      "audio": "./assets/audio/podcast-sample.mp3"
+    }
+  ],
+  "reviewsTeacher1": [
+    {
+      "id": 1,
+      "instructorId": 1,
+      "name": "Emily Carter",
+      "date": "Nov 10, 2026",
+      "rating": 5,
+      "comment": "John explains difficult texts in a way that finally makes sense. His essay feedback improved my grades within a month."
+    },
+    {
+      "id": 2,
+      "instructorId": 1,
+      "name": "Daniel Moore",
+      "date": "Nov 3, 2026",
+      "rating": 5,
+      "comment": "Clear, organized and always encouraging. The notes he shares after each class are a lifesaver before exams."
+    },
+    {
+      "id": 3,
+      "instructorId": 1,
+      "name": "Sophie Bennett",
+      "date": "Oct 27, 2026",
+      "rating": 4,
+      "comment": "Great discussions and a lot of useful reading. I would love a few more practice assignments."
+    },
+    {
+      "id": 4,
+      "instructorId": 1,
+      "name": "Liam Walker",
+      "date": "Oct 19, 2026",
+      "rating": 5,
+      "comment": "The podcast episodes and the course together gave me a much deeper understanding of Victorian novels."
+    },
+    {
+      "id": 5,
+      "instructorId": 1,
+      "name": "Olivia Hughes",
+      "date": "Oct 12, 2026",
+      "rating": 4,
+      "comment": "Friendly and patient. The pace is sometimes fast, but the recordings make it easy to catch up."
+    },
+    {
+      "id": 6,
+      "instructorId": 1,
+      "name": "Noah Turner",
+      "date": "Oct 4, 2026",
+      "rating": 5,
+      "comment": "One of the best teachers I have had. He connects classic literature to real life and keeps every class interesting."
+    }
+  ],
+  "coursesTeacher1": [
+    {
+      "id": 1,
+      "instructorId": 1,
+      "title": "Introduction to Literary Analysis",
+      "description": "Learn how to read closely, find themes and support your ideas with evidence.",
+      "level": "Beginner",
+      "lessons": 18,
+      "hours": 9,
+      "students": 420,
+      "rating": 4.9,
+      "price": 49
+    },
+    {
+      "id": 2,
+      "instructorId": 1,
+      "title": "Victorian Novels in Depth",
+      "description": "Dickens, the Brontës and Eliot: class, society and the art of the serial novel.",
+      "level": "Intermediate",
+      "lessons": 24,
+      "hours": 14,
+      "students": 310,
+      "rating": 4.8,
+      "price": 69
+    },
+    {
+      "id": 3,
+      "instructorId": 1,
+      "title": "Romantic Poetry Workshop",
+      "description": "Read and discuss Wordsworth, Keats and Shelley, then write your own responses.",
+      "level": "Intermediate",
+      "lessons": 16,
+      "hours": 8,
+      "students": 275,
+      "rating": 4.9,
+      "price": 59
+    },
+    {
+      "id": 4,
+      "instructorId": 1,
+      "title": "Academic Essay Writing",
+      "description": "From thesis to conclusion: a clear method for strong literary essays.",
+      "level": "Beginner",
+      "lessons": 12,
+      "hours": 6,
+      "students": 530,
+      "rating": 4.7,
+      "price": 39
+    },
+    {
+      "id": 5,
+      "instructorId": 1,
+      "title": "Modern Drama and Performance",
+      "description": "Analyze scripts, stage directions and how plays change when they are performed.",
+      "level": "Advanced",
+      "lessons": 20,
+      "hours": 12,
+      "students": 190,
+      "rating": 4.8,
+      "price": 79
+    },
+    {
+      "id": 6,
+      "instructorId": 1,
+      "title": "Critical Theory for Beginners",
+      "description": "A friendly introduction to the main ways scholars interpret literature.",
+      "level": "Advanced",
+      "lessons": 22,
+      "hours": 13,
+      "students": 160,
+      "rating": 4.6,
+      "price": 89
+    }
+  ],
+  "details": []
 }
-],
-"notesTeacher1": [
-  {
-    "id": 1,
-    "instructorId": 1,
-    "title": "Key Themes in Literature: Semester 1",
-    "type": "Summary",
-    "pages": 15,
-    "format": "PDF",
-    "file": "./assets/files/key-themes.pdf"
-  },
-  {
-    "id": 2,
-    "instructorId": 1,
-    "title": "Character Analysis Deep Dive: Great Expectations",
-    "type": "Study Guide",
-    "pages": 28,
-    "format": "PDF",
-    "file": "./assets/files/character-analysis.pdf"
-  },
-  {
-    "id": 3,
-    "instructorId": 1,
-    "title": "Literary Devices Cheat Sheet",
-    "type": "Reference",
-    "pages": 4,
-    "format": "PDF",
-    "file": "./assets/files/literary-devices.pdf"
-  },
-  {
-    "id": 4,
-    "instructorId": 1,
-    "title": "Romanticism vs. Victorian Age: Comparison",
-    "type": "Summary",
-    "pages": 12,
-    "format": "PDF",
-    "file": "./assets/files/romanticism-victorian.pdf"
-  },
-  {
-    "id": 5,
-    "instructorId": 1,
-    "title": "Plot Structure & Narrative Arcs: Analysis",
-    "type": "Study Guide",
-    "pages": 19,
-    "format": "PDF",
-    "file": "./assets/files/plot-structure.pdf"
-  },
-  {
-    "id": 6,
-    "instructorId": 1,
-    "title": "Key Quotations: Modern American Fiction",
-    "type": "Reference",
-    "pages": 6,
-    "format": "PDF",
-    "file": "./assets/files/key-quotations.pdf"
-  }
-],
-"projectsTeacher1": [
-  {
-    "id": 1,
-    "instructorId": 1,
-    "title": "Modernist Poetry Anthology",
-    "description": "A collaborative digital collection of early 20th-century poetry and analysis.",
-    "category": "Literature Research",
-    "tags": ["Research", "Group Project", "Intermediate"],
-    "image": "./assets/img/instructor-profile/1.jpg"
-  },
-  {
-    "id": 2,
-    "instructorId": 1,
-    "title": "Victorian Era Digital Archive",
-    "description": "A curated digital repository of Victorian literature, culture, and societal history.",
-    "category": "Literature Research",
-    "tags": ["Research", "Archive", "Advanced"],
-    "image": "./assets/img/instructor-profile/pro4.png"
-  },
-  {
-    "id": 3,
-    "instructorId": 1,
-    "title": "Interactive Character Map",
-    "description": "A visual, interactive tool tracing character relationships in complex novels.",
-    "category": "Case Studies",
-    "tags": ["Creative", "Individual", "Beginner"],
-    "image": "./assets/img/instructor-profile/2pro.jpg"
-  },
-  {
-    "id": 4,
-    "instructorId": 1,
-    "title": "Comparative Literature Essay",
-    "description": "A deep dive comparing thematic elements between classic and modern literature.",
-    "category": "Literature Research",
-    "tags": ["Writing", "Analysis", "Advanced"],
-    "image": "./assets/img/instructor-profile/pro3.jpg"
-  },
-  {
-    "id": 5,
-    "instructorId": 1,
-    "title": "Drama Script Adaptation",
-    "description": "Transforming classic literary narratives into engaging stage and screenplays.",
-    "category": "Creative Writing",
-    "tags": ["Creative", "Group Project", "Intermediate"],
-    "image": "./assets/img/instructor-profile/pro5.png"
-  },
-  {
-    "id": 6,
-    "instructorId": 1,
-    "title": "Literary Criticism Portfolio",
-    "description": "A comprehensive collection of academic essays and critical interpretations.",
-    "category": "Capstone",
-    "tags": ["Research", "Individual", "Advanced"],
-    "image": "./assets/img/instructor-profile/pro6.png"
-  }
-],
-"notesTeacher1": [
-  {
-    "id": 1,
-    "instructorId": 1,
-    "title": "Key Themes in Literature: Semester 1",
-    "type": "Summary",
-    "category": "Literature 101",
-    "pages": 15,
-    "format": "PDF",
-    "file": "./assets/files/key-themes.pdf"
-  },
-  {
-    "id": 2,
-    "instructorId": 1,
-    "title": "Character Analysis Deep Dive: Great Expectations",
-    "type": "Study Guide",
-    "category": "Advanced Lit",
-    "pages": 28,
-    "format": "PDF",
-    "file": "./assets/files/character-analysis.pdf"
-  },
-  {
-    "id": 3,
-    "instructorId": 1,
-    "title": "Literary Devices Cheat Sheet",
-    "type": "Reference",
-    "category": "Cheat Sheets",
-    "pages": 4,
-    "format": "PDF",
-    "file": "./assets/files/literary-devices.pdf"
-  },
-  {
-    "id": 4,
-    "instructorId": 1,
-    "title": "Romanticism vs. Victorian Age: Comparison",
-    "type": "Summary",
-    "category": "Summary Sheets",
-    "pages": 12,
-    "format": "PDF",
-    "file": "./assets/files/romanticism-victorian.pdf"
-  },
-  {
-    "id": 5,
-    "instructorId": 1,
-    "title": "Plot Structure & Narrative Arcs: Analysis",
-    "type": "Study Guide",
-    "category": "Advanced Lit",
-    "pages": 19,
-    "format": "PDF",
-    "file": "./assets/files/plot-structure.pdf"
-  },
-  {
-    "id": 6,
-    "instructorId": 1,
-    "title": "Key Quotations: Modern American Fiction",
-    "type": "Reference",
-    "category": "Cheat Sheets",
-    "pages": 6,
-    "format": "PDF",
-    "file": "./assets/files/key-quotations.pdf"
-  }
-],
-"podcastsTeacher1": [
-  {
-    "id": 1,
-    "instructorId": 1,
-    "title": "Why We Still Read Dickens",
-    "episode": 12,
-    "duration": "32 min",
-    "date": "Nov 12, 2026",
-    "description": "How Victorian novels still shape the way we think about class, ambition and growing up.",
-    "image": "./assets/img/instructor-profile/podcast1.png",
-"audio": "./assets/audio/podcast-sample.mp3"  },
-  {
-    "id": 2,
-    "instructorId": 1,
-    "title": "Poetry in the Age of Social Media",
-    "episode": 11,
-    "duration": "27 min",
-    "date": "Nov 5, 2026",
-    "description": "Does short-form writing make poetry better, worse or simply different?",
-    "image": "./assets/img/instructor-profile/podcast2.png",
-"audio": "./assets/audio/podcast-sample.mp3"  },
-  {
-    "id": 3,
-    "instructorId": 1,
-    "title": "How to Write a Strong Literary Essay",
-    "episode": 10,
-    "duration": "41 min",
-    "date": "Oct 29, 2026",
-    "description": "From thesis statement to final paragraph: a step-by-step approach for students.",
-    "image": "./assets/img/instructor-profile/podcast3.png",
-"audio": "./assets/audio/podcast-sample.mp3"  },
-  {
-    "id": 4,
-    "instructorId": 1,
-    "title": "The Unreliable Narrator Explained",
-    "episode": 9,
-    "duration": "35 min",
-    "date": "Oct 22, 2026",
-    "description": "What happens when the storyteller cannot be trusted, and why writers love it.",
-    "image": "./assets/img/instructor-profile/podcast4.png",
-"audio": "./assets/audio/podcast-sample.mp3"  },
-  {
-    "id": 5,
-    "instructorId": 1,
-    "title": "Romantic Poets and the Power of Nature",
-    "episode": 8,
-    "duration": "29 min",
-    "date": "Oct 15, 2026",
-    "description": "Wordsworth, Keats and Shelley on imagination, emotion and the natural world.",
-    "image": "./assets/img/instructor-profile/podcast5.png",
-"audio": "./assets/audio/podcast-sample.mp3"  },
-  {
-    "id": 6,
-    "instructorId": 1,
-    "title": "Studying Smarter: Notes for Literature Exams",
-    "episode": 7,
-    "duration": "38 min",
-    "date": "Oct 8, 2026",
-    "description": "Practical ways to organize notes, quotations and themes before an exam.",
-    "image": "./assets/img/instructor-profile/podcast6.png",
-"audio": "./assets/audio/podcast-sample.mp3"  }
-]
-  ,"reviewsTeacher1": [
-  {
-    "id": 1,
-    "instructorId": 1,
-    "name": "Emily Carter",
-    "date": "Nov 10, 2026",
-    "rating": 5,
-    "comment": "John explains difficult texts in a way that finally makes sense. His essay feedback improved my grades within a month."
-  },
-  {
-    "id": 2,
-    "instructorId": 1,
-    "name": "Daniel Moore",
-    "date": "Nov 3, 2026",
-    "rating": 5,
-    "comment": "Clear, organized and always encouraging. The notes he shares after each class are a lifesaver before exams."
-  },
-  {
-    "id": 3,
-    "instructorId": 1,
-    "name": "Sophie Bennett",
-    "date": "Oct 27, 2026",
-    "rating": 4,
-    "comment": "Great discussions and a lot of useful reading. I would love a few more practice assignments."
-  },
-  {
-    "id": 4,
-    "instructorId": 1,
-    "name": "Liam Walker",
-    "date": "Oct 19, 2026",
-    "rating": 5,
-    "comment": "The podcast episodes and the course together gave me a much deeper understanding of Victorian novels."
-  },
-  {
-    "id": 5,
-    "instructorId": 1,
-    "name": "Olivia Hughes",
-    "date": "Oct 12, 2026",
-    "rating": 4,
-    "comment": "Friendly and patient. The pace is sometimes fast, but the recordings make it easy to catch up."
-  },
-  {
-    "id": 6,
-    "instructorId": 1,
-    "name": "Noah Turner",
-    "date": "Oct 4, 2026",
-    "rating": 5,
-    "comment": "One of the best teachers I have had. He connects classic literature to real life and keeps every class interesting."
-  }
-],
-"coursesTeacher1": [
-  {
-    "id": 1,
-    "instructorId": 1,
-    "title": "Introduction to Literary Analysis",
-    "description": "Learn how to read closely, find themes and support your ideas with evidence.",
-    "level": "Beginner",
-    "lessons": 18,
-    "hours": 9,
-    "students": 420,
-    "rating": 4.9,
-    "price": 49
-  },
-  {
-    "id": 2,
-    "instructorId": 1,
-    "title": "Victorian Novels in Depth",
-    "description": "Dickens, the Brontës and Eliot: class, society and the art of the serial novel.",
-    "level": "Intermediate",
-    "lessons": 24,
-    "hours": 14,
-    "students": 310,
-    "rating": 4.8,
-    "price": 69
-  },
-  {
-    "id": 3,
-    "instructorId": 1,
-    "title": "Romantic Poetry Workshop",
-    "description": "Read and discuss Wordsworth, Keats and Shelley, then write your own responses.",
-    "level": "Intermediate",
-    "lessons": 16,
-    "hours": 8,
-    "students": 275,
-    "rating": 4.9,
-    "price": 59
-  },
-  {
-    "id": 4,
-    "instructorId": 1,
-    "title": "Academic Essay Writing",
-    "description": "From thesis to conclusion: a clear method for strong literary essays.",
-    "level": "Beginner",
-    "lessons": 12,
-    "hours": 6,
-    "students": 530,
-    "rating": 4.7,
-    "price": 39
-  },
-  {
-    "id": 5,
-    "instructorId": 1,
-    "title": "Modern Drama and Performance",
-    "description": "Analyze scripts, stage directions and how plays change when they are performed.",
-    "level": "Advanced",
-    "lessons": 20,
-    "hours": 12,
-    "students": 190,
-    "rating": 4.8,
-    "price": 79
-  },
-  {
-    "id": 6,
-    "instructorId": 1,
-    "title": "Critical Theory for Beginners",
-    "description": "A friendly introduction to the main ways scholars interpret literature.",
-    "level": "Advanced",
-    "lessons": 22,
-    "hours": 13,
-    "students": 160,
-    "rating": 4.6,
-    "price": 89
-  }
-],
- "details":[
-
-
-
-
-
-  
- ]
-
-}
-
-
-
-
-
- 
-
-
-
