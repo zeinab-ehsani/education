@@ -47,7 +47,7 @@ let showeDataoffers=()=>{
     xml.response.slice(0,9).forEach((elem)=>{
       document.querySelector("div.offers-list").innerHTML+=`
       
-       <a href="course-detail.html?id=${elem.id}"
+       <a href="course-details.html?id=${elem.id}"
    class="block h-72 w-full max-w-md shrink-0 overflow-hidden rounded-[20px] bg-cover bg-center sm:h-80 sm:w-[calc(50%-0.75rem)] sm:max-w-none lg:h-64 lg:w-[calc(33.333%-1rem)] xl:h-72 2xl:h-[420px] transition-all duration-500 ease-out hover:scale-105"
    style="background-image: url('${elem.img}');">
 

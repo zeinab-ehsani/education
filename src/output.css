@@ -3439,6 +3439,9 @@
   .bg-\[\#F88C3D\] {
     background-color: #F88C3D;
   }
+  .bg-\[\#FF000099\] {
+    background-color: #FF000099;
+  }
   .bg-\[\#faf7f5\] {
     background-color: #faf7f5;
   }
@@ -5641,6 +5644,9 @@
     .xl\:pb-\[80px\] {
       padding-bottom: 80px;
     }
+    .xl\:pb-\[150px\] {
+      padding-bottom: 150px;
+    }
     .xl\:pl-16 {
       padding-left: calc(var(--spacing) * 16);
     }
@@ -6252,41 +6258,17 @@
   .dark\:bg-\[\#0A0A0A\]:where([data-theme=dark], [data-theme=dark] *) {
     background-color: #0A0A0A;
   }
-  .dark\:bg-\[\#1E454A\]:where([data-theme=dark], [data-theme=dark] *) {
-    background-color: #1E454A;
-  }
   .dark\:bg-\[\#1d232a\]:where([data-theme=dark], [data-theme=dark] *) {
     background-color: #1d232a;
-  }
-  .dark\:bg-\[\#2b2b2\]:where([data-theme=dark], [data-theme=dark] *) {
-    background-color: #2b2b2;
-  }
-  .dark\:bg-\[\#2b2b2b\]:where([data-theme=dark], [data-theme=dark] *) {
-    background-color: #2b2b2b;
   }
   .dark\:bg-\[\#3EA0FF\]\/20:where([data-theme=dark], [data-theme=dark] *) {
     background-color: color-mix(in oklab, #3EA0FF 20%, transparent);
   }
-  .dark\:bg-\[\#151D20\]:where([data-theme=dark], [data-theme=dark] *) {
-    background-color: #151D20;
-  }
   .dark\:bg-\[\#161A20\]:where([data-theme=dark], [data-theme=dark] *) {
     background-color: #161A20;
   }
-  .dark\:bg-\[\#17383D\]:where([data-theme=dark], [data-theme=dark] *) {
-    background-color: #17383D;
-  }
-  .dark\:bg-\[\#\]:where([data-theme=dark], [data-theme=dark] *) {
-    background-color: #;
-  }
-  .dark\:bg-\[1d232a\]:where([data-theme=dark], [data-theme=dark] *) {
-    background-color: 1d232a;
-  }
   .dark\:bg-transparent:where([data-theme=dark], [data-theme=dark] *) {
     background-color: transparent;
-  }
-  .dark\:dark\:bg-\[\#1d232a\]:where([data-theme=dark], [data-theme=dark] *):where([data-theme=dark], [data-theme=dark] *) {
-    background-color: #1d232a;
   }
   .dark\:bg-\[radial-gradient\(ellipse_at_center\,\#00e5d433_0\%\,\#0A0A0A_70\%\)\]:where([data-theme=dark], [data-theme=dark] *) {
     background-image: radial-gradient(ellipse at center,#00e5d433 0%,#0A0A0A 70%);
