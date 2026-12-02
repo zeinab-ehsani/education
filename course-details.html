@@ -5,6 +5,8 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>courseDetails</title>
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
+
     <link rel="stylesheet" href="./src/output.css">
 
 </head>
@@ -295,10 +297,119 @@
 
 
 </div>
+<section class="swiper-recommended px-4 md:px-8 xl:px-16 2xl:px-[140px] pt-10 md:pt-14 xl:pt-20 2xl:pt-[97px] pb-10 md:pb-16 xl:pb-20 2xl:pb-[113px] mt-12 md:mt-16 xl:mt-20 2xl:mt-[100px] bg-[#9DCCFF]/20">
+  <div class="flex flex-row justify-between items-center">
+    <h2 class="text-lg md:text-2xl xl:text-3xl 2xl:text-[30px] font-medium text-[#252641] mb-5 md:mb-8 xl:mb-[47px]">Related Courses</h2>
+    <a class="text-sm md:text-base 2xl:text-[20px] text-[#49BBBD] font-bold" href="./search.html">See all</a>
+  </div>
+
+  <!-- start swiper2 -->
+  <div class="swiper recommend-swiper pt-12 md:pt-14 xl:pt-[68px] 2xl:pt-[82px] pb-[70px] -mb-[70px] -mx-4 px-4 md:-mx-8 md:px-8 xl:-mx-12 xl:px-12">
+
+
+<div class="swiper-wrapper swiper-wrapper-recommend !items-stretch"></div>
+
+  </div>
+  <!-- end swiper2 -->
+</section>
+  <section
+    class="you-can-do mt-20 md:mt-28 xl:mt-36 2xl:mt-40 p-5 md:h-auto xl:h-[512px] w-[90%] md:w-[85%] xl:w-[80%] mx-auto">
+    <div class="container container-you w-full flex flex-col md:flex-row items-center gap-6 md:gap-8 xl:gap-10">
+
+      <div class="you-can-do-text flex-1 relative">
+        <div class="absolute -top-0 -left-3 md:-top-3 md:-left-4 xl:-top-4 xl:-left-5 2xl:-top-4 2xl:-left-6
+              w-6 h-6 md:w-7 md:h-7 xl:w-8 xl:h-8 2xl:w-[60px] 2xl:h-[60px]
+              bg-[#33EFA0] rounded-full -z-10"></div>
+
+
+
+
+
+
+
+        <dialog id="video_modal" class="modal">
+          <div class="modal-box w-11/12 max-w-4xl p-0 overflow-hidden">
+            <div class="aspect-video">
+              <iframe class="w-full h-full" src="https://www.aparat.com/video/video/embed/videohash/shcxyhl/vt/frame"
+                allowfullscreen></iframe>
+            </div>
+          </div>
+          <form method="dialog" class="modal-backdrop"><button>close</button></form>
+        </dialog>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+        <h2 class="you-can-do-title font-semibold text-xl md:text-2xl xl:text-3xl 2xl:text-[36px] text-[#2F327D]">
+          Everything you can do in a physical classroom,
+          <span class="text-[#49bbbd]">you can do with TOTC</span>
+        </h2>
+
+        <p class="you-can-do-desc mt-4 md:mt-5 2xl:mt-6 text-[#696984]">
+          TOTC’s school management software helps traditional and online schools
+          manage scheduling, attendance, payments and virtual classrooms all in
+          one secure cloud-based system.
+        </p>
+
+        <a href="./learn-more.html" class="you-can-do-link inline-block mt-4 md:mt-5 2xl:mt-6 text-[#696984]">
+          Learn more
+        </a>
+        <div class="absolute top-1/2 -right-3 md:-right-4 xl:-right-11 2xl:-right-6
+              w-2 h-2 md:w-2.5 md:h-2.5 xl:w-3 xl:h-3 2xl:w-[20px] 2xl:h-[20px]
+              bg-[#33EFA0] rounded-full"></div>
+      </div>
+
+      <div class="you-can-do-media flex-1 img-class relative">
+        <!-- <div class="absolute rounded-[20px]  top-0 left-[-10%]"></div> -->
+        <div class="absolute -top-3 -left-3 md:-top-4 md:-left-4 xl:-top-5 xl:-left-5 2xl:-top-6 2xl:-left-6
+              w-16 h-16 md:w-20 md:h-20 xl:w-28 xl:h-28 2xl:w-[138px] 2xl:h-[138px]
+             bg-[#23BDEE] rounded-[20px] -z-10"></div>
+
+
+        <img src="./assets/img/img-home/classtech.svg" alt="Classroom"
+          class="w-full rounded-xl 2xl:rounded-[20px] img-class">
+        <button onclick="video_modal.showModal()"
+          class="absolute inset-0 m-auto w-16 h-16 md:w-20 md:h-20 xl:w-28 xl:h-28 2xl:w-[90px] 2xl:h-[90px] rounded-full bg-white/90 flex items-center justify-center"
+          aria-label="Play video">
+          <img class="w-[30%]" src="./assets/img/img-home/3blue.svg" alt="">
+        </button>
+
+
+
+
+        <div class="absolute -bottom-3 -right-3 md:-bottom-4 md:-right-4 xl:-bottom-5 xl:-right-5 2xl:-bottom-6 2xl:-right-6
+              w-28 h-28 md:w-36 md:h-36 xl:w-48 xl:h-48 2xl:w-[231px] 2xl:h-[231px]
+              bg-[#33EFA0] rounded-[20px] -z-10"></div>
+      </div>
+
+    </div>
+  </section>
 
 
 
     <div id="footer-placeholder"></div>
+
+
+
+    <script type="module"
+        src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092"
+        integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw=="
+        data-cf-beacon='{"version":"2024.11.0","token":"ec9a6c21600d4161aa74e6a2c77efad2","r":1,"spa":2}'
+        crossorigin="anonymous"></script>
+
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
 
 
 
