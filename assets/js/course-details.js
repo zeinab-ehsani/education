@@ -73,10 +73,10 @@ fetch("http://localhost:3000/allProducts")
                         <span id="hours-left">11</span> hour left at this price
                     </p>
 
-                    <button
+                    <a id="buy-btn" href="./checkout.html?id=${course.id}"
                         class="btn mt-4 h-[30px] min-h-0 w-full rounded-lg border-0 bg-[#48B8BE] text-[10px] font-medium text-white shadow-none hover:bg-[#3da7ad] xl:h-[36px] xl:text-xs">
                         Buy Now
-                    </button>
+                    </a>
 
                     <div class="my-4 h-px bg-[#BDBDBD]"></div>
 
@@ -178,7 +178,10 @@ fetch("http://localhost:3000/allProducts")
     </section>
 
 
-`; const box = "rounded-[10px] bg-[#E1F1FF] p-5 sm:p-6 xl:p-8";
+`;
+document.getElementById("buy-btn").href = `./checkout.html?id=${course.id}`;
+
+const box = "rounded-[10px] bg-[#E1F1FF] p-5 sm:p-6 xl:p-8";
 
         const tabs = {
             overview: (c) => `
