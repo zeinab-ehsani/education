@@ -94,3 +94,5 @@ let showeDataoffers=()=>{
 
 showeDataoffers()
 
+showMessage("Success", "Payment completed successfully.");
+setTimeout(() => location.href = `courseFullView.html?id=${courseId}`, 2000);
