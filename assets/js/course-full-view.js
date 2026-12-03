@@ -53,3 +53,14 @@ $("#event-form").addEventListener("submit", async (e) => {
 });
 
 loadPage();
+
+
+let create=document.querySelector(".create-event")
+let btnSave=document.querySelector(".save-btn")
+let calendarSection=document.querySelector(".calendar-section ")
+
+btnSave.addEventListener("click",(e)=>{
+e.preventDefault();
+create.classList.add("hidden")
+ calendarSection.classList.remove("hidden")
+})
