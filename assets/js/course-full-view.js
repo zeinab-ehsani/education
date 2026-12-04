@@ -58,9 +58,17 @@ loadPage();
 let create=document.querySelector(".create-event")
 let btnSave=document.querySelector(".save-btn")
 let calendarSection=document.querySelector(".calendar-section ")
-
+let shareBtn=document.querySelector(".share-btn")
+let shareSection=document.querySelector(".share-section")
 btnSave.addEventListener("click",(e)=>{
 e.preventDefault();
 create.classList.add("hidden")
  calendarSection.classList.remove("hidden")
+})
+
+shareBtn.addEventListener("click",function(){
+   calendarSection.classList.add("hidden")
+
+shareSection.classList.remove("hidden")
+
 })

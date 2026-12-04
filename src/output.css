@@ -13,7 +13,6 @@
     --color-slate-900: oklch(20.8% 0.042 265.755);
     --color-gray-100: oklch(96.7% 0.003 264.542);
     --color-gray-200: oklch(92.8% 0.006 264.531);
-    --color-gray-300: oklch(87.2% 0.01 258.338);
     --color-gray-400: oklch(70.7% 0.022 261.325);
     --color-gray-500: oklch(55.1% 0.027 264.364);
     --color-gray-600: oklch(44.6% 0.03 256.802);
@@ -52,7 +51,6 @@
     --font-weight-medium: 500;
     --font-weight-semibold: 600;
     --font-weight-bold: 700;
-    --font-weight-black: 900;
     --tracking-wide: 0.025em;
     --tracking-wider: 0.05em;
     --tracking-widest: 0.1em;
@@ -1779,73 +1777,6 @@
     }
   }
   @layer daisyui.l1.l2.l3 {
-    .radio {
-      position: relative;
-      display: inline-block;
-      flex-shrink: 0;
-      cursor: pointer;
-      appearance: none;
-      border-radius: calc(infinity * 1px);
-      padding: 0.25rem;
-      vertical-align: middle;
-      border: var(--border) solid var(--input-color, currentColor);
-    }
-    @supports (color: color-mix(in lab, red, red)) {
-      .radio {
-        border: var(--border) solid var(--input-color, color-mix(in srgb, currentColor 20%, #0000));
-      }
-    }
-    .radio {
-      box-shadow: 0 1px oklch(0% 0 0 / calc(var(--depth) * 0.1)) inset;
-      --size: calc(var(--size-selector, 0.25rem) * 6);
-      width: var(--size);
-      height: var(--size);
-      color: var(--input-color, currentColor);
-    }
-    .radio:before {
-      display: block;
-      width: 100%;
-      height: 100%;
-      border-radius: calc(infinity * 1px);
-      --tw-content: "";
-      content: var(--tw-content);
-      background-size: auto, calc(var(--noise) * 100%);
-      background-image: none, var(--fx-noise);
-    }
-    .radio:focus-visible {
-      outline: 2px solid currentColor;
-    }
-    .radio:checked, .radio[aria-checked="true"] {
-      border-color: currentcolor;
-      background-color: var(--color-base-100);
-      @media (prefers-reduced-motion: no-preference) {
-        animation: radio 0.2s ease-out;
-      }
-      &:before {
-        background-color: currentcolor;
-        box-shadow: 0 -1px oklch(0% 0 0 / calc(var(--depth) * 0.1)) inset, 0 8px 0 -4px oklch(100% 0 0 / calc(var(--depth) * 0.1)) inset, 0 1px oklch(0% 0 0 / calc(var(--depth) * 0.1));
-      }
-      @media (forced-colors: active) {
-        &:before {
-          outline: 1px solid;
-          outline-offset: -1px;
-        }
-      }
-      @media print {
-        &:before {
-          outline: 0.25rem solid;
-          outline-offset: -1rem;
-        }
-      }
-    }
-  }
-  @layer daisyui.l1.l2 {
-    .radio:disabled {
-      cursor: not-allowed;
-      opacity: 20%;
-    }
-  }
-  @layer daisyui.l1.l2.l3 {
     .rating {
       position: relative;
       display: inline-flex;
@@ -2540,14 +2471,6 @@
   .-me-px {
     margin-inline-end: -1px;
   }
-  @layer daisyui.l1.l2.l3 {
-    .modal-action {
-      margin-top: calc(0.25rem * 6);
-      display: flex;
-      justify-content: flex-end;
-      gap: calc(0.25rem * 2);
-    }
-  }
   .-mt-\[27\.5\%\] {
     margin-top: calc(27.5% * -1);
   }
@@ -3171,6 +3094,9 @@
   .basis-1\/2 {
     flex-basis: calc(1 / 2 * 100%);
   }
+  .basis-1\/7 {
+    flex-basis: calc(1 / 7 * 100%);
+  }
   .basis-\[calc\(50\%-4px\)\] {
     flex-basis: calc(50% - 4px);
   }
@@ -3337,6 +3263,12 @@
   }
   .overflow-hidden {
     overflow: hidden;
+  }
+  .overflow-x-auto {
+    overflow-x: auto;
+  }
+  .scroll-smooth {
+    scroll-behavior: smooth;
   }
   @layer daisyui.l1.l2 {
     .menu-sm {
@@ -3621,6 +3553,9 @@
   .bg-\[\#EBF5FF\] {
     background-color: #EBF5FF;
   }
+  .bg-\[\#F48C06\]\/20 {
+    background-color: color-mix(in oklab, #F48C06 20%, transparent);
+  }
   .bg-\[\#F88C3D\] {
     background-color: #F88C3D;
   }
@@ -3636,11 +3571,20 @@
   .bg-\[\#faf7f5\] {
     background-color: #faf7f5;
   }
+  .bg-\[\#fbd0d0\] {
+    background-color: #fbd0d0;
+  }
+  .bg-\[\#fce0de\] {
+    background-color: #fce0de;
+  }
   .bg-\[\#ffffff\] {
     background-color: #ffffff;
   }
   .bg-base-100 {
     background-color: var(--color-base-100);
+  }
+  .bg-black {
+    background-color: var(--color-black);
   }
   .bg-black\/40 {
     background-color: color-mix(in srgb, #000 40%, transparent);
@@ -3885,8 +3829,14 @@
   .\!pt-4 {
     padding-top: calc(var(--spacing) * 4) !important;
   }
+  .pt-1 {
+    padding-top: var(--spacing);
+  }
   .pt-2 {
     padding-top: calc(var(--spacing) * 2);
+  }
+  .pt-4 {
+    padding-top: calc(var(--spacing) * 4);
   }
   .pt-5 {
     padding-top: calc(var(--spacing) * 5);
@@ -3914,6 +3864,9 @@
   }
   .pt-\[70px\] {
     padding-top: 70px;
+  }
+  .pb-2 {
+    padding-bottom: calc(var(--spacing) * 2);
   }
   .pb-4 {
     padding-bottom: calc(var(--spacing) * 4);
@@ -3950,6 +3903,9 @@
   }
   .text-center {
     text-align: center;
+  }
+  .text-left {
+    text-align: left;
   }
   .text-right {
     text-align: right;
@@ -4188,11 +4144,17 @@
   .text-\[\#F6B100\] {
     color: #F6B100;
   }
+  .text-\[\#F48C06\] {
+    color: #F48C06;
+  }
   .text-\[\#FFC107\] {
     color: #FFC107;
   }
   .text-\[\#b8b8c8\] {
     color: #b8b8c8;
+  }
+  .text-\[\#e0605e\] {
+    color: #e0605e;
   }
   .text-\[\#f5f5f5CC\] {
     color: #f5f5f5CC;
@@ -5000,6 +4962,14 @@
     .md\:rounded-\[20px\] {
       border-radius: 20px;
     }
+    .md\:border-r {
+      border-right-style: var(--tw-border-style);
+      border-right-width: 1px;
+    }
+    .md\:border-b-0 {
+      border-bottom-style: var(--tw-border-style);
+      border-bottom-width: 0px;
+    }
     .md\:p-4 {
       padding: calc(var(--spacing) * 4);
     }
@@ -5078,6 +5048,9 @@
     .md\:\!pt-6 {
       padding-top: calc(var(--spacing) * 6) !important;
     }
+    .md\:pt-0 {
+      padding-top: 0px;
+    }
     .md\:pt-8 {
       padding-top: calc(var(--spacing) * 8);
     }
@@ -5102,6 +5075,9 @@
     .md\:pt-\[70px\] {
       padding-top: 70px;
     }
+    .md\:pr-4 {
+      padding-right: calc(var(--spacing) * 4);
+    }
     .md\:pr-36 {
       padding-right: calc(var(--spacing) * 36);
     }
@@ -5119,6 +5095,9 @@
     }
     .md\:pb-16 {
       padding-bottom: calc(var(--spacing) * 16);
+    }
+    .md\:pl-4 {
+      padding-left: calc(var(--spacing) * 4);
     }
     .md\:pl-10 {
       padding-left: calc(var(--spacing) * 10);
@@ -5778,6 +5757,9 @@
     .xl\:p-8 {
       padding: calc(var(--spacing) * 8);
     }
+    .xl\:px-3 {
+      padding-inline: calc(var(--spacing) * 3);
+    }
     .xl\:px-6 {
       padding-inline: calc(var(--spacing) * 6);
     }
@@ -5877,6 +5859,9 @@
     .xl\:pt-\[88px\] {
       padding-top: 88px;
     }
+    .xl\:pr-6 {
+      padding-right: calc(var(--spacing) * 6);
+    }
     .xl\:pr-\[84px\] {
       padding-right: 84px;
     }
@@ -5897,6 +5882,9 @@
     }
     .xl\:pb-\[150px\] {
       padding-bottom: 150px;
+    }
+    .xl\:pl-6 {
+      padding-left: calc(var(--spacing) * 6);
     }
     .xl\:pl-16 {
       padding-left: calc(var(--spacing) * 16);

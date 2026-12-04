@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>lesson</title>
+    <link rel="stylesheet" href="./src/output.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+</head>
+
+<body>
+    <div id="header-placeholder"></div>
+
+
+
+        <div class="flex flex-col md:flex-row min-h-screen ">
+
+            <aside class="order-2 md:order-1 w-full md:w-72 xl:w-80 2xl:w-96 shrink-0 bg-white p-4 xl:p-6">
+                <a id="back-link" href="course.html" class="btn btn-sm border-0 bg-[#49bbbd] text-white">←</a>
+
+                <h2 class="mt-6 mb-3 text-lg xl:text-xl font-semibold">Change Simplification</h2>
+                <div id="lesson-list" class="flex flex-col gap-2 xl:gap-3"></div>
+
+                <h2 class="mt-8 mb-3 text-lg xl:text-xl font-semibold uppercase">Practice Quiz</h2>
+                <div id="quiz-list" class="flex flex-col gap-2 xl:gap-3"></div>
+            </aside>
+
+            <main class="order-1 md:order-2 flex-1 min-w-0">
+                <header class="bg-[#49bbbd] text-white p-4 md:px-8 md:py-6">
+                    <h1 id="course-title" class="text-xl md:text-2xl xl:text-3xl">Learn about Adobe XD &amp; Prototyping
+                    </h1>
+                    <div class="flex flex-wrap justify-between gap-2 mt-2 text-sm md:text-base">
+                        <p id="lesson-title">Introduction about XD</p>
+                        <p id="course-duration">1 hour</p>
+                    </div>
+                </header>
+<section class="flex flex-col gap-6 p-4 md:p-6 xl:p-8">
+  <video id="lesson-video" src="./assets/video/class.mp4" controls class="w-full aspect-video rounded-xl bg-black"></video>
+
+ <div>
+  <h2 class="text-lg md:text-xl 2xl:text-2xl font-semibold">06 Super Coins on the way</h2>
+  <p class="mt-3 md:mt-4 text-xs md:text-sm 2xl:text-base leading-relaxed text-[#696984]">
+    Complete this lesson and you will collect six super coins for your account. You can use these coins to get discounts on your next courses, join special live classes and unlock extra learning materials. Keep watching the videos, answer the practice quizzes and finish every step to earn more rewards. The more you learn, the more coins you collect, so stay active and enjoy your progress every day.
+  </p>
+</div>
+
+<div>
+  <h2 class="text-lg md:text-xl 2xl:text-2xl font-semibold">Who this course is for?</h2>
+  <p class="mt-3 md:mt-4 text-xs md:text-sm 2xl:text-base leading-relaxed text-[#696984]">
+    This course is for anyone who wants to learn the subject step by step, even without previous experience. It is useful for students who are just getting started, for people who want to change their career and for professionals who would like to refresh their skills. If you enjoy learning with clear examples and short practical exercises, and you can spend a little time on it each week, this course is a good choice for you.
+  </p>
+</div>
+
+<div>
+  <h2 class="text-lg md:text-xl 2xl:text-2xl font-semibold">Achievable</h2>
+  <p class="mt-3 md:mt-4 text-xs md:text-sm 2xl:text-base leading-relaxed text-[#696984]">
+    By the end of this course, you will understand the main ideas and know how to use them in real situations. You will practice with simple tasks first and then move on to bigger exercises, so you can build your confidence little by little. Each lesson has a clear goal, and the quizzes help you check what you have learned. You can always go back, watch a video again and review the parts that were difficult.
+  </p>
+  <p class="text-xs md:text-sm 2xl:text-base leading-relaxed text-[#696984]">
+    You will also finish a small project that shows your new skills. You can add it to your portfolio, share it with your classmates and ask for their feedback. Learning is easier when you set small goals and follow them regularly, so take your time and practice after each lesson. With patience and steady work, every goal in this course is within your reach, and you will be ready for the next level.
+  </p>
+</div>
+
+<div class="rounded-lg bg-[#FDDCB5] p-4 md:p-6 xl:p-8">
+  <div class="flex items-center gap-3 md:gap-4">
+    <img src="./assets/img/leeson/Group 237.png" alt="Bulkin Simons"
+      class="w-12 h-12 md:w-14 md:h-14 xl:w-16 xl:h-16 shrink-0 rounded-lg object-cover">
+    <div>
+      <h3 class="text-sm md:text-base xl:text-lg font-semibold">Bulkin Simons</h3>
+      <p class="text-sm md:text-base xl:text-lg text-[#F48C06]">★★★★★</p>
+    </div>
+  </div>
+
+  <p class="mt-4 text-xs md:text-sm 2xl:text-base leading-relaxed text-[#696984]">
+    This course explains every topic clearly and step by step. The examples are practical, the videos are easy to follow, and the quizzes helped me remember what I learned. I really enjoyed it and I would recommend it to my friends and classmates.
+  </p>
+</div>  <div class="flex justify-between items-center">
+    <h2 class="text-lg md:text-xl font-semibold">Student also bought</h2>
+    <div class="flex gap-2">
+      <button id="prev-btn" type="button" class="btn btn-sm border-0 bg-[#49bbbd] text-white">&lt;</button>
+      <button id="next-btn" type="button" class="btn btn-sm border-0 bg-[#49bbbd] text-white">&gt;</button>
+    </div>
+  </div>
+  <div id="related-list" class="flex gap-4 overflow-x-auto scroll-smooth pb-2"></div>
+</section>
+            </main>
+
+        </div>
+
+
+
+
+
+
+
+
+
+
+
+        <div id="footer-placeholder"></div>
+
+        <script src="./assets/js/footer.js"></script>
+        <script src="./assets/js/header.js"></script>
+        <script src="./assets/js/lesson.js"></script>
+
+
+    </body>
+
+</html>

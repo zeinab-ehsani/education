@@ -1657,4 +1657,11 @@
   { "id": "7", "title": "Quiz 07", "duration": "30 mins" },
   { "id": "8", "title": "Quiz 08", "duration": "30 mins" }
 
+]
+,
+"lessons": [
+  { "id": 1, "title": "Lesson 01 : Introduction about XD", "duration": "30 mins", "video": "assets/video/lesson1.mp4" },
+  { "id": 2, "title": "Lesson 02 : Wireframing", "duration": "30 mins", "video": "assets/video/lesson2.mp4" },
+  { "id": 3, "title": "Lesson 03 : Prototyping", "duration": "30 mins", "video": "assets/video/lesson1.mp4" },
+  { "id": 4, "title": "Lesson 04 : Sharing your design", "duration": "30 mins", "video": "assets/video/lesson2.mp4" }
 ]}
