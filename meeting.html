@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>meeting</title>
+    <link rel="stylesheet" href="./src/output.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+
+<body class="bg-[#EBF5FF] text-[#252641] min-h-screen">
+    <main class="w-full max-w-[1700px] mx-auto flex flex-col lg:flex-row gap-4 xl:gap-6 p-3 md:p-6 xl:p-10">
+
+        <section class="flex-1 min-w-0 flex flex-col gap-4 xl:gap-6">
+
+            <div class="flex items-center gap-3 md:gap-6">
+                <a id="back-link" href="course.html" aria-label="Back"
+                    class="shrink-0 flex items-center justify-center w-9 h-9 xl:w-11 xl:h-11 bg-[#49bbbd] text-white">
+                    <i class="fa-solid fa-arrow-left"></i>
+                </a>
+
+                <div class="flex-1 min-w-0 flex items-center justify-between gap-3 bg-white rounded-2xl p-4 xl:p-6">
+                    <div class="flex flex-col gap-2">
+                        <h1 id="meeting-title" class="text-base md:text-xl xl:text-2xl font-semibold">UX/UI Design
+                            Confrence Meeting</h1>
+                        <p class="flex gap-3 text-xs md:text-sm"><span>9 Lesson</span><span>6h 30min</span></p>
+                    </div>
+                    <button type="button" aria-label="Settings"
+                        class="text-xl xl:text-2xl text-gray-400 cursor-pointer">
+                        <i class="fa-solid fa-gear"></i>
+                    </button>
+                </div>
+            </div>
+
+<div class="relative w-full aspect-[3/4] sm:aspect-[4/3] xl:aspect-[11/10] rounded-2xl overflow-hidden">
+                <video id="meeting-video" src="./assets/video/meetingcall.mp4" poster="./assets/img/meeting/main.png"
+                    class="w-full h-full object-cover" autoplay muted loop playsinline></video>
+
+                <div class="absolute top-3 right-3 xl:top-4 xl:right-6 flex flex-col gap-2 xl:gap-3">
+                    <img src="./assets/img/meeting/image 10.png" alt="Student"
+                        class="w-16 h-14 md:w-24 md:h-20 2xl:w-36 2xl:h-28 object-cover rounded-xl border-2 border-white">
+                    <img src="./assets/img/meeting/image 10 (1).png" alt="Student"
+                        class="w-16 h-14 md:w-24 md:h-20 2xl:w-36 2xl:h-28 object-cover rounded-xl border-2 border-white">
+                    <img src="./assets/img/meeting/image 10 (2).png" alt="Student"
+                        class="w-16 h-14 md:w-24 md:h-20 2xl:w-36 2xl:h-28 object-cover rounded-xl border-2 border-white">
+                </div>
+
+                <div
+                    class="absolute bottom-3 inset-x-3 md:bottom-4 md:inset-x-6 flex justify-center items-center gap-2 md:gap-4 bg-[#EBF5FF] rounded-3xl py-3 md:py-5">
+
+                    <button type="button" aria-label="Camera"
+                        class="control js-toggle flex items-center justify-center w-10 h-10 md:w-12 md:h-12 bg-white rounded-lg cursor-pointer">
+                        <img src="./assets/img/meeting/1.png" alt="" class="w-5 h-5 md:w-6 md:h-6 object-contain">
+                    </button>
+
+                    <button type="button" aria-label="Microphone"
+                        class="control js-toggle flex items-center justify-center w-10 h-10 md:w-12 md:h-12 bg-white rounded-lg cursor-pointer">
+                        <img src="./assets/img/meeting/2.png" alt="" class="w-5 h-5 md:w-6 md:h-6 object-contain">
+                    </button>
+
+                    <button type="button" aria-label="End call"
+                        class="control leave flex items-center justify-center w-10 h-10 md:w-12 md:h-12 bg-white rounded-lg cursor-pointer">
+                        <img src="./assets/img/meeting/3.png" alt="" class="w-5 h-5 md:w-6 md:h-6 object-contain">
+                    </button>
+
+                    <button type="button" aria-label="Share screen"
+                        class="control js-toggle flex items-center justify-center w-10 h-10 md:w-12 md:h-12 bg-white rounded-lg cursor-pointer">
+                        <img src="./assets/img/meeting/4.png" alt="" class="w-5 h-5 md:w-6 md:h-6 object-contain">
+                    </button>
+
+                    <button type="button" aria-label="Exit"
+                        class="control leave flex items-center justify-center w-10 h-10 md:w-12 md:h-12 bg-white rounded-lg cursor-pointer">
+                        <img src="./assets/img/meeting/5.png" alt="" class="w-5 h-5 md:w-6 md:h-6 object-contain">
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Right -->
+        <aside class="w-full lg:w-72 xl:w-80 2xl:w-96 shrink-0 flex flex-col gap-4 xl:gap-6">
+
+            <div class="bg-white rounded-xl p-4 flex flex-col gap-3">
+                <h2 class="text-lg xl:text-xl font-semibold">Course Contents</h2>
+                <div class="flex items-center justify-between text-xs text-[#49bbbd]">
+                    <span>2/5 COMPLETED</span>
+                    <a href="course-calendar.html" aria-label="Calendar" class="calendar-link text-base"><i
+                            class="fa-regular fa-calendar"></i></a>
+                </div>
+                <div class="flex gap-1">
+                    <span class="flex-1 h-0.5 bg-[#49bbbd]"></span>
+                    <span class="flex-1 h-0.5 bg-[#49bbbd]"></span>
+                    <span class="flex-1 h-0.5 bg-[#49bbbd]/25"></span>
+                    <span class="flex-1 h-0.5 bg-[#49bbbd]/25"></span>
+                    <span class="flex-1 h-0.5 bg-[#49bbbd]/25"></span>
+                </div>
+                <div id="contents" class="flex flex-col gap-2"></div>
+            </div>
+
+            <div class="bg-white rounded-xl p-4 flex flex-col gap-4">
+                <div class="flex items-center justify-between">
+                    <h2 class="text-lg xl:text-xl font-semibold">Book for you</h2>
+                    <i class="fa-regular fa-calendar text-[#49bbbd]"></i>
+                </div>
+                <div class="flex gap-3">
+                    <a href="./course.html"
+                        class="flex-1 min-w-0 flex flex-col items-center gap-2 p-2 rounded-xl shadow-md text-center">
+                        <img src="./assets/img/instructor-profile/book-techer1.svg" alt="Book"
+                            class="w-full aspect-square object-cover rounded-lg">
+                        <span class="text-sm xl:text-base font-medium">All Benefits of PLUS</span>
+                        <b class="text-lg text-[#49bbbd]">$24</b>
+                    </a>
+                    <a href="./course.html"
+                        class="flex-1 min-w-0 flex flex-col items-center gap-2 p-2 rounded-xl shadow-md text-center">
+                        <img src="./assets/img/instructor-profile/book-techer2.svg" alt="Book"
+                            class="w-full aspect-square object-cover rounded-lg">
+                        <span class="text-sm xl:text-base font-medium">All Benefits of PLUS</span>
+                        <b class="text-lg text-[#49bbbd]">$24</b>
+                    </a>
+                </div>
+            </div>
+        </aside>
+    </main>
+
+
+
+
+    <script src="./assets/js/meeting.js"></script>
+</body>
+
+</html>
