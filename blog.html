@@ -1,11 +1,11 @@
 <!DOCTYPE html>
-<html lang="en" data-them="light">
+<html lang="en" data-theme="light">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Blog</title>
       <link rel="stylesheet" href="./src/output.css">
-
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
 </head>
 <body>
       <div id="header-placeholder"></div>
@@ -36,15 +36,46 @@
          class="w-full md:w-1/2 xl:w-[45%] aspect-[3/2] object-cover rounded-2xl">
   </div>
 </section>
+<section class="w-full max-w-[1700px] mx-auto px-4 md:px-8 xl:px-24 py-8 md:py-12">
+  <h2 class="text-lg md:text-xl xl:text-2xl font-semibold mb-4 md:mb-6">Reading blog list</h2>
+  <div class="swiper  blog-swiper">
+    <div id="blog-categories" class="swiper-wrapper parent-swiperblog"></div>
+  </div>
+</section>
+    <section class="w-full bg-[#EBF5FF] py-8 md:py-12">
+  <div class="w-full max-w-[1700px] mx-auto px-4 md:px-8 xl:px-24">
 
-<script src="./assets/js/blog.js"></script>
-    
+    <div class="flex items-center justify-between mb-4 md:mb-6">
+      <h2 class="text-lg md:text-xl xl:text-2xl font-medium">Related Blog</h2>
+      <a href="blog.html" class="text-sm xl:text-base font-semibold text-[#49bbbd]">See all</a>
+    </div>
+
+    <div class="swiper related-swiper">
+      <div id="related-blogs" class="swiper-wrapper swiper2 pb-6"></div>
+    </div>
+    <div class="flex justify-end gap-3 mt-4">
+      <button type="button" class="related-prev w-9 h-9 xl:w-11 xl:h-11 bg-[#49bbbd] text-white text-xl cursor-pointer [&.swiper-button-disabled]:opacity-50">‹</button>
+      <button type="button" class="related-next w-9 h-9 xl:w-11 xl:h-11 bg-[#49bbbd] text-white text-xl cursor-pointer [&.swiper-button-disabled]:opacity-50">›</button>
+    </div>
+  </div>
+</section>
 
 
+<!-- start swiper3 -->
+<section class="w-full max-w-[1700px] mx-auto px-4 md:px-8 xl:px-24 py-8 md:py-12">
 
+  <div class="flex items-center justify-between mb-4 md:mb-6">
+    <h2 class="text-lg md:text-xl xl:text-2xl font-medium">Marketing Articles</h2>
+    <a href="course.html" class="text-sm xl:text-base font-semibold text-[#49bbbd]">See all</a>
+  </div>
 
+  <div class="swiper marketing-swiper">
+    <div id="marketing-courses" class="swiper-wrapper marketing-courses pb-6"></div>
+  </div>
 
+</section>
 
+<!-- endswiper3 -->
 
 
 
@@ -54,8 +85,8 @@
 
     <script src="./assets/js/footer.js"></script>
     <script src="./assets/js/header.js"></script>
-    <script src="./assets/js/blog.js"></script>
 
-
+<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+<script src="./assets/js/blog.js"></script>
 </body>
 </html>
