@@ -3,17 +3,22 @@ const API = "http://localhost:3000";
 const colors = ["bg-[#EBF5FF]", "bg-[#FDDCB5]", "bg-[#EBF5FF]", "bg-[#FBD0D0]"];
 const $ = (selector) => document.querySelector(selector);
 
-function addItem(list, item, index) {
-  const row = document.createElement("div");
-  row.className = `flex justify-between gap-2 p-3 rounded-md text-xs xl:text-sm ${colors[index % colors.length]}`;
+function addItem(list, item, index, href) {
+  const row = document.createElement(href ? "a" : "div");
+  if (href) row.href = href;
 
-  const name = document.createElement("span");
-  name.textContent = item.title;
-  const time = document.createElement("span");
-  time.className = "shrink-0";
-  time.textContent = item.duration;
+  const active = href && index === 0;
+  const color = active ? "bg-[#49bbbd] text-white" : colors[index % colors.length];
+  row.className = `flex items-center gap-3 px-3 py-3 xl:px-4 xl:py-4 rounded-xl text-xs xl:text-sm ${color}`;
 
-  row.append(name, time);
+  const number = String(index + 1).padStart(2, "0");
+  const title = href ? `Lesson ${number} : ${item.title}` : item.title;
+
+  row.innerHTML = `
+    <i class="fa-solid fa-book-open shrink-0 text-sm xl:text-base"></i>
+    <span class="flex-1 min-w-0">${title}</span>
+    <span class="shrink-0 ${active ? "text-[#252641]" : ""}">${item.duration}</span>
+  `;
   $(list).append(row);
 }
 
@@ -27,8 +32,7 @@ async function loadPage() {
   $("#lesson-title").textContent = lessons[0].title;
   $("#back-link").href = `course-full-view.html?id=${courseId}`;
 
-  lessons.forEach((lesson, i) => addItem("#lesson-list", lesson, i));
-  quizzes.forEach((quiz, i) => addItem("#quiz-list", quiz, i));
+lessons.forEach((lesson, i) => addItem("#lesson-list", lesson, i, `lesson.html?id=${courseId}&lesson=${i}`));  quizzes.forEach((quiz, i) => addItem("#quiz-list", quiz, i));
 }
 
 $("#event-form").addEventListener("submit", async (e) => {

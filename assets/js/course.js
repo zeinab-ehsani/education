@@ -378,7 +378,7 @@ xml.response.forEach((elem)=>{
   document.querySelector("div.swiper-wrapper-viewing").innerHTML+=
   `
   
-   <a href="./course-detail.html?id=${elem.id}" class="swiper-slide h-auto swiper-slide !h-auto !flex  ">
+   <a href="./course-details.html?id=${elem.id}" class="swiper-slide h-auto swiper-slide !h-auto !flex  ">
     <div class="h-full bg-white dark:bg-[#0A0A0A]  rounded-[20px] p-3 md:p-4 2xl:p-[18px] shadow-[0px_19px_47px_#2F327D1A] dark:shadow-none flex flex-col gap-2 md:gap-3 ">
 
       <img class="w-full rounded-[15px] aspect-[4/3] object-cover transition-all duration-500 ease-out hover:scale-105" src="${elem.img}" alt="${elem.title}">

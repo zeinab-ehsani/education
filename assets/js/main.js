@@ -228,7 +228,7 @@ let booksData = [];
 
 async function loadBooks() {
   try {
-    const res = await fetch("http://localhost:3000/products");
+    const res = await fetch("http://localhost:3000/allProducts");
     booksData = await res.json();
   } catch (err) {
     console.error("Error loading books:", err);
@@ -246,14 +246,14 @@ function createCard(book) {
   alt="${book.titleDetails}"
 >
          <div class="w-full  flex flex-col gap-1.5 justify-between">
-           <h1 class="text-lg md:text-xl xl:text-2xl 2xl:text-[36px] font-bold title-details">${book.tabTitle}</h1>
-          <p class="text-details text-sm md:text-base xl:text-xl 2xl:text-[22px] text-[#696984]">${book.textDetails}</p>
+           <h1 class="text-lg md:text-xl xl:text-2xl 2xl:text-[36px] font-bold title-details">${book.title}</h1>
+          <p class="text-details text-sm md:text-base xl:text-xl 2xl:text-[22px] text-[#696984]">${book.description}</p>
            <span class="flex flex-row justify-between items-center">
             <span class="text-[#FFC107] text-sm md:text-base xl:text-lg">
                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>            </span>
             <span class="text-base md:text-lg xl:text-xl 2xl:text-[20px] font-bold price">${book.price}</span>
           </span>
-           <a href="./course-detail.html" class="text-[#00BCD4] course-open-btn block text-center font-semibold no-underline rounded-xl border border-[#00BCD4] py-2 md:py-3 text-sm md:text-base xl:text-lg hover:opacity-90">EXPLORE</a>
+           <a href="./course-details.html?id=${book.id}" class="text-[#00BCD4] course-open-btn block text-center font-semibold no-underline rounded-xl border border-[#00BCD4] py-2 md:py-3 text-sm md:text-base xl:text-lg hover:opacity-90">EXPLORE</a>
          </div>
       </div>
   `;

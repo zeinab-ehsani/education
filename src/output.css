@@ -5760,6 +5760,9 @@
     .xl\:px-3 {
       padding-inline: calc(var(--spacing) * 3);
     }
+    .xl\:px-4 {
+      padding-inline: calc(var(--spacing) * 4);
+    }
     .xl\:px-6 {
       padding-inline: calc(var(--spacing) * 6);
     }
@@ -5795,6 +5798,9 @@
     }
     .xl\:py-3 {
       padding-block: calc(var(--spacing) * 3);
+    }
+    .xl\:py-4 {
+      padding-block: calc(var(--spacing) * 4);
     }
     .xl\:py-5 {
       padding-block: calc(var(--spacing) * 5);
@@ -6507,6 +6513,9 @@
   }
   .dark\:bg-\[\#1d232a\]:where([data-theme=dark], [data-theme=dark] *) {
     background-color: #1d232a;
+  }
+  .dark\:bg-\[\#3D3024\]:where([data-theme=dark], [data-theme=dark] *) {
+    background-color: #3D3024;
   }
   .dark\:bg-\[\#3EA0FF\]\/20:where([data-theme=dark], [data-theme=dark] *) {
     background-color: color-mix(in oklab, #3EA0FF 20%, transparent);
