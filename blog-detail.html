@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BlogDetail</title>
+          <link rel="stylesheet" href="./src/output.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
+</head>
+<body>
+      <div id="header-placeholder"></div>
+
+  <img id="detail-img" src="" alt="" class="w-full h-52 md:h-80 xl:h-[520px] object-cover">
+
+  <article class="w-full max-w-[1400px] mx-auto flex flex-col gap-4 md:gap-6 px-4 md:px-8 xl:px-16 py-8 md:py-12">
+    <h1 id="detail-title" class="text-xl md:text-3xl xl:text-4xl font-semibold text-[#2F327D]"></h1>
+    <div id="detail-content" class="flex flex-col gap-4 text-sm md:text-base xl:text-lg leading-relaxed text-[#696984]"></div>
+    <div id="detail-tags" class="flex flex-wrap gap-3"></div>
+
+    <div class="flex items-center justify-between gap-3 border-t border-gray-200 pt-5">
+      <div class="flex items-center gap-3">
+        <img id="detail-author-img" src="" alt="" class="w-11 h-11 xl:w-14 xl:h-14  object-cover transition-all duration-500 ease-out hover:scale-105">
+        <div class="flex flex-col">
+          <span class="text-xs text-[#696984]">Written by</span>
+          <span id="detail-author" class="font-medium text-[#252641]"></span>
+        </div>
+      </div>
+      <button type="button" id="follow-btn" class="border border-[#49bbbd] text-[#49bbbd] rounded-md px-6 py-2 xl:px-12 text-sm cursor-pointer">Follow</button>
+    </div>
+  </article>
+
+    <section class="w-full bg-[#EBF5FF] dark:bg-[#1B2A41] py-8 md:py-12">
+  <div class="w-full max-w-[1700px] mx-auto px-4 md:px-8 xl:px-24">
+
+    <div class="flex items-center justify-between mb-4 md:mb-6">
+      <h2 class="text-lg md:text-xl xl:text-2xl font-medium">Related Blog</h2>
+      <a href="blog.html" class="text-sm xl:text-base font-semibold text-[#49bbbd]">See all</a>
+    </div>
+
+    <div class="swiper related-swiper">
+      <div id="related-blogs" class="swiper-wrapper swiper2 pb-6"></div>
+    </div>
+    <div class="flex justify-end gap-3 mt-4">
+      <button type="button" class="related-prev w-9 h-9 xl:w-11 xl:h-11 bg-[#49bbbd] text-white text-xl cursor-pointer [&.swiper-button-disabled]:opacity-50">‹</button>
+      <button type="button" class="related-next w-9 h-9 xl:w-11 xl:h-11 bg-[#49bbbd] text-white text-xl cursor-pointer [&.swiper-button-disabled]:opacity-50">›</button>
+    </div>
+  </div>
+</section>
+
+
+
+
+          <div id="footer-placeholder"></div>
+
+    <script src="./assets/js/footer.js"></script>
+    <script src="./assets/js/header.js"></script>
+
+<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+<script src="./assets/js/blog-detail.js"></script>
+</body>
+</html>

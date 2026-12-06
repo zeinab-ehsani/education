@@ -73,12 +73,12 @@ data.forEach((elem)=>{
 swiper2.innerHTML+=`
 
  <div class="swiper-slide !h-auto">
-        <div class="h-full flex flex-col gap-3 bg-white rounded-2xl p-4 xl:p-6 shadow-lg">
+        <div class="h-full flex flex-col gap-3 bg-white dark:bg-[#0A0A0A] rounded-2xl p-4 xl:p-6 shadow-lg">
           <img src="${elem.img}" alt="${elem.title}" class="w-full aspect-[17/9] object-cover rounded-xl transition-all duration-500 ease-out hover:scale-105">
           <h3 class="text-base md:text-lg xl:text-xl font-medium">${elem.title}</h3>
 
           <div class="flex items-center gap-3">
-            <img src="${elem.authorImage}" alt="${elem.author}" class="w-9 h-9 xl:w-11 xl:h-11 rounded-full object-cover">
+            <img src="${elem.authorImage}" alt="${elem.author}" class="w-9 h-9 xl:w-11 xl:h-11 rounded-full object-cover transition-all duration-500 ease-out hover:scale-105">
             <span class="text-sm font-medium">${elem.author}</span>
           </div>
 
@@ -129,7 +129,7 @@ fetch("http://localhost:3000/allProducts")
         marketingCourses.innerHTML+=`
         
         <a href="course-details.html?id=${elem.id}" class="swiper-slide !h-auto !flex">
-  <div class="w-full h-full flex flex-col gap-3 bg-white rounded-2xl p-3 xl:p-4 shadow-lg">
+  <div class="w-full h-full flex flex-col gap-3 bg-white dark:bg-[#0A0A0A] rounded-2xl p-3 xl:p-4 shadow-lg">
 
     <img src="${elem.img}" alt="${elem.title}" class="w-full aspect-[4/3] object-cover rounded-xl transition-all duration-500 ease-out hover:scale-105">
 
