@@ -17,7 +17,7 @@ function render(products){
     let container=document.querySelector(".cards-search")
     container.innerHTML=""
 
-    products.forEach((elem) => {
+    products.slice(0,8).forEach((elem) => {
         container.innerHTML+=`
           <a href="./course-details.html?id=${elem.id}"
    class="flex-none w-full sm:w-[calc(50%-10px)] lg:w-[calc(33.333%-13.34px)] xl:w-[calc(25%-15px)]">
@@ -207,7 +207,7 @@ let showeDataoffers=()=>{
   xml.onload=()=>{
     xml.response.slice(0,3).forEach((elem)=>{
       document.querySelector("div.offers-list").innerHTML+=`
-      <a href="course-detail.html?id=${elem.id}"
+      <a href="course-details.html?id=${elem.id}"
    class="block  h-72 w-full max-w-md shrink-0 overflow-hidden rounded-[20px] bg-cover bg-center sm:h-80 sm:w-[calc(50%-0.75rem)] sm:max-w-none lg:h-64 lg:w-[calc(33.333%-1rem)] xl:h-72 2xl:h-[420px] transition-all duration-500 ease-out hover:scale-105"
    style="background-image: url('${elem.img}');">
 

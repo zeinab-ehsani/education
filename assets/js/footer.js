@@ -52,9 +52,9 @@
       <div class="flex flex-col gap-3 md:gap-4 2xl:gap-5">
         <div
           class="flex flex-row flex-wrap justify-center gap-y-2 text-sm md:text-base xl:text-xl 2xl:text-[22px] text-[#696984]">
-          <a class="px-3 md:px-4 2xl:px-5 border-e-2 hover:text-white transition-colors" href="#">Careers</a>
+          <a class="px-3 md:px-4 2xl:px-5 border-e-2 hover:text-white transition-colors" href="./careers.html">Careers</a>
           <a class="px-3 md:px-4 2xl:px-5 border-e-2 hover:text-white transition-colors" href="#">Privacy Policy</a>
-          <a class="px-3 md:px-4 2xl:px-5 hover:text-white transition-colors" href="#">Terms &amp; Conditions</a>
+          <a class="px-3 md:px-4 2xl:px-5 hover:text-white transition-colors" href="#Frequently">Terms &amp; Conditions</a>
         </div>
         <p class="text-sm md:text-base xl:text-xl 2xl:text-[22px] text-center text-[#696984]">© 2021 Class Technologies
           Inc. </p>
