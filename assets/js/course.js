@@ -29,7 +29,7 @@ let showeDetaswiperwelcom = () => {
            <a href="./course-full-view.html">
   <div class="h-full flex flex-col gap-2 md:gap-3 bg-white rounded-[20px] p-3 md:p-4 2xl:p-5 shadow-[0_4px_20px_rgba(0,0,0,0.08)]">
 
-    <img class="w-full rounded-xl aspect-[3/2] object-cover"
+    <img class="w-full rounded-xl aspect-[3/2] object-cover transition-all duration-500 ease-out hover:scale-105"
          src=${elem.image} alt="">
 
     <h3 class="text-sm md:text-base 2xl:text-xl font-medium text-[#252641]">
@@ -86,7 +86,7 @@ let showeDetaCategory = () => {
 
   <div class="flex items-center justify-center rounded-[4px] w-14 h-14 md:w-[70px] md:h-[70px] xl:w-20 xl:h-20 2xl:w-[90px] 2xl:h-[90px]"
        style="background-color:${elem.color}">
-    <img class="w-6 h-6 md:w-8 md:h-8 xl:w-9 xl:h-9 2xl:w-10 2xl:h-10" src="${elem.img}" alt="${elem.name}">
+    <img class="w-6 h-6 md:w-8 md:h-8 xl:w-9 xl:h-9 2xl:w-10 2xl:h-10 transition-all duration-500 ease-out hover:scale-105" src="${elem.img}" alt="${elem.name}">
   </div>
 
   <h3 class="text-lg md:text-xl xl:text-2xl 2xl:text-[30px] font-semibold text-[#010514]">${elem.name}</h3>
@@ -114,10 +114,10 @@ xml.response.forEach((elem)=>{
   document.querySelector("div.swiper-wrapper-recommend").innerHTML+=
   `
   
-   <a href="./course-detail.html?id=${elem.id}" class="swiper-slide h-auto swiper-slide !h-auto !flex">
+   <a href="./course-details.html?id=${elem.id}" class="swiper-slide h-auto swiper-slide !h-auto !flex">
     <div class="h-full bg-white rounded-[20px] p-3 md:p-4 2xl:p-[18px] shadow-[0_4px_20px_rgba(0,0,0,0.08)] flex flex-col gap-2 md:gap-3">
 
-      <img class="w-full rounded-[15px] aspect-[4/3] object-cover" src="${elem.img}" alt="${elem.title}">
+      <img class="w-full rounded-[15px] aspect-[4/3] object-cover transition-all duration-500 ease-out hover:scale-105" src="${elem.img}" alt="${elem.title}">
 
       <div class="flex items-center justify-between text-[10px] md:text-xs 2xl:text-sm text-[#696984]">
         <span class="flex items-center gap-1">
@@ -207,10 +207,10 @@ xml.response.forEach((elem)=>{
   document.querySelector("div.swiper-wrapper-choice").innerHTML+=
   `
   
-   <a href="./course-detail.html?id=${elem.id}" class="swiper-slide h-auto swiper-slide !h-auto !flex">
+   <a href="./course-details.html?id=${elem.id}" class="swiper-slide h-auto swiper-slide !h-auto !flex">
     <div class="h-full bg-white dark:bg-[#0A0A0A] dark:border dark:border-[#00e5d4] rounded-[20px] p-3 md:p-4 2xl:p-[18px] shadow-[0_4px_20px_rgba(0,0,0,0.08)] flex flex-col gap-2 md:gap-3">
 
-      <img class="w-full rounded-[15px] aspect-[4/3] object-cover" src="${elem.img}" alt="${elem.title}">
+      <img class="w-full rounded-[15px] aspect-[4/3] object-cover transition-all duration-500 ease-out hover:scale-105" src="${elem.img}" alt="${elem.title}">
 
       <div class="flex items-center justify-between text-[10px] md:text-xs 2xl:text-sm text-[#696984]">
         <span class="flex items-center gap-1">
@@ -233,7 +233,7 @@ xml.response.forEach((elem)=>{
 
       <div class="mt-auto flex items-center justify-between">
         <span class="flex items-center gap-2">
-          <img class="w-6 h-6 md:w-7 md:h-7 2xl:w-9 2xl:h-9 rounded-full" src="${elem.teacherImage}" alt="${elem.teacher}">
+          <img class="w-6 h-6 md:w-7 md:h-7 2xl:w-9 2xl:h-9 rounded-full transition-all duration-500 ease-out hover:scale-105" src="${elem.teacherImage}" alt="${elem.teacher}">
           <span class="text-xs md:text-sm 2xl:text-base text-[#252641]">${elem.teacher}</span>
         </span>
         <span class="flex items-baseline gap-2">
@@ -294,7 +294,7 @@ xml.response.forEach((elem)=>{
   document.querySelector("div.swiper-wrapper-development").innerHTML+=
   `
   
-   <a href="./course-detail.html?id=${elem.id}" class="swiper-slide h-auto swiper-slide !h-auto !flex ">
+   <a href="./course-details.html?id=${elem.id}" class="swiper-slide h-auto swiper-slide !h-auto !flex ">
     <div class="h-full bg-white dark:bg-[#0A0A0A] dark:border dark:border-[#00e5d4] rounded-[20px] p-3 md:p-4 2xl:p-[18px] shadow-[0px_19px_47px_#2F327D1A]  flex flex-col gap-2 md:gap-3">
 
       <img class="w-full rounded-[15px] aspect-[4/3] object-cover transition-all duration-500 ease-out hover:scale-105" src="${elem.img}" alt="${elem.title}">
@@ -320,7 +320,7 @@ xml.response.forEach((elem)=>{
 
       <div class="mt-auto flex items-center justify-between">
         <span class="flex items-center gap-2">
-          <img class="w-6 h-6 md:w-7 md:h-7 2xl:w-9 2xl:h-9 rounded-full" src="${elem.teacherImage}" alt="${elem.teacher}">
+          <img class="w-6 h-6 md:w-7 md:h-7 2xl:w-9 2xl:h-9 rounded-full transition-all duration-500 ease-out hover:scale-105" src="${elem.teacherImage}" alt="${elem.teacher}">
           <span class="text-xs md:text-sm 2xl:text-base text-[#252641]">${elem.teacher}</span>
         </span>
         <span class="flex items-baseline gap-2">

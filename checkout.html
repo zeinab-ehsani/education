@@ -12,154 +12,148 @@
 
 
 
-    <!DOCTYPE html>
-    <html lang="en">
+<!DOCTYPE html>
+<html lang="en">
 
-    <head>
-        <meta charset="UTF-8">
-        <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <title>Checkout | TOTC</title>
-        <link rel="stylesheet" href="./src/output.css">
-    </head>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Checkout | TOTC</title>
+    <link rel="stylesheet" href="./src/output.css">
+</head>
 
-    <body class="bg-white font-[Poppins]">
+<body class="bg-white font-[Poppins]">
 
-        <div id="header-placeholder"></div>
+    <div id="header-placeholder"></div>
 
-        <main class="flex flex-col gap-10 px-4 py-8 md:px-8 xl:px-16 2xl:px-24 2xl:gap-16">
+    <main class="flex flex-col gap-10 px-4 py-8 md:px-8 xl:px-16 2xl:px-24 2xl:gap-16">
 
-            <section class="flex flex-col gap-6 lg:flex-row lg:items-start lg:gap-8 xl:gap-12">
+        <section class="flex flex-col gap-6 lg:flex-row lg:items-start lg:gap-8 xl:gap-12">
 
-                <form id="pay-form" novalidate
-                    class="flex flex-col gap-5 bg-white rounded-2xl shadow-lg p-5 md:p-8 lg:basis-3/5 xl:basis-[55%]">
-                    <h1 class="text-xl md:text-2xl font-semibold text-[#252641]">Checkout</h1>
+            <form id="pay-form" novalidate
+                class="flex flex-col gap-5 bg-white rounded-2xl shadow-lg p-5 md:p-8 lg:basis-3/5 xl:basis-[55%]">
+                <h1 class="text-xl md:text-2xl font-semibold text-[#252641]">Checkout</h1>
 
-                    <div class="flex flex-col gap-3">
-                        <p class="text-xs md:text-sm text-[#252641]">Cart Type</p>
-                        <div class="flex flex-wrap gap-2 md:gap-3">
-                            <button type="button"
-                                class="pay-type flex items-center justify-center basis-[calc(50%-4px)] md:basis-[calc(25%-9px)] h-14 md:h-16 rounded-lg border border-gray-200 bg-white">
-                                <img src="./assets/img/checkout/Paypal.svg" alt="PayPal" class="h-full w-full">
-                            </button>
-                            <button type="button"
-                                class="pay-type flex items-center justify-center basis-[calc(50%-4px)] md:basis-[calc(25%-9px)] h-14 md:h-16 rounded-lg bg-[#006FCF]">
-                                <img src="./assets/img/checkout/amercan.svg" alt="American Express"
-                                    class="h-full w-full">
-                            </button>
-                            <button type="button"
-                                class="pay-type flex items-center justify-center basis-[calc(50%-4px)] md:basis-[calc(25%-9px)] h-14 md:h-16 rounded-lg border border-gray-200 bg-white">
-                                <img src="./assets/img/checkout/visa.svg" alt="Visa"
-                                    class="h-full w-full object-contain mix-blend-multiply">
-                            </button>
-                            <button type="button"
-                                class="pay-type flex items-center justify-center basis-[calc(50%-4px)] md:basis-[calc(25%-9px)] h-14 md:h-16 rounded-lg border border-gray-200 bg-white">
-                                <img src="./assets/img/mastercard.svg" alt="Mastercard" class="h-6 md:h-8">
-                            </button>
-                        </div>
-                    </div>
+               <div class="flex flex-col gap-3">
+    <p class="text-xs md:text-sm text-[#5B5B5B] font-semibold">Card Type</p>
+    <div class="flex flex-wrap gap-2 md:gap-[18px]">
+        <button type="button"
+            class="pay-type flex items-center justify-center overflow-hidden basis-[calc(50%-4px)] md:basis-auto md:w-[129px] h-14 md:h-[86px] rounded-lg border border-gray-200 bg-white">
+            <img src="./assets/img/checkout/Paypal.svg" alt="PayPal" class="h-full w-full object-contain">
+        </button>
+        <button type="button"
+            class="pay-type flex items-center justify-center overflow-hidden basis-[calc(50%-4px)] md:basis-auto md:w-[149px] h-14 md:h-[86px] rounded-lg bg-[#006FCF]">
+            <img src="./assets/img/checkout/amercan.svg" alt="American Express" class="h-full w-full object-contain">
+        </button>
+        <button type="button"
+            class="pay-type flex items-center justify-center overflow-hidden basis-[calc(50%-4px)] md:basis-auto md:w-[154px] h-14 md:h-[86px] rounded-lg bg-white">
+            <img src="./assets/img/checkout/visa.svg" alt="Visa" class="h-full w-full object-contain">
+        </button>
+        <button type="button"
+            class="pay-type flex items-center justify-center overflow-hidden basis-[calc(50%-4px)] md:basis-auto md:w-[157px] h-14 md:h-[86px] rounded-lg border border-gray-200 bg-white">
+            <img src="./assets/img/checkout/cicle.png" alt="Mastercard" class="h-7 md:h-[34px] w-auto object-contain">
+        </button>
+    </div>
+</div>
 
-                    <div class="flex flex-col gap-1.5">
-                        <label for="card-name" class="text-xs md:text-sm font-medium text-[#252641]">Name on
-                            Card</label>
-                        <input id="card-name" type="text" placeholder="Enter name on Card"
+                <div class="flex flex-col gap-1.5">
+                    <label for="card-name" class="text-xs md:text-sm font-medium text-[#252641]">Name on
+                        Card</label>
+                    <input id="card-name" type="text" placeholder="Enter name on Card"
+                        class="input input-bordered w-full h-10 md:h-11 text-xs md:text-sm bg-white">
+                </div>
+
+                <div class="flex flex-col gap-1.5">
+                    <label for="card-number" class="text-xs md:text-sm font-medium text-[#252641]">Card
+                        Number</label>
+                    <input id="card-number" type="text" inputmode="numeric" maxlength="19"
+                        placeholder="Enter Card Number"
+                        class="input input-bordered w-full h-10 md:h-11 text-xs md:text-sm bg-white">
+                </div>
+
+                <div class="flex flex-wrap gap-4">
+                    <div class="flex flex-col gap-1.5 basis-full sm:basis-[calc(60%-8px)] grow">
+                        <label for="card-exp" class="text-xs md:text-sm font-medium text-[#252641]">Expiration Date
+                            ( MM/YY )</label>
+                        <input id="card-exp" type="text" maxlength="5" placeholder="Enter Expiration Date"
                             class="input input-bordered w-full h-10 md:h-11 text-xs md:text-sm bg-white">
                     </div>
-
-                    <div class="flex flex-col gap-1.5">
-                        <label for="card-number" class="text-xs md:text-sm font-medium text-[#252641]">Card
-                            Number</label>
-                        <input id="card-number" type="text" inputmode="numeric" maxlength="19"
-                            placeholder="Enter Card Number"
+                    <div class="flex flex-col gap-1.5 basis-full sm:basis-[calc(40%-8px)] grow">
+                        <label for="card-cvc" class="text-xs md:text-sm font-medium text-[#252641]">CVC</label>
+                        <input id="card-cvc" type="text" inputmode="numeric" maxlength="4" placeholder="Enter CVC"
                             class="input input-bordered w-full h-10 md:h-11 text-xs md:text-sm bg-white">
                     </div>
+                </div>
 
-                    <div class="flex flex-wrap gap-4">
-                        <div class="flex flex-col gap-1.5 basis-full sm:basis-[calc(60%-8px)] grow">
-                            <label for="card-exp" class="text-xs md:text-sm font-medium text-[#252641]">Expiration Date
-                                ( MM/YY )</label>
-                            <input id="card-exp" type="text" maxlength="5" placeholder="Enter Expiration Date"
-                                class="input input-bordered w-full h-10 md:h-11 text-xs md:text-sm bg-white">
-                        </div>
-                        <div class="flex flex-col gap-1.5 basis-full sm:basis-[calc(40%-8px)] grow">
-                            <label for="card-cvc" class="text-xs md:text-sm font-medium text-[#252641]">CVC</label>
-                            <input id="card-cvc" type="text" inputmode="numeric" maxlength="4" placeholder="Enter CVC"
-                                class="input input-bordered w-full h-10 md:h-11 text-xs md:text-sm bg-white">
-                        </div>
+                <label class="flex items-center gap-2 cursor-pointer">
+                    <input type="checkbox" id="save-info" class="checkbox checkbox-xs rounded-full">
+                    <span class="text-[10px] md:text-xs text-[#696984]">Save my information for faster
+                        checkout</span>
+                </label>
+
+
+                <button type="button" onclick="window.location.href = 'course-full-view.html' + window.location.search"
+                    class="btn border-0 w-full h-11 md:h-12 xl:h-14 bg-[#49bbbd] hover:bg-[#7eccce] text-white text-sm md:text-base xl:text-lg font-medium">
+                    Confirm Payment
+                </button>
+
+            </form>
+
+
+            <aside
+                class="flex flex-col gap-4 bg-[#EBF5FF] rounded-2xl p-5 md:p-8 lg:basis-2/5 xl:basis-[45%] 2xl:basis-[35%]">
+                <h2 class="text-base md:text-xl text-[#252641]">Summary</h2>
+
+                <div id="summary-items" class="flex flex-col"></div>
+
+                <div class="flex flex-col text-xs md:text-base">
+                    <div class="flex justify-between px-2 py-3 border-t border-gray-400 font-semibold text-[#595959]">
+                        <span>Subtotal</span><span id="subtotal">$0.00</span>
                     </div>
-
-                    <label class="flex items-center gap-2 cursor-pointer">
-                        <input type="checkbox" id="save-info" class="checkbox checkbox-xs rounded-full">
-                        <span class="text-[10px] md:text-xs text-[#696984]">Save my information for faster
-                            checkout</span>
-                    </label>
-
-
-                   <button type="button"
-    onclick="window.location.href = 'course-full-view.html' + window.location.search"
-    class="btn border-0 w-full h-11 md:h-12 xl:h-14 bg-[#49bbbd] hover:bg-[#7eccce] text-white text-sm md:text-base xl:text-lg font-medium">
-    Confirm Payment
-</button>
-
-                </form>
-
-
-                <aside
-                    class="flex flex-col gap-4 bg-[#EBF5FF] rounded-2xl p-5 md:p-8 lg:basis-2/5 xl:basis-[45%] 2xl:basis-[35%]">
-                    <h2 class="text-base md:text-xl text-[#252641]">Summary</h2>
-
-                    <div id="summary-items" class="flex flex-col"></div>
-
-                    <div class="flex flex-col text-xs md:text-base">
-                        <div
-                            class="flex justify-between px-2 py-3 border-t border-gray-400 font-semibold text-[#595959]">
-                            <span>Subtotal</span><span id="subtotal">$0.00</span>
-                        </div>
-                        <div
-                            class="flex justify-between px-2 py-3 border-t border-gray-400 font-semibold text-[#595959]">
-                            <span>Coupon Discount</span><span id="discount">0 %</span>
-                        </div>
-                        <div
-                            class="flex justify-between px-2 py-3 border-t border-gray-400 font-semibold text-[#595959]">
-                            <span>TAX</span><span id="tax">5</span>
-                        </div>
-                        <div class="flex justify-between px-2 py-3 border-t border-gray-400 font-semibold text-black">
-                            <span>Total</span><span id="total">$0.00</span>
-                        </div>
+                    <div class="flex justify-between px-2 py-3 border-t border-gray-400 font-semibold text-[#595959]">
+                        <span>Coupon Discount</span><span id="discount">0 %</span>
                     </div>
-                </aside>
-            </section>
-
-
-
-
-        </main>
-        <section class="offers px-4 pb-10 pt-10 md:px-10 md:pb-16 lg:px-20 xl:px-[140px] xl:pb-[150px]">
-
-            <div class="flex items-center justify-between">
-                <h2 class="text-base font-medium text-black md:text-xl xl:text-[24px]">
-                    Top Education offers and deals are listed here
-                </h2>
-                <a href="offers.html" class="text-xs font-semibold text-[#49BBBD] hover:underline md:text-sm">See
-                    all</a>
-            </div>
-
-            <div class="offers-list mt-6 flex flex-wrap justify-center gap-6 md:mt-10 xl:mt-[50px]"></div>
-
+                    <div class="flex justify-between px-2 py-3 border-t border-gray-400 font-semibold text-[#595959]">
+                        <span>TAX</span><span id="tax">5</span>
+                    </div>
+                    <div class="flex justify-between px-2 py-3 border-t border-gray-400 font-semibold text-black">
+                        <span>Total</span><span id="total">$0.00</span>
+                    </div>
+                </div>
+            </aside>
         </section>
 
 
 
-        <div id="footer-placeholder"></div>
-<script>
-  {
-    const id = new URLSearchParams(location.search).get("id");
-    document.querySelector("#pay-link").href = `./course-full-view.html?id=${id}`;
-  }
-</script>
 
-        <script src="./assets/js/footer.js"></script>
-        <script src="./assets/js/header.js"></script>
-        <script src="./assets/js/checkout.js"></script>
-    </body>
+    </main>
+    <section class="offers px-4 pb-10 pt-10 md:px-10 md:pb-16 lg:px-20 xl:px-[140px] xl:pb-[150px]">
 
-    </html>
+        <div class="flex items-center justify-between">
+            <h2 class="text-base font-medium text-black md:text-xl xl:text-[24px]">
+                Top Education offers and deals are listed here
+            </h2>
+            <a href="offers.html" class="text-xs font-semibold text-[#49BBBD] hover:underline md:text-sm">See
+                all</a>
+        </div>
+
+        <div class="offers-list mt-6 flex flex-wrap justify-center gap-6 md:mt-10 xl:mt-[50px]"></div>
+
+    </section>
+
+
+
+    <div id="footer-placeholder"></div>
+    <script>
+        {
+            const id = new URLSearchParams(location.search).get("id");
+            document.querySelector("#pay-link").href = `./course-full-view.html?id=${id}`;
+        }
+    </script>
+
+    <script src="./assets/js/footer.js"></script>
+    <script src="./assets/js/header.js"></script>
+    <script src="./assets/js/checkout.js"></script>
+</body>
+
+</html>

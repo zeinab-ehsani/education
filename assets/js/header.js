@@ -121,7 +121,7 @@ document.getElementById("header-placeholder").innerHTML=`
 
                         </a>
                     </li>
-                    <li><a>Settings</a></li>
+                    <li><a href="./membership.html">Upgrade</a></li>
                     <li><a>Logout</a></li>
                 </ul>
             </div>
@@ -302,7 +302,6 @@ const rows = [
 ];
 let current = 0
 
-// المان‌ها یک بار و با کلاس تم روشن پیدا می‌شوند
 const groups = rows.map(row => document.querySelectorAll("." + CSS.escape(row[0])))
 
 function setTheme(name) {
@@ -322,5 +321,4 @@ document.querySelectorAll("[data-set-theme]").forEach(btn => {
   btn.addEventListener("click", () => setTheme(btn.dataset.setTheme))
 })
 
-// بعد از رفرش، تم ذخیره‌شده دوباره اعمال شود
 setTheme(localStorage.getItem("theme") || "light")
