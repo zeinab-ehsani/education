@@ -92,7 +92,7 @@ xml.response.forEach((elem)=>{
   `
   
    <a href="./course-detail.html?id=${elem.id}" class="swiper-slide h-auto swiper-slide !h-auto !flex">
-    <div class="h-full bg-white rounded-[20px] p-3 md:p-4 2xl:p-[18px] shadow-[0_4px_20px_rgba(0,0,0,0.08)] flex flex-col gap-2 md:gap-3">
+    <div class="h-full bg-white dark:bg-[#0A0A0A] rounded-[20px] p-3 md:p-4 2xl:p-[18px] shadow-[0_4px_20px_rgba(0,0,0,0.08)] flex flex-col gap-2 md:gap-3">
 
       <img class="w-full rounded-[15px] aspect-[4/3] object-cover" src="${elem.img}" alt="${elem.title}">
 
@@ -170,10 +170,10 @@ let showeDatatecher=()=>{
       
       <a href="" class="block w-full max-w-sm sm:w-[calc(50%-0.75rem)] sm:max-w-none lg:w-[calc(33.333%-1rem)]">
             <div
-                class="relative bg-white px-4 pb-6 pt-[70px] text-center shadow-[0_0_4px_rgba(0,0,0,0.25)] md:px-6 md:pb-8 md:pt-20 xl:pt-[88px]">
+                class="relative bg-white dark:bg-[#0A0A0A] px-4 pb-6 pt-[70px] text-center shadow-[0_0_4px_rgba(0,0,0,0.25)] md:px-6 md:pb-8 md:pt-20 xl:pt-[88px]">
                 <img src=${elem.image} alt=${elem.name}
                     class="absolute left-1/2 top-0 h-[100px] w-[100px] -translate-x-1/2 -translate-y-1/2 object-cover md:h-[120px] md:w-[120px] xl:h-[138px] xl:w-[138px]" />
-                <h1 class="name-techer text-[24px] text-[#252641] font-medium">${elem.name}</h1>
+                <h1 class="name-techer text-[24px] text-[#252641] dark:text-white font-medium">${elem.name}</h1>
                 <p class="text-[18px] text-[#696984]">
                 ${elem.description}
                     

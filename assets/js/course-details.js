@@ -316,7 +316,7 @@ xml.response.forEach((elem)=>{
    
    
    class="swiper-slide h-auto swiper-slide !h-auto !flex">
-    <div class="h-full bg-white rounded-[20px] p-3 md:p-4 2xl:p-[18px] shadow-[0_4px_20px_rgba(0,0,0,0.08)] flex flex-col gap-2 md:gap-3">
+    <div class="h-full bg-white dark:bg-[#0A0A0A] rounded-[20px] p-3 md:p-4 2xl:p-[18px] shadow-[0_4px_20px_rgba(0,0,0,0.08)] flex flex-col gap-2 md:gap-3">
 
       <img class="w-full rounded-[15px] aspect-[4/3] object-cover transition-all duration-500 ease-out hover:scale-105" src="${elem.img}" alt="${elem.title}">
 

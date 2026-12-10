@@ -23,18 +23,35 @@ let groups = pairs.map(function (pair) {
 
 
 })
+function changeHeroImage() {
+  let lang = document.documentElement.lang;
+  let theme = document.documentElement.getAttribute("data-theme");
 
+  if (lang === "fa" && theme === "dark") {
+    header.style.backgroundImage = "url('assets/img/img-home/dark.farsiboy.png')";
+  } 
+  else if (lang === "fa" && theme === "light") {
+    header.style.backgroundImage = "url('assets/img/img-home/light.farsi.girl.png')";
+  } 
+  else if (lang === "en" && theme === "dark") {
+    header.style.backgroundImage = "url('assets/img/img-home/header.dark3.png')";
+  } 
+  else {
+    header.style.backgroundImage = "url('assets/img/img-home/Header (1)new.svg')";
+  }
+}
 dark.addEventListener("click", function () {
   document.documentElement.setAttribute("data-theme", "dark")
-  header.style.backgroundImage="url('assets/img/img-home/header.dark3.png')"
-  pairs.forEach(function (pair, i) {
+changeHeroImage();
+
+pairs.forEach(function (pair, i) {
     groups[i].forEach(el => el.classList.replace(pair[0], pair[1]))
   })
 })
 
 light.addEventListener("click", function () {
   document.documentElement.setAttribute("data-theme", "light")
-  header.style.backgroundImage="url('assets/img/img-home/Header\ \(1\)new.svg')"
+changeHeroImage();
   pairs.forEach(function (pair, i) {
     groups[i].forEach(el => el.classList.replace(pair[1], pair[0]))
   })
@@ -238,14 +255,14 @@ loadBooks();
 
 function createCard(book) {
   return `
-     <div class="details-book1  relative z-20 flex  lg:flex-row border-[3px] border-[#599BA9] shrink-0 w-[100%] md:w-[100%] lg:w-[440px]  xl:w-[560px] 2xl:w-[684px] p-3 md:p-4 2xl:p-5  gap-4 md:gap-6 xl:gap-8 2xl:gap-10 rounded-[30px] bg-white">
+     <div class="details-book1 bg-white dark:bg-[#0A0A0A]  relative z-20 flex  lg:flex-row border-[3px] border-[#599BA9] shrink-0 w-[100%] md:w-[100%] lg:w-[440px]  xl:w-[560px] 2xl:w-[684px] p-3 md:p-4 2xl:p-5  gap-4 md:gap-6 xl:gap-8 2xl:gap-10 rounded-[30px] bg-white">
 
          <img
   class="w-[45%] h-full md:w-[40%] lg:w-[40%] lg:aspect-[3/4] lg:object-cover rounded-xl"
   src="${book.img}"
   alt="${book.titleDetails}"
 >
-         <div class="w-full  flex flex-col gap-1.5 justify-between">
+         <div class="w-full   flex flex-col gap-1.5 justify-between">
            <h1 class="text-lg md:text-xl xl:text-2xl 2xl:text-[36px] font-bold title-details">${book.title}</h1>
           <p class="text-details text-sm md:text-base xl:text-xl 2xl:text-[22px] text-[#696984]">${book.description}</p>
            <span class="flex flex-row justify-between items-center">
@@ -409,23 +426,38 @@ bookImages3.forEach((img) => {
 
 // start lan js
 
-let langEn=document.querySelectorAll(".lang-en")
-let langFa=document.querySelectorAll(".lang-fa")
 
-let btnEn=document.querySelector(".btn-en")
-let btnFa=document.querySelector(".btn-fa")
+let langEn = document.querySelectorAll(".lang-en");
+let langFa = document.querySelectorAll(".lang-fa");
 
-btnFa.addEventListener("click",function(){
-langEn.forEach((fa)=>{
-  fa.classList.add("hidden")
+let btnEn = document.querySelector(".btn-en");
+let btnFa = document.querySelector(".btn-fa");
 
-})
-langFa.forEach((elem2)=>{
+function changeLanguage(lang) {
+  let isFa = lang === "fa";
+  document.documentElement.lang = lang;
 
-  elem2.classList.remove("hidden")
-})
+changeHeroImage();
 
-})
+  langEn.forEach((elem) => {
+    elem.classList.toggle("hidden", isFa);
+  });
+
+  langFa.forEach((elem) => {
+    elem.classList.toggle("hidden", !isFa);
+  });
+
+  document.documentElement.lang = lang;
+  document.documentElement.dir = isFa ? "rtl" : "ltr";
+}
+
+btnFa.addEventListener("click", function () {
+  changeLanguage("fa");
+});
+
+btnEn.addEventListener("click", function () {
+  changeLanguage("en");
+});
 
 
 // end lan js
