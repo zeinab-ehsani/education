@@ -7304,9 +7304,6 @@
   .dark\:rounded-\[30px\]:where([data-theme=dark], [data-theme=dark] *) {
     border-radius: 30px;
   }
-  .dark\:rounded-full:where([data-theme=dark], [data-theme=dark] *) {
-    border-radius: calc(infinity * 1px);
-  }
   .dark\:border:where([data-theme=dark], [data-theme=dark] *) {
     border-style: var(--tw-border-style);
     border-width: 1px;
@@ -7350,17 +7347,8 @@
   .dark\:bg-\[radial-gradient\(ellipse_at_center\,\#ff149333_0\%\,\#0A0A0A_70\%\)\]:where([data-theme=dark], [data-theme=dark] *) {
     background-image: radial-gradient(ellipse at center,#ff149333 0%,#0A0A0A 70%);
   }
-  .dark\:p-3:where([data-theme=dark], [data-theme=dark] *) {
-    padding: calc(var(--spacing) * 3);
-  }
   .dark\:p-5:where([data-theme=dark], [data-theme=dark] *) {
     padding: calc(var(--spacing) * 5);
-  }
-  .dark\:p-6:where([data-theme=dark], [data-theme=dark] *) {
-    padding: calc(var(--spacing) * 6);
-  }
-  .dark\:py-9:where([data-theme=dark], [data-theme=dark] *) {
-    padding-block: calc(var(--spacing) * 9);
   }
   .dark\:text-\[\#4ce5ea\]:where([data-theme=dark], [data-theme=dark] *) {
     color: #4ce5ea;
@@ -7370,9 +7358,6 @@
   }
   .dark\:text-\[\#777\]:where([data-theme=dark], [data-theme=dark] *) {
     color: #777;
-  }
-  .dark\:text-\[\#A6F4DF\]:where([data-theme=dark], [data-theme=dark] *) {
-    color: #A6F4DF;
   }
   .dark\:text-\[\#b8b8c8\]:where([data-theme=dark], [data-theme=dark] *) {
     color: #b8b8c8;
@@ -7389,20 +7374,8 @@
   .dark\:text-gray-300:where([data-theme=dark], [data-theme=dark] *) {
     color: var(--color-gray-300);
   }
-  .dark\:text-gray-400:where([data-theme=dark], [data-theme=dark] *) {
-    color: var(--color-gray-400);
-  }
   .dark\:text-gray-500:where([data-theme=dark], [data-theme=dark] *) {
     color: var(--color-gray-500);
-  }
-  .dark\:text-gray-600:where([data-theme=dark], [data-theme=dark] *) {
-    color: var(--color-gray-600);
-  }
-  .dark\:text-gray-700:where([data-theme=dark], [data-theme=dark] *) {
-    color: var(--color-gray-700);
-  }
-  .dark\:text-gray-800:where([data-theme=dark], [data-theme=dark] *) {
-    color: var(--color-gray-800);
   }
   .dark\:text-white:where([data-theme=dark], [data-theme=dark] *) {
     color: var(--color-white);
@@ -7462,7 +7435,7 @@
 }
 @font-face {
   font-family: "Estedad";
-  src: url("../assets/fonts/fa/Estedad-Variable.woff2") format("woff2");
+  src: url("../assets/fonts/fa/Estedad-FD-Regular.ttf") format("truetype");
   font-weight: 100 900;
   font-display: swap;
 }
