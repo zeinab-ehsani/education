@@ -1,6 +1,16 @@
 @import "tailwindcss";
 @plugin "daisyui";
 @custom-variant dark (&:where([data-theme=dark], [data-theme=dark] *));
+@custom-variant cream (&:where([data-theme=cream], [data-theme=cream] *));
+
+
+
+
+
+
+
+
+
 @font-face {
   font-family: "Poppins";
   src: url("../assets/fonts/en/Poppins-Regular.ttf") format("truetype");

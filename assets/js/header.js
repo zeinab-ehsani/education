@@ -77,7 +77,7 @@ document.getElementById("header-placeholder").innerHTML=`
             class="dropdown-content menu bg-base-100 text-base-content rounded-box z-20 mt-3 w-40 p-2 shadow">
             <li><button id="light" data-set-theme="light">Light</button></li>
             <li><button id="dark" data-set-theme="dark">Dark</button></li>
-            <li><button id="cupcake" data-set-theme="cupcake">Cupcake</button></li>
+            <li><button id="cupcake" data-set-theme="cream">cream</button></li>
           </ul>
         </div>
             <div class="dropdown dropdown-end mx-0 lg:mx-2 ">
@@ -141,165 +141,36 @@ document.getElementById("header-placeholder").innerHTML=`
 
 
 
-// let pairs = [
-//   ["bg-white", "bg-[#0A0A0A]"],
-
-//   // ["bg-white", "bg-[#161A20]"],
-//   ["bg-bg-blue", "bg-[#1B2A41]"],
-//   ["text-dark2", "text-[#f5f5f5]"],
-//   ["text-dark", "text-[#ff1493]"],
-
-//   // ["text-dark", "text-[#f5f5f5]"],
-//   ["text-[#010514]", "text-[#f5f5f5]"],
-//   ["text-[#010514CC]", "text-[#f5f5f5CC]"],
-
-//   //  ["text-white", "text-[#ff1493]"],
-
-//   ["text-white", "text-[#161A20]"],
-//   ["text-[#252641]", "text-[#f5f5f5]"],  
-// ["text-[#696984]", "text-[#b8b8c8]"],   
-// ["text-[#5F5F7E]", "text-[#b8b8c8]"],
-// ["bg-[#252641]", "bg-[#161A20]"],
-// ]
 
 
-// let dark=document.querySelector("#dark")
-// let header=document.querySelector("header")
-// let groups = pairs.map(function (pair) {
-//   return document.querySelectorAll("." + CSS.escape(pair[0]))
-
-
-// })
-
-// dark.addEventListener("click", function () {
-//   document.documentElement.setAttribute("data-theme", "dark")
-// //   header.style.backgroundImage="url('assets/img/img-home/header.dark3.png')"
-//   pairs.forEach(function (pair, i) {
-//     groups[i].forEach(el => el.classList.replace(pair[0], pair[1]))
-//   })
-// })
-
-// light.addEventListener("click", function () {
-//   document.documentElement.setAttribute("data-theme", "light")
-// //   header.style.backgroundImage="url('assets/img/img-home/Header\ \(1\)new.svg')"
-//   pairs.forEach(function (pair, i) {
-//     groups[i].forEach(el => el.classList.replace(pair[1], pair[0]))
-//   })
-// })
-
-const themes = ["light", "dark", "cupcake"]
-
-// const rows = [
-//   ["bg-white",          "bg-[#0A0A0A]",    "bg-[#FFF3EA]"],
-//   ["bg-bg-blue",        "bg-[#1B2A41]",    "bg-[#FEE2CE]"],
-//   ["bg-[#EAF4FF]",      "bg-[#1B2A41]",    "bg-[#FEE2CE]"],
-
-
-// فوتر رنگ روشن
-//   ["bg-[#252641]",  "bg-[#161A20]",  "bg-[#FFF3EA]"],
-// فوترفیروزه ای 
-// ["bg-[#252641]",  "bg-[#161A20]",  "bg-[#1B4B52]"],
+const themes = ["light", "dark", "cream"]
 
 
 
 
 
-//   ["text-dark2",        "text-[#f5f5f5]",  "text-dark2"],
-//   ["text-dark",         "text-[#ff1493]",  "text-dark"],
-//   ["text-[#010514]",    "text-[#f5f5f5]",  "text-[#010514]"],
-//   ["text-[#010514CC]",  "text-[#f5f5f5CC]","text-[#010514CC]"],
-//   ["text-white",        "text-[#161A20]",  "text-white"],
-//   ["text-[#252641]",    "text-[#f5f5f5]",  "text-[#252641]"],
-//   ["text-[#696984]",    "text-[#b8b8c8]",  "text-[#696984]"],
-//   ["text-[#5F5F7E]",    "text-[#b8b8c8]",  "text-[#5F5F7E]"],
-// ]
-// ابی قشنگ
-// const rows = [
-//   ["bg-white",          "bg-[#0A0A0A]",    "bg-[#F0FAFA]"],
-//   ["bg-bg-blue",        "bg-[#1B2A41]",    "bg-[#E0F7FA]"],
-//   ["bg-[#EAF4FF]",      "bg-[#1B2A41]",    "bg-[#E0F7FA]"],
-
-//   // Footer
-//   ["bg-[#252641]",      "bg-[#161A20]",    "bg-[#D5F1F2]"],
-
-//   ["text-dark2",        "text-[#f5f5f5]",  "text-dark2"],
-//   ["text-dark",         "text-[#ff1493]",  "text-dark"],
-//   ["text-[#010514]",    "text-[#f5f5f5]",  "text-[#010514]"],
-//   ["text-[#010514CC]",  "text-[#f5f5f5CC]","text-[#010514CC]"],
-//   ["text-white",        "text-[#161A20]",  "text-white"],
-//   ["text-[#252641]",    "text-[#f5f5f5]",  "text-[#252641]"],
-//   ["text-[#696984]",    "text-[#b8b8c8]",  "text-[#696984]"],
-//   ["text-[#5F5F7E]",    "text-[#b8b8c8]",  "text-[#5F5F7E]"],
-// ];
-
-// Theme 3 - Lavender
-// const rows = [
-//   ["bg-white",          "bg-[#0A0A0A]",    "bg-[#F3F8F5]"],
-//   ["bg-bg-blue",        "bg-[#1B2A41]",    "bg-[#E8F0EC]"],
-//   ["bg-[#EAF4FF]",      "bg-[#1B2A41]",    "bg-[#E8F0EC]"],
-//   ["bg-[#252641]",      "bg-[#161A20]",    "bg-[#B9D5C8]"],
-
-//   ["text-dark2",        "text-[#f5f5f5]",  "text-[#244B43]"],
-//   ["text-dark",         "text-[#ff1493]",  "text-[#386357]"],
-//   ["text-[#010514]",    "text-[#f5f5f5]",  "text-[#010514]"],
-//   ["text-[#010514CC]",  "text-[#f5f5f5CC]","text-[#010514CC]"],
-//   ["text-white",        "bg-[#161A20]",   "text-white"],
-//   ["text-[#252641]",    "text-[#f5f5f5]",  "text-[#244B43]"],
-//   ["text-[#696984]",    "text-[#b8b8c8]",  "text-[#668078]"],
-//   ["text-[#5F5F7E]",    "text-[#b8b8c8]",  "text-[#78918A]"],
-// ];
-
-// const rows = [
-//   ["bg-white",          "bg-[#0A0A0A]",    "bg-[#F5F7FC]"],
-//   ["bg-bg-blue",        "bg-[#1B2A41]",    "bg-[#E7EDFA]"],
-//   ["bg-[#EAF4FF]",      "bg-[#1B2A41]",    "bg-[#C5D4F0]"],
-
-//   // Footer
-//   ["bg-[#252641]",      "bg-[#161A20]",    "bg-[#030407]"],
-
-//   ["text-dark2",        "text-[#f5f5f5]",  "text-[#030407]"],
-//   ["text-dark",         "text-[#ff1493]",  "text-[#1558C9]"],
-//   ["text-[#010514]",    "text-[#f5f5f5]",  "text-[#030407]"],
-//   ["text-[#010514CC]",  "text-[#f5f5f5CC]","text-[#030407CC]"],
-//   ["text-white",        "text-[#161A20]",  "text-[#FFFFFF]"],
-//   ["text-[#252641]",    "text-[#f5f5f5]",  "text-[#1558C9]"],
-//   ["text-[#696984]",    "text-[#b8b8c8]",  "text-[#64748B]"],
-//   ["text-[#5F5F7E]",    "text-[#b8b8c8]",  "text-[#8290A5]"],
-// ];
-// const rows = [
-//   ["bg-white",          "bg-[#0A0A0A]",    "bg-[#F5E8CC]"],
-//   ["bg-bg-blue",        "bg-[#1B2A41]",    "bg-[#EADBB8]"],
-//   ["bg-[#EAF4FF]",      "bg-[#1B2A41]",    "bg-[#FFF7E6]"],
-
-//   // Footer
-//   ["bg-[#252641]",      "bg-[#161A20]",    "bg-[#14213D]"],
-
-//   ["text-dark2",        "text-[#f5f5f5]",  "text-[#14213D]"],
-//   ["text-dark",         "text-[#ff1493]",  "text-[#B87500]"],
-//   ["text-[#010514]",    "text-[#f5f5f5]",  "text-[#030407]"],
-//   ["text-[#010514CC]",  "text-[#f5f5f5CC]","text-[#030407CC]"],
-//   ["text-white",        "text-[#161A20]",  "text-white"],
-//   ["text-[#252641]",    "text-[#f5f5f5]",  "text-[#14213D]"],
-//   ["text-[#696984]",    "text-[#b8b8c8]",  "text-[#77705F]"],
-//   ["text-[#5F5F7E]",    "text-[#b8b8c8]",  "text-[#91836B]"],
-// ];
 const rows = [
-  ["bg-white",          "bg-[#0A0A0A]",    "bg-[#F3F7F5]"],
-  ["bg-bg-blue",        "bg-[#1B2A41]",    "bg-[#E3ECE8]"],
-  ["bg-[#EAF4FF]",      "bg-[#1B2A41]",    "bg-[#D5E5DE]"],
+  ["bg-white",          "bg-[#0A0A0A]",    "bg-[#FFFAF4]"],
+  ["bg-bg-blue",        "bg-[#1B2A41]",    "bg-[#F5E9DC]"],
+  ["bg-[#EAF4FF]",      "bg-[#1B2A41]",    "bg-[#F5E9DC]"],
 
   // Footer
-  ["bg-[#252641]",      "bg-[#161A20]",    "bg-[#29343A]"],
+  ["bg-[#252641]",      "bg-[#161A20]",    "bg-[#2C1B12]"],
 
-  ["text-dark2",        "text-[#f5f5f5]",  "text-[#29343A]"],
-  ["text-dark",         "text-[#ff1493]",  "text-[#477C69]"],
-  ["text-[#010514]",    "text-[#f5f5f5]",  "text-[#29343A]"],
-  ["text-[#010514CC]",  "text-[#f5f5f5CC]","text-[#29343ACC]"],
-  ["text-white",        "text-[#161A20]",  "text-white"],
-  ["text-[#252641]",    "text-[#f5f5f5]",  "text-[#29343A]"],
-  ["text-[#696984]",    "text-[#b8b8c8]",  "text-[#718096]"],
-  ["text-[#5F5F7E]",    "text-[#b8b8c8]",  "text-[#899A9D]"],
+  ["text-dark2",        "text-[#f5f5f5]",   "text-[#2C1B12]"],
+  ["text-dark",         "text-[#ff1493]",  "text-[#6F4E37]"],
+  ["text-[#010514]",    "text-[#f5f5f5]",   "text-[#2C1B12]"],
+  ["text-[#010514CC]",  "text-[#f5f5f5CC]", "text-[#2C1B12CC]"],
+  ["text-white",        "text-[#161A20]",   "text-[#FFFAF4]"],
+  ["text-[#252641]",    "text-[#f5f5f5]",   "text-[#2C1B12]"],
+  ["text-[#696984]",    "text-[#b8b8c8]",   "text-[#8A7564]"],
+  ["text-[#5F5F7E]",    "text-[#b8b8c8]",   "text-[#8A7564]"],
+  ["bg-[#9DCCFF]/20", "bg-[#1558C9]/20", "bg-[#C9B39B]/20"],
+  ["bg-[#252641]", "dark:bg-[#0A0A0A]","bg-[#6F4E37]"],
+  ["bg-[#EBF5FF]", "dark:bg-[#1B2A41]", "bg-[#F5E9DC]"],
+  ["bg-[#252847]", "dark:bg-[#0A0A0A]", "bg-[#2C1B12]"]
 ];
+
 let current = 0
 
 const groups = rows.map(row => document.querySelectorAll("." + CSS.escape(row[0])))
