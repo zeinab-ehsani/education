@@ -1,4 +1,4 @@
-let showeDetabookTeacher1 = () => {
+{let showeDetabookTeacher1 = () => {
     let xml = new XMLHttpRequest()
     xml.open("get", "http://localhost:3000/booksTeacher1")
     xml.responseType = "json"
@@ -43,7 +43,7 @@ let showeDetabookTeacher1Section2 = () => {
 xml.response.slice(6,12).forEach((elem)=>{
     document.querySelector(".books-techer1-section2").innerHTML+=`
      <div class="w-full  w-full sm:w-[48%] xl:w-[30%]  xl:py-[30px]  ">
-            <div class="card card-book flex flex-col gap-3 rounded-xl  bg-white dark:bg-[#0A0A0A] p-3 shadow-[0_0_10px_rgba(0,0,0,0.15)] md:gap-5 xl:p-5">
+            <div class="card card-book flex flex-col gap-3 rounded-xl  bg-white dark:bg-[#0A0A0A]  p-3 shadow-[0_0_10px_rgba(0,0,0,0.15)] md:gap-5 xl:p-5">
                 <img src=${elem.image} alt="Build Your Dream Network"
                     class="aspect-[7/8] w-full rounded-lg object-cover transition-all duration-500 ease-out hover:scale-105">
 
@@ -81,7 +81,7 @@ let showeDetabookTeacher1Section3 = () => {
 xml.response.slice(12,18).forEach((elem)=>{
     document.querySelector(".books-techer1-section3").innerHTML+=`
      <div class="w-full  w-full sm:w-[48%] xl:w-[30%]  xl:py-[30px] ">
-            <div class="card card-book flex flex-col gap-3 rounded-xl  bg-white dark:bg-[#0A0A0A] p-3 shadow-[0_0_10px_rgba(0,0,0,0.15)] md:gap-5 xl:p-5">
+            <div class="card card-book flex flex-col gap-3 rounded-xl  bg-white dark:bg-[#0A0A0A] cream:bg-[#F5E9DC]  p-3 shadow-[0_0_10px_rgba(0,0,0,0.15)] md:gap-5 xl:p-5">
                 <img src=${elem.image} alt="Build Your Dream Network "
                     class="aspect-[7/8] w-full rounded-lg object-cover transition-all duration-500 ease-out hover:scale-105">
 
@@ -209,7 +209,7 @@ xml.onload=()=>{
     xml.response.forEach((elem)=>{
 projectsBox.innerHTML+=`
 
- <div class="flex w-full sm:w-[48%] xl:w-[30%] bg-white dark:bg-[#0A0A0A]">
+ <div class="flex w-full sm:w-[48%] xl:w-[30%] bg-white dark:bg-[#0A0A0A] cream:bg-[#F5E9DC] ">
         <div class="flex w-full flex-col gap-3 rounded-xl bg-white dark:bg-[#0A0A0A] p-3 shadow-[0_0_10px_rgba(0,0,0,0.15)] md:gap-4 xl:p-4">
 
             <img src="${elem.image}" alt="${elem.title}"
@@ -259,7 +259,7 @@ xml1.onload=()=>{
 xml1.response.forEach((elem)=>{
 notesBox.innerHTML += `
     <div class="flex w-full sm:w-[48%] xl:w-[30%]">
-        <div class="flex w-full flex-col gap-3 rounded-xl bg-white dark:bg-[#0A0A0A] p-4 shadow-[0_0_10px_rgba(0,0,0,0.15)] md:gap-4 xl:p-5">
+        <div class="flex w-full flex-col gap-3 rounded-xl bg-white dark:bg-[#0A0A0A] cream:bg-[#F5E9DC]  p-4 shadow-[0_0_10px_rgba(0,0,0,0.15)] md:gap-4 xl:p-5">
 
             <div class="flex items-start gap-2">
  ${noteIcons[elem.type]}
@@ -298,7 +298,7 @@ xml2.onload=()=>{
 xml2.response.forEach((elem)=>{
 podcastsBox.innerHTML += `
     <div class="flex w-full xl:w-[48%]">
-        <div class="flex w-full flex-col gap-4 rounded-xl bg-white dark:bg-[#0A0A0A]  p-3 shadow-[0_0_10px_rgba(0,0,0,0.15)] sm:flex-row md:p-4">
+        <div class="flex w-full flex-col gap-4 rounded-xl bg-white dark:bg-[#0A0A0A] cream:bg-[#F5E9DC]  p-3 shadow-[0_0_10px_rgba(0,0,0,0.15)] sm:flex-row md:p-4">
 
          <div class="flex aspect-square w-full shrink-0 items-center justify-center rounded-lg bg-[#49BBBD33] sm:w-36 md:w-40">
     <i class="fa-solid fa-podcast text-5xl text-[#49BBBD] md:text-6xl"></i>
@@ -341,7 +341,7 @@ xml3.onload=()=>{
 xml3.response.forEach((elem)=>{
 reviewsBox.innerHTML += `
     <div class="flex w-full sm:w-[48%] xl:w-[30%]">
-        <div class="flex w-full flex-col gap-3 rounded-xl bg-white dark:bg-[#0A0A0A] p-4 shadow-[0_0_10px_rgba(0,0,0,0.15)] md:gap-4 xl:p-5">
+        <div class="flex w-full flex-col gap-3 rounded-xl bg-white dark:bg-[#0A0A0A] cream:bg-[#F5E9DC]  p-4 shadow-[0_0_10px_rgba(0,0,0,0.15)] md:gap-4 xl:p-5">
 
             <div class="flex items-center gap-3">
                 <div class="flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-[#49BBBD33] text-lg font-bold text-[#49BBBD]">
@@ -380,7 +380,8 @@ xml4.onload=()=>{
 xml4.response.forEach((elem)=>{
 coursesBox.innerHTML += `
     <div class="flex w-full sm:w-[48%] xl:w-[30%]">
-        <div class="flex w-full flex-col overflow-hidden rounded-xl bg-white dark:bg-[#0A0A0A] shadow-[0_0_10px_rgba(0,0,0,0.15)]">
+        <div class="flex w-full flex-col overflow-hidden rounded-xl 
+         dark:bg-[#0A0A0A] cream:bg-[#F5E9DC] shadow-[0_0_10px_rgba(0,0,0,0.15)]">
 
             <div class="flex h-28 items-center justify-center bg-[#49BBBD33] md:h-32">
                 <i class="fa-solid fa-graduation-cap text-4xl text-[#49BBBD] md:text-5xl"></i>
@@ -418,3 +419,13 @@ xml4.onerror=()=>{
     
 }
 xml4.send(null)
+
+}
+
+
+
+
+
+
+
+

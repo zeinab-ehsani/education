@@ -1689,4 +1689,498 @@
     {"id":11,"featured":false,"category":"DOM","title":"Class adds $30 million to its balance sheet for a Zoom-friendly edtech solution","img":"./assets/img/img-home/news3.svg","author":"Jane Cooper","authorImage":"./assets/img/blog/lina.png","summary":"Select, create and change page elements with a few methods.","content":["The DOM is the browser's model of your page.","Use querySelector to find elements and textContent to change them.","Event listeners let your page react to clicks and typing."],"tags":["javascript","frontend"],"views":38640}
     ,{"id":12,"featured":false,"category":"DOM","title":"former Blackboard CEO Raises $16M to Bring LMS Features to Zoom Classrooms","img":"./assets/img/img-home/news4.svg","author":"Jane Cooper","authorImage":"./assets/img/blog/lina.png","summary":"Select, create and change page elements with a few methods.","content":["The DOM is the browser's model of your page.","Use querySelector to find elements and textContent to change them.","Event listeners let your page react to clicks and typing."],"tags":["javascript","frontend"],"views":38640}
 
-]}
+],
+"booksTeacher2": [
+  { "id": 101, "instructorId": 2, "title": "HTML Basics", "image": "./assets/img/instructor-profile/book-techer1.svg", "price": 20 },
+  { "id": 102, "instructorId": 2, "title": "CSS in Practice", "image": "./assets/img/instructor-profile/book-techer1.svg", "price": 22 },
+  { "id": 103, "instructorId": 2, "title": "JavaScript Start", "image": "./assets/img/instructor-profile/book-techer1.svg", "price": 28 },
+  { "id": 104, "instructorId": 2, "title": "Flexbox Guide", "image": "./assets/img/instructor-profile/book-techer1.svg", "price": 18 },
+  { "id": 105, "instructorId": 2, "title": "Responsive Web", "image": "./assets/img/instructor-profile/book-techer1.svg", "price": 25 },
+  { "id": 106, "instructorId": 2, "title": "Git for Teams", "image": "./assets/img/instructor-profile/book-techer1.svg", "price": 16 },
+  { "id": 107, "instructorId": 2, "title": "Clean Code", "image": "./assets/img/instructor-profile/book-techer1.svg", "price": 30 },
+  { "id": 108, "instructorId": 2, "title": "Web Forms", "image": "./assets/img/instructor-profile/book-techer1.svg", "price": 19 },
+  { "id": 109, "instructorId": 2, "title": "DOM Projects", "image": "./assets/img/instructor-profile/book-techer1.svg", "price": 27 },
+  { "id": 110, "instructorId": 2, "title": "Tailwind Start", "image": "./assets/img/instructor-profile/book-techer1.svg", "price": 21 },
+  { "id": 111, "instructorId": 2, "title": "Web Speed", "image": "./assets/img/instructor-profile/book-techer1.svg", "price": 24 },
+  { "id": 112, "instructorId": 2, "title": "Accessibility", "image": "./assets/img/instructor-profile/book-techer1.svg", "price": 23 },
+  { "id": 113, "instructorId": 2, "title": "API Basics", "image": "./assets/img/instructor-profile/book-techer1.svg", "price": 26 },
+  { "id": 114, "instructorId": 2, "title": "React Intro", "image": "./assets/img/instructor-profile/book-techer1.svg", "price": 32 },
+  { "id": 115, "instructorId": 2, "title": "UI Patterns", "image": "./assets/img/instructor-profile/book-techer1.svg", "price": 29 },
+  { "id": 116, "instructorId": 2, "title": "Debugging", "image": "./assets/img/instructor-profile/book-techer1.svg", "price": 17 },
+  { "id": 117, "instructorId": 2, "title": "Web Security", "image": "./assets/img/instructor-profile/book-techer1.svg", "price": 31 },
+  { "id": 118, "instructorId": 2, "title": "Portfolio Guide", "image": "./assets/img/instructor-profile/book-techer1.svg", "price": 15 }
+],
+"reviewsTeacher2": [
+  { "id": 101, "instructorId": 2, "name": "Sara Miller", "date": "Nov 8, 2026", "rating": 5, "comment": "He explains code step by step. I finally understand JavaScript." },
+  { "id": 102, "instructorId": 2, "name": "Liam Brooks", "date": "Nov 15, 2026", "rating": 4, "comment": "Great projects and very practical lessons." }
+],
+"podcastsTeacher2": [
+  { "id": 101, "instructorId": 2, "title": "Your First Website", "episode": 1, "duration": "24 min", "date": "Nov 5, 2026", "description": "Simple steps to build and publish your first page.", "image": "./assets/img/instructor-profile/podcast1.png", "audio": "./assets/audio/podcast-sample.mp3" },
+  { "id": 102, "instructorId": 2, "title": "Learning to Debug", "episode": 2, "duration": "30 min", "date": "Nov 19, 2026", "description": "How to read errors without panic.", "image": "./assets/img/instructor-profile/podcast1.png", "audio": "./assets/audio/podcast-sample.mp3" }
+],
+"notesTeacher2": [
+  { "id": 101, "instructorId": 2, "title": "HTML and CSS Summary", "type": "Summary", "pages": 12, "format": "PDF", "file": "./assets/files/key-themes.pdf" },
+  { "id": 102, "instructorId": 2, "title": "JavaScript Study Guide", "type": "Study Guide", "pages": 20, "format": "PDF", "file": "./assets/files/key-themes.pdf" }
+],
+"projectsTeacher2": [
+  { "id": 101, "instructorId": 2, "title": "Online Shop", "description": "A responsive shop page with product cards.", "category": "Web Development", "tags": ["HTML", "CSS", "Beginner"], "image": "./assets/img/instructor-profile/1.jpg" },
+  { "id": 102, "instructorId": 2, "title": "Todo App", "description": "A small app for adding and removing tasks.", "category": "Web Development", "tags": ["JavaScript", "Practice"], "image": "./assets/img/instructor-profile/1.jpg" }
+],
+"coursesTeacher2": [
+  { "id": 101, "instructorId": 2, "title": "Web Design Basics", "description": "Build simple pages with HTML and CSS.", "level": "Beginner", "rating": 4.8, "lessons": 18, "hours": 9, "students": 420, "price": 35 },
+  { "id": 102, "instructorId": 2, "title": "JavaScript in Action", "description": "Make your pages interactive with small projects.", "level": "Intermediate", "rating": 4.7, "lessons": 24, "hours": 14, "students": 310, "price": 48 }
+]
+,
+"teachers":[
+
+{
+  "id": 2,
+  "name": "Sophia Williams",
+  "position": "Associate Professor at Stanford University",
+  "img": "./assets/img/search/adam2.svg",
+  "cover": "./images/instructors/sophia-cover.jpg",
+  "description": "Sophia Williams is a digital marketing specialist with over ten years of experience in business strategy, brand development and online education. She helps students develop practical marketing skills through creative projects and real-world business challenges.",
+  "rating": "4.8",
+  "students": "2,340",
+  "coursesCount": 8,
+  "social": {
+    "twitter": "twitter.com/sophiawilliams",
+    "youtube": "youtube.com/@sophiawilliams",
+    "instagram": "instagram.com/sophia.williams"
+  },
+
+  "about": {
+    "title": "About Sophia Williams",
+    "description": "Sophia has spent over ten years helping students understand digital marketing and modern business strategies. Her teaching approach combines practical projects with creative problem-solving.",
+    "secondDescription": "At Stanford University, she teaches digital marketing and business development, helping students build successful careers in the digital world.",
+
+    "teachingOverview": {
+      "experience": "10+ Years",
+      "students": "2,340",
+      "courses": 8,
+      "languages": "English, French"
+    },
+
+    "education": [
+      "PhD in Business Administration, Stanford University",
+      "Master's Degree in Digital Marketing, University of California"
+    ],
+
+    "expertise": [
+      {
+        "title": "Digital Marketing",
+        "value": 95
+      },
+      {
+        "title": "Business Strategy",
+        "value": 90
+      },
+      {
+        "title": "Brand Development",
+        "value": 88
+      },
+      {
+        "title": "Social Media Marketing",
+        "value": 93
+      }
+    ],
+
+    "achievements": {
+      "award": "Outstanding Educator Award",
+      "books": 6,
+      "satisfaction": "97%"
+    }
+  },
+
+  "books": [
+    {
+      "id": 1,
+      "title": "Digital Marketing Basics",
+      "img": "./assets/img/books/book1.jpg",
+      "price": 35
+    },
+    {
+      "id": 2,
+      "title": "The Art of Branding",
+      "img": "./assets/img/books/book2.jpg",
+      "price": 42
+    },
+    {
+      "id": 3,
+      "title": "Social Media Strategy",
+      "img": "./assets/img/books/book3.jpg",
+      "price": 29
+    },
+    {
+      "id": 4,
+      "title": "Business Growth",
+      "img": "./assets/img/books/book4.jpg",
+      "price": 38
+    },
+    {
+      "id": 5,
+      "title": "Marketing Psychology",
+      "img": "./assets/img/books/book5.jpg",
+      "price": 45
+    },
+    {
+      "id": 6,
+      "title": "Creative Advertising",
+      "img": "./assets/img/books/book6.jpg",
+      "price": 32
+    },
+    {
+      "id": 7,
+      "title": "Online Business Guide",
+      "img": "./assets/img/books/book7.jpg",
+      "price": 40
+    },
+    {
+      "id": 8,
+      "title": "Content Marketing",
+      "img": "./assets/img/books/book8.jpg",
+      "price": 30
+    }
+  ],
+
+  "courses": [
+    {
+      "id": 1,
+      "title": "Digital Marketing for Beginners",
+      "img": "./assets/img/courses/course1.jpg",
+      "price": 65,
+      "duration": "6 Weeks"
+    },
+    {
+      "id": 2,
+      "title": "Advanced Business Strategy",
+      "img": "./assets/img/courses/course2.jpg",
+      "price": 85,
+      "duration": "8 Weeks"
+    },
+    {
+      "id": 3,
+      "title": "Social Media Management",
+      "img": "./assets/img/courses/course3.jpg",
+      "price": 55,
+      "duration": "5 Weeks"
+    },
+    {
+      "id": 4,
+      "title": "Brand Building Masterclass",
+      "img": "./assets/img/courses/course4.jpg",
+      "price": 75,
+      "duration": "7 Weeks"
+    }
+  ],
+
+  "notes": [
+    {
+      "id": 1,
+      "title": "Digital Marketing Study Notes",
+      "img": "./assets/img/notes/note1.jpg",
+      "description": "Essential digital marketing concepts."
+    },
+    {
+      "id": 2,
+      "title": "Business Strategy Guide",
+      "img": "./assets/img/notes/note2.jpg",
+      "description": "A practical guide to business planning."
+    },
+    {
+      "id": 3,
+      "title": "Brand Development Notes",
+      "img": "./assets/img/notes/note3.jpg",
+      "description": "Important branding strategies."
+    }
+  ],
+
+  "projects": [
+    {
+      "id": 1,
+      "title": "Social Media Campaign",
+      "img": "./assets/img/projects/project1.jpg",
+      "description": "A creative social media marketing campaign."
+    },
+    {
+      "id": 2,
+      "title": "Brand Identity Design",
+      "img": "./assets/img/projects/project2.jpg",
+      "description": "A complete brand identity project."
+    },
+    {
+      "id": 3,
+      "title": "Online Business Strategy",
+      "img": "./assets/img/projects/project3.jpg",
+      "description": "A digital business development project."
+    }
+  ],
+
+  "podcasts": [
+    {
+      "id": 1,
+      "title": "The Future of Digital Marketing",
+      "img": "./assets/img/instructor-profile/podcast1.png",
+      "duration": "25 min"
+      
+    },
+    {
+      "id": 2,
+      "title": "Building a Successful Brand",
+      "img": "./assets/img/instructor-profile/podcast4.png",
+      "duration": "32 min"
+    },
+    {
+      "id": 3,
+      "title": "Business Ideas That Work",
+      "img": "./assets/img/instructor-profile/podcast4.png",
+      "duration": "28 min"
+    }
+  ],
+
+  "reviews": [
+    {
+      "id": 1,
+      "name": "Emily Johnson",
+      "img": "./assets/img/students/student1.jpg",
+      "rating": 5,
+      "text": "Sophia explains complex marketing concepts in a very simple and practical way."
+    },
+    {
+      "id": 2,
+      "name": "Daniel Smith",
+      "img": "./assets/img/students/student2.jpg",
+      "rating": 5,
+      "text": "Her courses helped me improve my business and marketing skills."
+    },
+    {
+      "id": 3,
+      "name": "Olivia Brown",
+      "img": "./assets/img/students/student3.jpg",
+      "rating": 4,
+      "text": "A creative and supportive instructor with excellent teaching methods."
+    }
+  ]
+}
+
+,
+
+{
+  "id": 3,
+  "name": "Michael Roberts",
+  "position": "Professor of Computer Science at University of Oxford",
+  "img": "./assets/img/search/jane.svg",
+  "cover": "./images/instructors/michael-cover.jpg",
+  "description": "Michael Roberts is an experienced software developer and computer science educator with over twelve years of experience in programming, software engineering and web development. He is passionate about helping students become confident programmers through practical learning and real-world projects.",
+  "rating": "4.9",
+  "students": "3,180",
+  "coursesCount": 10,
+  "social": {
+    "twitter": "twitter.com/michaelroberts",
+    "youtube": "youtube.com/@michaelroberts",
+    "instagram": "instagram.com/michael.roberts"
+  },
+  "about": {
+    "title": "About Michael Roberts",
+    "description": "Michael has over twelve years of experience in software development and computer science education. He specializes in programming, web technologies and software engineering.",
+    "secondDescription": "He believes in practical education and encourages students to build real-world applications while developing their technical skills.",
+    "teachingOverview": {
+      "experience": "12+ Years",
+      "students": "3,180",
+      "courses": 10,
+      "languages": "English, German"
+    },
+    "education": [
+      "PhD in Computer Science, University of Oxford",
+      "Master's Degree in Software Engineering, University of Cambridge"
+    ],
+    "expertise": [
+      {
+        "title": "JavaScript",
+        "value": 95
+      },
+      {
+        "title": "Web Development",
+        "value": 98
+      },
+      {
+        "title": "Python Programming",
+        "value": 90
+      },
+      {
+        "title": "Software Engineering",
+        "value": 92
+      }
+    ],
+    "achievements": {
+      "award": "Excellence in Computer Science Education",
+      "books": 5,
+      "satisfaction": "98%"
+    }
+  },
+  "books": [
+    {
+      "id": 1,
+      "title": "JavaScript From Zero to Hero",
+      "img": "./assets/img/books/book1.jpg",
+      "price": 39
+    },
+    {
+      "id": 2,
+      "title": "Modern Web Development",
+      "img": "./assets/img/books/book2.jpg",
+      "price": 45
+    },
+    {
+      "id": 3,
+      "title": "Python Programming Guide",
+      "img": "./assets/img/books/book3.jpg",
+      "price": 35
+    },
+    {
+      "id": 4,
+      "title": "Clean Code Principles",
+      "img": "./assets/img/books/book4.jpg",
+      "price": 50
+    },
+    {
+      "id": 5,
+      "title": "HTML and CSS Essentials",
+      "img": "./assets/img/books/book5.jpg",
+      "price": 28
+    },
+    {
+      "id": 6,
+      "title": "Advanced JavaScript",
+      "img": "./assets/img/books/book6.jpg",
+      "price": 42
+    },
+    {
+      "id": 7,
+      "title": "Software Engineering Basics",
+      "img": "./assets/img/books/book7.jpg",
+      "price": 48
+    },
+    {
+      "id": 8,
+      "title": "Learning React",
+      "img": "./assets/img/books/book8.jpg",
+      "price": 40
+    }
+  ],
+  "courses": [
+    {
+      "id": 1,
+      "title": "JavaScript for Beginners",
+      "img": "./assets/img/courses/course1.jpg",
+      "price": 69,
+      "duration": "6 Weeks"
+    },
+    {
+      "id": 2,
+      "title": "Advanced Web Development",
+      "img": "./assets/img/courses/course2.jpg",
+      "price": 89,
+      "duration": "10 Weeks"
+    },
+    {
+      "id": 3,
+      "title": "Python Programming",
+      "img": "./assets/img/courses/course3.jpg",
+      "price": 75,
+      "duration": "8 Weeks"
+    },
+    {
+      "id": 4,
+      "title": "HTML and CSS Masterclass",
+      "img": "./assets/img/courses/course4.jpg",
+      "price": 55,
+      "duration": "5 Weeks"
+    }
+  ],
+  "notes": [
+    {
+      "id": 1,
+      "title": "JavaScript Complete Notes",
+      "img": "./assets/img/notes/note1.jpg",
+      "description": "Important JavaScript concepts and examples."
+    },
+    {
+      "id": 2,
+      "title": "Web Development Handbook",
+      "img": "./assets/img/notes/note2.jpg",
+      "description": "A practical guide to modern web development."
+    },
+    {
+      "id": 3,
+      "title": "Python Programming Notes",
+      "img": "./assets/img/notes/note3.jpg",
+      "description": "Essential Python programming lessons."
+    }
+  ],
+  "projects": [
+    {
+      "id": 1,
+      "title": "Online Learning Platform",
+      "img": "./assets/img/projects/project1.jpg",
+      "description": "A responsive online education platform."
+    },
+    {
+      "id": 2,
+      "title": "E-commerce Website",
+      "img": "./assets/img/projects/project2.jpg",
+      "description": "A modern online shopping website."
+    },
+    {
+      "id": 3,
+      "title": "Task Management App",
+      "img": "./assets/img/projects/project3.jpg",
+      "description": "A web application for managing daily tasks."
+    }
+  ],
+  "podcasts": [
+    {
+      "id": 1,
+      "title": "The Future of Programming",
+      "img": "./assets/img/podcasts/podcast1.jpg",
+      "duration": "30 min"
+    },
+    {
+      "id": 2,
+      "title": "How to Become a Developer",
+      "img": "./assets/img/podcasts/podcast2.jpg",
+      "duration": "26 min"
+    },
+    {
+      "id": 3,
+      "title": "The World of Artificial Intelligence",
+      "img": "./assets/img/podcasts/podcast3.jpg",
+      "duration": "35 min"
+    }
+  ],
+  "reviews": [
+    {
+      "id": 1,
+      "name": "James Wilson",
+      "img": "./assets/img/students/student1.jpg",
+      "rating": 5,
+      "text": "Michael makes programming easy to understand and his practical examples are excellent."
+    },
+    {
+      "id": 2,
+      "name": "Emma Davis",
+      "img": "./assets/img/students/student2.jpg",
+      "rating": 5,
+      "text": "His courses helped me build my first real-world web application."
+    },
+    {
+      "id": 3,
+      "name": "Noah Taylor",
+      "img": "./assets/img/students/student3.jpg",
+      "rating": 5,
+      "text": "An amazing instructor with clear explanations and useful projects."
+    }
+  ]
+}
+]
+}
