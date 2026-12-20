@@ -2533,94 +2533,14 @@
     }
   },
   "books": [
-    { "id": 1, "title": "Color Theory Made Simple", "img": "./assets/img/teacher/teacher8/book1.png", "price": 31 },
-    { "id": 2, "title": "Typography Essentials", "img": "./assets/img/teacher/teacher8/book2.png", "price": 35 },
-    { "id": 3, "title": "Building a Brand Identity", "img": "./assets/img/teacher/teacher8/book3.png", "price": 42 },
-    { "id": 4, "title": "Layout and Grids", "img": "./assets/img/teacher/teacher8/book1.png", "price": 33 },
-    { "id": 5, "title": "Logo Design Step by Step", "img": "./assets/img/teacher/teacher8/book2.png", "price": 39 },
-    { "id": 6, "title": "Visual Storytelling", "img": "./assets/img/teacher/teacher8/book3.png", "price": 37 },
-    { "id": 7, "title": "Packaging Design Basics", "img": "./assets/img/teacher/teacher8/book1.png", "price": 40 },
-    { "id": 8, "title": "Your Design Portfolio", "img": "./assets/img/teacher/teacher8/book2.png", "price": 34 }
-  ],
-  "courses": [
-    { "id": 54, "title": "Color Theory for Designers", "img": "./assets/img/Course/card1.svg", "price": 45, "duration": "4 Weeks" },
-    { "id": 55, "title": "Typography Essentials", "img": "./assets/img/Course/development5.jpg", "price": 59, "duration": "6 Weeks" },
-    { "id": 56, "title": "Brand Identity Basics", "img": "./assets/img/Course/recommend4.jpg", "price": 75, "duration": "8 Weeks" }
-  ],
-  "notes": [
-    { "id": 1, "title": "Color Palette Guide", "img": "./assets/img/teacher/teacher8/note1.png", "description": "How to pick and combine colors with confidence." },
-    { "id": 2, "title": "Font Pairing Cheat Sheet", "img": "./assets/img/teacher/teacher8/note2.png", "description": "Simple rules for choosing fonts that work together." },
-    { "id": 3, "title": "Brand Checklist", "img": "./assets/img/teacher/teacher8/note3.png", "description": "Everything a small brand needs before launch." }
-  ],
-  "projects": [
-    { "id": 1, "title": "Bakery Brand Identity", "img": "./assets/img/teacher/teacher8/project1.jpg", "description": "A warm logo and color system for a local bakery." },
-    { "id": 2, "title": "Poster Series", "img": "./assets/img/teacher/teacher8/project2.jpg", "description": "A set of typographic posters for an art festival." },
-    { "id": 3, "title": "Magazine Layout", "img": "./assets/img/teacher/teacher8/project3.jpg", "description": "A clean editorial layout with strong visual hierarchy." }
-  ],
-  "podcasts": [
-    { "id": 1, "title": "Choosing Colors That Feel Right", "img": "./assets/img/teacher/teacher8/podcast1.jpg", "duration": "29 min" },
-    { "id": 2, "title": "Why Typography Matters", "img": "./assets/img/teacher/teacher8/podcast2.jpg", "duration": "35 min" },
-    { "id": 3, "title": "Building a Brand From Zero", "img": "./assets/img/teacher/teacher8/podcast3.jpg", "duration": "40 min" }
-  ],
-  "reviews": [
-    { "id": 1, "name": "Grace Turner", "date": "Nov 16, 2026", "rating": 5, "text": "Olivia makes color theory easy, and my designs look far more professional now." },
-    { "id": 2, "name": "Jack Reynolds", "date": "Nov 8, 2026", "rating": 5, "text": "The typography course changed how I choose fonts. Very clear and practical." },
-    { "id": 3, "name": "Sophie Allen", "date": "Oct 31, 2026", "rating": 4, "text": "Friendly teacher and great projects. I would like a few more examples in the branding part." },
-    { "id": 4, "name": "Owen Carter", "date": "Oct 24, 2026", "rating": 5, "text": "Her feedback on my logo was detailed and really helped me improve." },
-    { "id": 5, "name": "Lily Morgan", "date": "Oct 16, 2026", "rating": 4, "text": "Well organized lessons. Some of the tools could be shown a bit slower." },
-    { "id": 6, "name": "Henry Price", "date": "Oct 9, 2026", "rating": 5, "text": "Inspiring and encouraging. I finished the course with a portfolio piece I am proud of." }
-  ]
-},
-{
-  "id": 8,
-  "name": "Olivia Johnson",
-  "position": "Graphic Designer and Instructor",
-  "img": "./assets/img/teacher/teacher8/teacher8.jpg",
-  "cover": "./images/instructors/olivia-cover.jpg",
-  "description": "Olivia Johnson shares color, typography and branding skills through hands-on projects. She helps beginners turn simple ideas into polished designs they can put in a portfolio.",
-  "rating": "4.7",
-  "students": "6,240",
-  "coursesCount": 3,
-  "social": {
-    "twitter": "twitter.com/oliviajohnsondesign",
-    "youtube": "youtube.com/@oliviajohnsondesign",
-    "instagram": "instagram.com/olivia.johnson.design"
-  },
-  "about": {
-    "title": "About Olivia Johnson",
-    "description": "Olivia is a graphic designer with years of experience in branding and visual identity. Her classes are friendly, practical and built around projects that students can finish and share.",
-    "secondDescription": "She guides students through color, typography and brand design, helping them develop a confident personal style and a strong portfolio.",
-    "teachingOverview": {
-      "experience": "8+ Years",
-      "students": "6,240",
-      "courses": 3,
-      "languages": "English, French"
-    },
-    "education": [
-      "Master's Degree in Visual Communication",
-      "Bachelor's Degree in Graphic Design"
-    ],
-    "expertise": [
-      { "title": "Branding", "value": 95 },
-      { "title": "Typography", "value": 92 },
-      { "title": "Color Theory", "value": 90 },
-      { "title": "Layout Design", "value": 87 }
-    ],
-    "achievements": {
-      "award": "Design Educator of the Year",
-      "books": 8,
-      "satisfaction": "96%"
-    }
-  },
-  "books": [
-    { "id": 1, "title": "Color Theory Made Simple", "img": "./assets/img/teacher/teacher8/book1.png", "price": 31 },
-    { "id": 2, "title": "Typography Essentials", "img": "./assets/img/teacher/teacher8/book2.png", "price": 35 },
-    { "id": 3, "title": "Building a Brand Identity", "img": "./assets/img/teacher/teacher8/book3.png", "price": 42 },
-    { "id": 4, "title": "Layout and Grids", "img": "./assets/img/teacher/teacher8/book1.png", "price": 33 },
-    { "id": 5, "title": "Logo Design Step by Step", "img": "./assets/img/teacher/teacher8/book2.png", "price": 39 },
-    { "id": 6, "title": "Visual Storytelling", "img": "./assets/img/teacher/teacher8/book3.png", "price": 37 },
-    { "id": 7, "title": "Packaging Design Basics", "img": "./assets/img/teacher/teacher8/book1.png", "price": 40 },
-    { "id": 8, "title": "Your Design Portfolio", "img": "./assets/img/teacher/teacher8/book2.png", "price": 34 }
+    { "id": 1, "title": "Color Theory Made Simple", "img": "./assets/img/teacher/teacher8/book1.jpg", "price": 31 },
+    { "id": 2, "title": "Typography Essentials", "img": "./assets/img/teacher/teacher8/book2.webp", "price": 35 },
+    { "id": 3, "title": "Building a Brand Identity", "img": "./assets/img/teacher/teacher8/book3.jpg", "price": 42 },
+    { "id": 4, "title": "Layout and Grids", "img": "./assets/img/teacher/teacher8/book4.webp", "price": 33 },
+    { "id": 5, "title": "Logo Design Step by Step", "img": "./assets/img/teacher/teacher8/book5.jpg", "price": 39 },
+    { "id": 6, "title": "Visual Storytelling", "img": "./assets/img/teacher/teacher8/book6.jpg", "price": 37 },
+    { "id": 7, "title": "Packaging Design Basics", "img":"./assets/img/teacher/teacher8/book1.jpg", "price": 40 },
+    { "id": 8, "title": "Your Design Portfolio", "img":  "./assets/img/teacher/teacher8/book6.jpg", "price": 34 }
   ],
   "courses": [
     { "id": 54, "title": "Color Theory for Designers", "img": "./assets/img/Course/card1.svg", "price": 45, "duration": "4 Weeks" },
@@ -2693,14 +2613,14 @@
     }
   },
   "books": [
-    { "id": 1, "title": "The Freelancer Playbook", "img": "./assets/img/teacher/teacher9/book1.png", "price": 32 },
-    { "id": 2, "title": "Marketing for Creators", "img": "./assets/img/teacher/teacher9/book2.png", "price": 36 },
+    { "id": 1, "title": "The Freelancer Playbook", "img": "./assets/img/teacher/teacher9/book1.jpg", "price": 32 },
+    { "id": 2, "title": "Marketing for Creators", "img": "./assets/img/teacher/teacher9/book2.jpg", "price": 36 },
     { "id": 3, "title": "Pricing Your Work", "img": "./assets/img/teacher/teacher9/book3.png", "price": 29 },
-    { "id": 4, "title": "Finding Your First Clients", "img": "./assets/img/teacher/teacher9/book1.png", "price": 34 },
-    { "id": 5, "title": "Build Your Personal Brand", "img": "./assets/img/teacher/teacher9/book2.png", "price": 38 },
-    { "id": 6, "title": "Social Media That Sells", "img": "./assets/img/teacher/teacher9/book3.png", "price": 31 },
-    { "id": 7, "title": "Email Marketing Basics", "img": "./assets/img/teacher/teacher9/book1.png", "price": 28 },
-    { "id": 8, "title": "From Side Hustle to Business", "img": "./assets/img/teacher/teacher9/book2.png", "price": 41 }
+    { "id": 4, "title": "Finding Your First Clients", "img": "./assets/img/teacher/teacher9/book4.jpg", "price": 34 },
+    { "id": 5, "title": "Build Your Personal Brand", "img": "./assets/img/teacher/teacher9/book5.jpg", "price": 38 },
+    { "id": 6, "title": "Social Media That Sells", "img": "./assets/img/teacher/teacher9/book6.jpg", "price": 31 },
+    { "id": 7, "title": "Email Marketing Basics", "img": "./assets/img/teacher/teacher9/book7.jpg", "price": 28 },
+    { "id": 8, "title": "From Side Hustle to Business", "img": "./assets/img/teacher/teacher9/book8.jpg", "price": 41 }
   ],
   "courses": [
     { "id": 57, "title": "Freelancing Starter Kit", "img": "./assets/img/Course/recommend1.jpg", "price": 52, "duration": "5 Weeks" },
