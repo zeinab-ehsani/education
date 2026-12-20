@@ -991,7 +991,7 @@
 {"id":29,"count":30,"title":"Project Management Essentials","img":"./assets/img/Course/card1.svg","price":69,"oldPrice":90,"description":"Plan, run and deliver projects on time and on budget.","teacher":"Jane Cooper","teacherImage":"./assets/img/search/jane-cooper.svg","duration":"2 Month","category":"Business","partner":"LinkedIn","program":"Certificate","language":"English","availability":"Full","learningType":"Online","recommended":true,"section":"courses","overview":{"about":"Plan, run and deliver projects on time and on budget. You will learn tools used by project managers in real teams.","learn":["Define project goals and scope","Plan tasks, schedules and budgets","Manage risks and communicate with the team","Track progress and deliver results"]},"curriculum":[{"title":"Project Basics","lessons":5,"duration":"50m"},{"title":"Planning and Scheduling","lessons":7,"duration":"1h 20m"},{"title":"Risk and Communication","lessons":6,"duration":"1h"},{"title":"Tracking and Delivery","lessons":5,"duration":"55m"}],"instructor":{"title":"Project Management Trainer","bio":"Jane Cooper has led design and web projects for years. She shares simple tools and templates you can use right away."},"rating":{"average":4,"bars":[78,64,34,14,6]},"reviews":[{"name":"Hamed","time":"2 Month","text":"Very useful templates and clear examples."},{"name":"Neda","time":"1 Month","text":"Helped me organize my team projects."}]},
 {"id":30,"count":40,"title":"Negotiation Skills","img":"./assets/img/Course/card2.svg","price":49,"oldPrice":70,"description":"Prepare and run negotiations with clear, practical frameworks.","teacher":"Jane Cooper","teacherImage":"./assets/img/search/jane-cooper.svg","duration":"1 Month","category":"Business","partner":"Coursera","program":"Short Course","language":"Persian","availability":"Available","learningType":"In-person","recommended":false,"section":"courses","overview":{"about":"Prepare and run negotiations with clear, practical frameworks. Sessions include role plays so you can practice with others.","learn":["Prepare goals and limits before a negotiation","Listen and ask the right questions","Handle objections calmly","Reach agreements that work for both sides"]},"curriculum":[{"title":"Negotiation Basics","lessons":4,"duration":"40m"},{"title":"Preparation Framework","lessons":5,"duration":"50m"},{"title":"Communication and Persuasion","lessons":5,"duration":"1h"},{"title":"Role Plays","lessons":4,"duration":"1h 10m"}],"instructor":{"title":"Business Trainer","bio":"Jane Cooper coaches freelancers and teams on professional communication. Her sessions are interactive and practical."},"rating":{"average":4,"bars":[75,62,35,15,8]},"reviews":[{"name":"Sina","time":"1 Month","text":"Role plays were fun and very useful."},{"name":"Maryam","time":"2 Week","text":"Clear frameworks I can use at work."}]},
 {"id":31,"count":50,"title":"Digital Marketing Masterclass","img":"./assets/img/Course/card3.png","price":89,"oldPrice":120,"description":"A complete introduction to SEO, content, email and paid advertising.","teacher":"Jane Cooper","teacherImage":"./assets/img/search/jane-cooper.svg","duration":"3 Month","category":"Marketing","partner":"Meta","program":"Diploma","language":"English","availability":"Starting Soon","learningType":"Online","recommended":true,"section":"courses","overview":{"about":"A complete introduction to SEO, content, email and paid advertising. You will plan and launch a small campaign by the end.","learn":["Understand the main digital marketing channels","Create content that attracts customers","Build email and social media campaigns","Measure results and improve your campaigns"]},"curriculum":[{"title":"Marketing Foundations","lessons":6,"duration":"1h 10m"},{"title":"SEO and Content","lessons":8,"duration":"1h 40m"},{"title":"Email and Social Media","lessons":7,"duration":"1h 20m"},{"title":"Paid Ads and Analytics","lessons":8,"duration":"1h 40m"}],"instructor":{"title":"Digital Marketing Specialist","bio":"Jane Cooper is a business and marketing coach for freelancers and online creators. She teaches with real campaign examples."},"rating":{"average":5,"bars":[87,67,29,10,5]},"reviews":[{"name":"Lina","time":"3 Month","text":"A full roadmap to digital marketing. Loved the campaign project."},{"name":"Reza","time":"1 Month","text":"Very complete and easy to follow."}]},
-{"id":32,"count":60,"title":"SEO Step by Step","img":"./assets/img/Course/card1.svg","price":59,"oldPrice":80,"description":"Rank higher with keyword research and on-page optimisation.","teacher":"Jane Cooper","teacherImage":"./assets/img/search/jane-cooper.svg","duration":"2 Month","category":"Marketing","partner":"Google","program":"Short Course","language":"Persian","availability":"Available","learningType":"Self-paced","recommended":false,"section":"courses","overview":{"about":"Rank higher with keyword research and on-page optimisation. Follow simple steps and apply them to your own website.","learn":["Find the right keywords for your site","Optimize titles, headings and content","Improve page speed and structure","Track your rankings"]},"curriculum":[{"title":"How Search Works","lessons":4,"duration":"40m"},{"title":"Keyword Research","lessons":6,"duration":"1h"},{"title":"On-Page Optimisation","lessons":6,"duration":"1h 10m"},{"title":"Tracking and Improving","lessons":5,"duration":"55m"}],"instructor":{"title":"SEO Specialist","bio":"Jane Cooper has optimized websites for small businesses. She teaches SEO as a clear checklist."},"rating":{"average":4,"bars":[77,63,34,15,7]},"reviews":[{"name":"Kian","time":"1 Month","text":"Simple checklist that I applied right away."},{"name":"Sara","time":"3 Week","text":"Keyword research lessons were excellent."}]},
+{"id":32,"count":60,"title":"SEO Step by Step","img":"./assets/img/Course/card1.svg","price":59,"oldPrice":80,"description":"Rank higher with keyword research and on-page optimisation.","teacher":"Michael Roberts","teacherImage":"./assets/img/search/jane-cooper.svg","duration":"2 Month","category":"Marketing","partner":"Google","program":"Short Course","language":"Persian","availability":"Available","learningType":"Self-paced","recommended":false,"section":"courses","overview":{"about":"Rank higher with keyword research and on-page optimisation. Follow simple steps and apply them to your own website.","learn":["Find the right keywords for your site","Optimize titles, headings and content","Improve page speed and structure","Track your rankings"]},"curriculum":[{"title":"How Search Works","lessons":4,"duration":"40m"},{"title":"Keyword Research","lessons":6,"duration":"1h"},{"title":"On-Page Optimisation","lessons":6,"duration":"1h 10m"},{"title":"Tracking and Improving","lessons":5,"duration":"55m"}],"instructor":{"title":"SEO Specialist","bio":"Jane Cooper has optimized websites for small businesses. She teaches SEO as a clear checklist."},"rating":{"average":4,"bars":[77,63,34,15,7]},"reviews":[{"name":"Kian","time":"1 Month","text":"Simple checklist that I applied right away."},{"name":"Sara","time":"3 Week","text":"Keyword research lessons were excellent."}]},
 {"id":33,"count":70,"title":"Portrait Photography","img":"./assets/img/Course/card2.svg","price":59,"oldPrice":80,"description":"Shoot flattering portraits with natural and studio light.","teacher":"Tomara","teacherImage":"./assets/img/search/tomara.svg","duration":"2 Month","category":"Photography","partner":"Adobe","program":"Certificate","language":"English","availability":"Available","learningType":"In-person","recommended":true,"section":"courses","overview":{"about":"Shoot flattering portraits with natural and studio light. Practice sessions help you build confidence with real models.","learn":["Choose the best light for each portrait","Pose and direct your model","Use simple studio setups","Retouch portraits lightly"]},"curriculum":[{"title":"Light for Portraits","lessons":5,"duration":"50m"},{"title":"Posing and Direction","lessons":5,"duration":"55m"},{"title":"Studio Setups","lessons":6,"duration":"1h 10m"},{"title":"Practice Shoot and Review","lessons":4,"duration":"1h 30m"}],"instructor":{"title":"Portrait Photographer","bio":"Tomara has shot portraits for years in both studio and outdoor settings. She teaches how to make people feel comfortable in front of the camera."},"rating":{"average":4,"bars":[79,64,33,14,6]},"reviews":[{"name":"Bahar","time":"1 Month","text":"Hands-on practice was the best part."},{"name":"Parsa","time":"2 Month","text":"My portraits improved a lot."}]},
 {"id":34,"count":80,"title":"Lightroom Editing Workflow","img":"./assets/img/Course/card3.png","price":49,"oldPrice":70,"description":"Organise, edit and export your photos faster with a repeatable workflow.","teacher":"Tomara","teacherImage":"./assets/img/search/tomara.svg","duration":"1 Month","category":"Photography","partner":"Adobe","program":"Short Course","language":"Persian","availability":"Starting Soon","learningType":"Online","recommended":false,"section":"courses","overview":{"about":"Organise, edit and export your photos faster with a repeatable workflow. Short lessons you can apply to your own photos.","learn":["Organize photos with catalogs and ratings","Edit with a consistent step-by-step workflow","Save and reuse your own presets","Export photos for web and print"]},"curriculum":[{"title":"Organizing Photos","lessons":4,"duration":"35m"},{"title":"Editing Workflow","lessons":6,"duration":"1h"},{"title":"Presets and Speed Tips","lessons":4,"duration":"40m"},{"title":"Export and Delivery","lessons":3,"duration":"30m"}],"instructor":{"title":"Professional Photographer","bio":"Tomara edits thousands of photos every year. She shares the same fast workflow she uses in her own projects."},"rating":{"average":4,"bars":[78,62,34,15,7]},"reviews":[{"name":"Mina","time":"1 Month","text":"Fast, clear and very useful."},{"name":"Omid","time":"2 Week","text":"My editing time was cut in half."}]},
 {"id":35,"count":50,"title":"Acting for Camera","img":"./assets/img/Course/card1.svg","price":79,"oldPrice":100,"description":"Adapt your acting to the screen with self-tapes and scene study.","teacher":"Tomara","teacherImage":"./assets/img/search/tomara.svg","duration":"2 Month","category":"Acting","partner":"Udemy","program":"Diploma","language":"English","availability":"Full","learningType":"In-person","recommended":false,"section":"courses","overview":{"about":"Adapt your acting to the screen with self-tapes and scene study. Sessions give you practice and feedback in front of the camera.","learn":["Adjust your performance for the camera","Record professional self-tapes","Analyze and perform short scenes","Build confidence in front of the lens"]},"curriculum":[{"title":"Acting for Screen Basics","lessons":4,"duration":"45m"},{"title":"Self-Tape Techniques","lessons":5,"duration":"1h"},{"title":"Scene Study","lessons":6,"duration":"1h 20m"},{"title":"Performance and Feedback","lessons":5,"duration":"1h 30m"}],"instructor":{"title":"Actor and Acting Coach","bio":"Tomara is an actor and coach who teaches screen performance with practical exercises and honest feedback."},"rating":{"average":4,"bars":[80,63,32,13,6]},"reviews":[{"name":"Niloofar","time":"2 Month","text":"Feedback on my self-tapes was very helpful."},{"name":"Arash","time":"1 Month","text":"A great and supportive class."}]},
@@ -1003,7 +1003,16 @@
 {"id":41,"count":70,"title":"Goal Setting and Habit Building","img":"./assets/img/Course/development3.jpg","price":59,"oldPrice":80,"description":"Turn long-term goals into steady daily habits with simple tracking systems.","teacher":"Tomara","teacherImage":"./assets/img/search/tomara.svg","duration":"1 Month","category":"Personal Development","partner":"Udemy","program":"Short Course","language":"English","availability":"Available","learningType":"Self-paced","recommended":false,"section":"development","overview":{"about":"Turn long-term goals into steady daily habits with simple tracking systems. Small steps that fit into busy days.","learn":["Set clear and realistic goals","Break goals into small daily actions","Track habits with simple tools","Stay consistent when motivation drops"]},"curriculum":[{"title":"Setting Clear Goals","lessons":4,"duration":"40m"},{"title":"Small Daily Actions","lessons":5,"duration":"45m"},{"title":"Tracking Systems","lessons":4,"duration":"40m"},{"title":"Staying Consistent","lessons":4,"duration":"40m"}],"instructor":{"title":"Personal Development Coach","bio":"Tomara helps people turn goals into small daily habits. Her lessons are short and easy to apply."},"rating":{"average":4,"bars":[78,63,34,14,6]},"reviews":[{"name":"Sara","time":"1 Month","text":"Simple system that really works for me."},{"name":"Kian","time":"2 Week","text":"Easy lessons and useful trackers."}]},
 {"id":42,"count":80,"title":"Critical Thinking and Self-Learning","img":"./assets/img/Course/development4.jpg","price":79,"oldPrice":110,"description":"Evaluate information objectively, question assumptions and learn independently.","teacher":"Tomara","teacherImage":"./assets/img/search/tomara.svg","duration":"2 Month","category":"Personal Development","partner":"Coursera","program":"Diploma","language":"Persian","availability":"Full","learningType":"Online","recommended":true,"section":"development","overview":{"about":"Evaluate information objectively, question assumptions and learn independently. You will build habits that make any new subject easier.","learn":["Question assumptions and check sources","Spot common thinking mistakes","Create your own learning plan","Learn new skills faster on your own"]},"curriculum":[{"title":"Thinking Clearly","lessons":5,"duration":"50m"},{"title":"Checking Information","lessons":6,"duration":"1h"},{"title":"Learning How to Learn","lessons":6,"duration":"1h 5m"},{"title":"Your Self-Learning Plan","lessons":4,"duration":"55m"}],"instructor":{"title":"Learning Coach","bio":"Tomara teaches students how to think clearly and learn on their own. Her lessons use everyday examples."},"rating":{"average":4,"bars":[81,65,31,13,6]},"reviews":[{"name":"Niloofar","time":"2 Month","text":"Changed how I study. Highly recommended."},{"name":"Sina","time":"1 Month","text":"Clear and thought-provoking lessons."}]},
 {"id":43,"count":510,"title":"Problem Solving and Decision Making","img":"./assets/img/Course/development5.jpg","price":69,"oldPrice":95,"description":"Break down complex problems and make confident choices under uncertainty.","teacher":"Tomara","teacherImage":"./assets/img/search/tomara.svg","duration":"2 Month","category":"Personal Development","partner":"Microsoft","program":"Certificate","language":"English","availability":"Available","learningType":"In-person","recommended":false,"section":"development","overview":{"about":"Break down complex problems and make confident choices under uncertainty. Group exercises help you practice real decisions.","learn":["Break big problems into small parts","Compare options with simple frameworks","Decide with limited information","Review decisions and learn from them"]},"curriculum":[{"title":"Understanding Problems","lessons":5,"duration":"50m"},{"title":"Frameworks for Options","lessons":5,"duration":"1h"},{"title":"Deciding Under Uncertainty","lessons":6,"duration":"1h 5m"},{"title":"Group Case Studies","lessons":5,"duration":"1h 20m"}],"instructor":{"title":"Personal Development Coach","bio":"Tomara teaches practical decision-making with real cases and group exercises."},"rating":{"average":4,"bars":[79,64,33,14,6]},"reviews":[{"name":"Omid","time":"1 Month","text":"Frameworks are simple and very useful."},{"name":"Elham","time":"2 Month","text":"Group cases were great practice.","avatar":"./assets/img/img-avatar/avatar2.png"}]},
-    {
+{"id":45,"count":70,"title":"JavaScript for Beginners","img":"./assets/img/Course/card1.svg","price":69,"oldPrice":95,"description":"Learn JavaScript from zero with simple examples and small real projects.","teacher":"Michael Roberts","teacherImage":"./assets/img/instructor-profile/3.teacher.png","duration":"2 Month","category":"Programming","partner":"Coursera","program":"Short Course","language":"Persian","availability":"Available","learningType":"Online","recommended":true,"section":"courses","overview":{"about":"Learn JavaScript from zero with simple examples and small real projects. You will understand how code works and build pages that react to the user.","learn":["Write variables, functions and conditions","Work with arrays and objects","Change the page with the DOM","Build small projects with real data"]},"curriculum":[{"title":"JavaScript Basics","lessons":6,"duration":"1h 10m"},{"title":"Functions and Arrays","lessons":6,"duration":"1h 15m"},{"title":"Working with the DOM","lessons":5,"duration":"1h"},{"title":"Small Real Projects","lessons":4,"duration":"1h 5m"}],"instructor":{"title":"Professor of Computer Science","bio":"Michael Roberts is a software developer and computer science educator with over twelve years of experience. He helps students become confident programmers through practical projects."},"rating":{"average":5,"bars":[85,60,28,10,4]},"reviews":[{"name":"Arman","time":"1 Month","text":"Clear steps and great practical projects."},{"name":"Mina","time":"3 Week","text":"Finally understood how JavaScript works."}]},
+{"id":46,"count":55,"title":"Advanced Web Development","img":"./assets/img/Course/development5.jpg","price":89,"oldPrice":120,"description":"Build modern, fast and responsive websites with real-world tools and workflows.","teacher":"Michael Roberts","teacherImage":"./assets/img/instructor-profile/3.teacher.png","duration":"3 Month","category":"Programming","partner":"Coursera","program":"Diploma","language":"Persian","availability":"Available","learningType":"Online","recommended":true,"section":"courses","overview":{"about":"Build modern, fast and responsive websites with real-world tools and workflows. You will move from small pages to complete, well-structured projects.","learn":["Build responsive layouts with modern CSS","Fetch and show data from an API","Organize code into clean, reusable parts","Optimize speed and publish your site"]},"curriculum":[{"title":"Modern Layouts and Responsive Design","lessons":6,"duration":"1h 20m"},{"title":"Working with APIs and Data","lessons":7,"duration":"1h 30m"},{"title":"Clean and Reusable Code","lessons":6,"duration":"1h 15m"},{"title":"Performance and Publishing","lessons":5,"duration":"1h 5m"}],"instructor":{"title":"Professor of Computer Science","bio":"Michael Roberts is a software developer and computer science educator with over twelve years of experience. He helps students become confident programmers through practical projects."},"rating":{"average":5,"bars":[88,58,26,9,3]},"reviews":[{"name":"Reza","time":"2 Month","text":"Took my projects to a professional level."},{"name":"Yasaman","time":"1 Month","text":"Well organized and very practical."}]},
+    {"id":47,"count":90,"title":"HTML and CSS Masterclass","img":"./assets/img/Course/recommend4.jpg","price":55,"oldPrice":75,"description":"Master HTML and CSS to build clean, responsive web pages from scratch.","teacher":"Michael Roberts","teacherImage":"./assets/img/instructor-profile/3.teacher.png","duration":"1 Month","category":"Programming","partner":"Coursera","program":"Short Course","language":"Persian","availability":"Available","learningType":"Online","recommended":false,"section":"courses","overview":{"about":"Master HTML and CSS to build clean, responsive web pages from scratch. Every lesson ends with a small page you build yourself.","learn":["Structure pages with semantic HTML","Style layouts with Flexbox and CSS","Make pages responsive on every screen","Build a complete multi-section website"]},"curriculum":[{"title":"HTML Foundations","lessons":5,"duration":"50m"},{"title":"Styling with CSS","lessons":6,"duration":"1h 5m"},{"title":"Flexbox and Layouts","lessons":6,"duration":"1h 10m"},{"title":"Responsive Website Project","lessons":4,"duration":"1h"}],"instructor":{"title":"Professor of Computer Science","bio":"Michael Roberts is a software developer and computer science educator with over twelve years of experience. He helps students become confident programmers through practical projects."},"rating":{"average":4,"bars":[79,62,30,12,5]},"reviews":[{"name":"Elham","time":"3 Week","text":"Perfect start for building real pages."},{"name":"Parsa","time":"1 Month","text":"Simple explanations and useful projects."}]},
+{ "id": 54, "title": "Color Theory for Designers", "img": "./assets/img/Course/card1.svg", "price": 45, "oldPrice": 70, "description": "Learn how to choose, mix and apply color in real design projects.", "teacher": "Olivia Johnson", "teacherImage": "./assets/img/teacher/teacher8/teacher8.jpg", "duration": "4 Weeks", "category": "Design", "partner": "TOTC", "program": "Graphic Design", "language": "English", "availability": "Available", "learningType": "Online", "recommended": true, "section": "development" },
+{ "id": 55, "title": "Typography Essentials", "img": "./assets/img/Course/development5.jpg", "price": 59, "oldPrice": 89, "description": "Master font choice, pairing and hierarchy for clean, readable designs.", "teacher": "Olivia Johnson", "teacherImage": "./assets/img/teacher/teacher8/teacher8.jpg", "duration": "6 Weeks", "category": "Design", "partner": "TOTC", "program": "Graphic Design", "language": "English", "availability": "Available", "learningType": "Online", "recommended": false, "section": "development" },
+{ "id": 56, "title": "Brand Identity Basics", "img": "./assets/img/Course/recommend4.jpg", "price": 75, "oldPrice": 110, "description": "Create a logo, color system and style guide for a small brand.", "teacher": "Olivia Johnson", "teacherImage": "./assets/img/teacher/teacher8/teacher8.jpg", "duration": "8 Weeks", "category": "Design", "partner": "TOTC", "program": "Graphic Design", "language": "English", "availability": "Available", "learningType": "Online", "recommended": true, "section": "development" },
+{ "id": 57, "title": "Freelancing Starter Kit", "img": "./assets/img/Course/recommend1.jpg", "price": 52, "oldPrice": 80, "description": "Set up your services, find your first clients and start earning.", "teacher": "James Wilson", "teacherImage": "./assets/img/teacher/teacher9/teacher10.jpg", "duration": "5 Weeks", "category": "Business", "partner": "TOTC", "program": "Freelance Business", "language": "English", "availability": "Available", "learningType": "Online", "recommended": true, "section": "development" },
+{ "id": 58, "title": "Marketing for Creators", "img": "./assets/img/Course/recommend2.jpg", "price": 64, "oldPrice": 95, "description": "Grow an audience and turn attention into customers with simple marketing steps.", "teacher": "James Wilson", "teacherImage": "./assets/img/teacher/teacher9/teacher10.jpg", "duration": "7 Weeks", "category": "Business", "partner": "TOTC", "program": "Marketing", "language": "English", "availability": "Available", "learningType": "Online", "recommended": false, "section": "development" },
+{ "id": 59, "title": "Pricing and Client Management", "img": "./assets/img/Course/card1.svg", "price": 58, "oldPrice": 85, "description": "Set fair prices, write proposals and keep clients happy.", "teacher": "James Wilson", "teacherImage": "./assets/img/teacher/teacher9/teacher10.jpg", "duration": "6 Weeks", "category": "Business", "partner": "TOTC", "program": "Freelance Business", "language": "English", "availability": "Available", "learningType": "Online", "recommended": true, "section": "development" },
+{
       "id": 44,
       "count":50,
       "title": "Resilience and Stress Management",
@@ -1096,44 +1105,44 @@
     },
     {
       "id": 3,
-      "name": "Tomara",
-      "image": "./assets/img/search/tomara2.svg",
+  "name": "Michael Roberts",
+  "image": "./assets/img/instructor-profile/3.teacher.png",
       "description": "UX specialist focused on clean and user-friendly interfaces."
     },
     {
       "id": 4,
       "name": "Sara Williams",
-      "image": "./assets/img/search/alex.png",
+  "image": "./assets/img/teacher3/teacher3.jpeg",
       "description": "Teaches practical design courses with real projects for beginners."
     },
     {
       "id": 5,
       "name": "Daniel Brown",
-      "image": "./assets/img/search/adam2.svg",
+  "image": "./assets/img/teacher/teacher5/teacher4.jpeg",
       "description": "Helps students build real websites, step by step, from scratch."
     },
     {
       "id": 6,
       "name": "Emily Davis",
-      "image": "./assets/img/search/adam2.svg",
+  "image": "./assets/img/teacher/teacher6/teacher6.jpg",
       "description": "Literature and writing instructor with a passion for storytelling."
     },
     {
       "id": 7,
       "name": "Michael Smith",
-      "image": "./assets/img/search/adam2.svg",
+  "image": "./assets/img/teacher/teacher7/teacher7.jpg",
       "description": "Full-stack developer teaching JavaScript, APIs and modern web "
     },
     {
       "id": 8,
       "name": "Olivia Johnson",
-      "image": "./assets/img/search/adam2.svg",
+  "image": "./assets/img/teacher/teacher8/teacher8.jpg",
       "description": "Graphic designer sharing color, typography and branding skills."
     },
     {
       "id": 9,
       "name": "James Wilson",
-      "image": "./assets/img/search/adam2.svg",
+  "image": "./assets/img/teacher/teacher9/teacher10.jpg",
       "description": "Business and marketing coach for freelancers and online creators."
     }
   ],
@@ -1732,14 +1741,13 @@
 ]
 ,
 "teachers":[
-
 {
   "id": 2,
-  "name": "Sophia Williams",
+      "name": "Adam",
   "position": "Associate Professor at Stanford University",
   "img": "./assets/img/search/adam2.svg",
   "cover": "./images/instructors/sophia-cover.jpg",
-  "description": "Sophia Williams is a digital marketing specialist with over ten years of experience in business strategy, brand development and online education. She helps students develop practical marketing skills through creative projects and real-world business challenges.",
+  "description": "Adam is a digital marketing specialist with over ten years of experience in business strategy, brand development and online education. She helps students develop practical marketing skills through creative projects and real-world business challenges.",
   "rating": "4.8",
   "students": "2,340",
   "coursesCount": 8,
@@ -1796,49 +1804,49 @@
     {
       "id": 1,
       "title": "Digital Marketing Basics",
-      "img": "./assets/img/books/book1.jpg",
+      "img": "./assets/img/teacher/teacher2/book1.jpeg",
       "price": 35
     },
     {
       "id": 2,
       "title": "The Art of Branding",
-      "img": "./assets/img/books/book2.jpg",
+      "img": "./assets/img/teacher/teacher2/book2.jpeg",
       "price": 42
     },
     {
       "id": 3,
       "title": "Social Media Strategy",
-      "img": "./assets/img/books/book3.jpg",
+      "img": "./assets/img/teacher/teacher2/book3.jpeg",
       "price": 29
     },
     {
       "id": 4,
       "title": "Business Growth",
-      "img": "./assets/img/books/book4.jpg",
+      "img": "./assets/img/teacher/teacher2/book1.jpeg",
       "price": 38
     },
     {
       "id": 5,
       "title": "Marketing Psychology",
-      "img": "./assets/img/books/book5.jpg",
+      "img": "./assets/img/teacher/teacher2/book1.jpeg",
       "price": 45
     },
     {
       "id": 6,
       "title": "Creative Advertising",
-      "img": "./assets/img/books/book6.jpg",
+      "img": "./assets/img/teacher/teacher2/book1.jpeg",
       "price": 32
     },
     {
       "id": 7,
       "title": "Online Business Guide",
-      "img": "./assets/img/books/book7.jpg",
+      "img": "./assets/img/teacher/teacher2/book1.jpeg",
       "price": 40
     },
     {
       "id": 8,
       "title": "Content Marketing",
-      "img": "./assets/img/books/book8.jpg",
+      "img": "./assets/img/teacher/teacher2/book1.jpeg",
       "price": 30
     }
   ],
@@ -1847,51 +1855,58 @@
     {
       "id": 1,
       "title": "Digital Marketing for Beginners",
-      "img": "./assets/img/courses/course1.jpg",
+      "img": "./assets/img/teacher/teacher2/course01.jpg",
       "price": 65,
       "duration": "6 Weeks"
     },
     {
       "id": 2,
       "title": "Advanced Business Strategy",
-      "img": "./assets/img/courses/course2.jpg",
+      "img": "./assets/img/teacher/teacher2/course2.jpg",
       "price": 85,
       "duration": "8 Weeks"
     },
     {
       "id": 3,
       "title": "Social Media Management",
-      "img": "./assets/img/courses/course3.jpg",
+      "img": "./assets/img/teacher/teacher2/course3.jpg",
       "price": 55,
       "duration": "5 Weeks"
     },
     {
       "id": 4,
       "title": "Brand Building Masterclass",
-      "img": "./assets/img/courses/course4.jpg",
+      "img": "./assets/img/teacher/teacher2/course4.jpg",
       "price": 75,
       "duration": "7 Weeks"
     }
   ],
 
   "notes": [
+    
     {
       "id": 1,
       "title": "Digital Marketing Study Notes",
       "img": "./assets/img/notes/note1.jpg",
-      "description": "Essential digital marketing concepts."
+      "description": "Essential digital marketing concepts.",
+            "file": "./assets/files/key-themes.pdf"
+
     },
     {
       "id": 2,
       "title": "Business Strategy Guide",
       "img": "./assets/img/notes/note2.jpg",
-      "description": "A practical guide to business planning."
+      "description": "A practical guide to business planning.",
+            "file": "./assets/files/key-themes.pdf"
+
     },
     {
       "id": 3,
       "title": "Brand Development Notes",
       "img": "./assets/img/notes/note3.jpg",
-      "description": "Important branding strategies."
+      "description": "Important branding strategies.",
+            "file": "./assets/files/key-themes.pdf"
+
     }
   ],
 
@@ -1899,19 +1914,19 @@
     {
       "id": 1,
       "title": "Social Media Campaign",
-      "img": "./assets/img/projects/project1.jpg",
+      "img": "./assets/img/teacher/teacher2/project1.jpg",
       "description": "A creative social media marketing campaign."
     },
     {
       "id": 2,
       "title": "Brand Identity Design",
-      "img": "./assets/img/projects/project2.jpg",
+      "img": "./assets/img/teacher/teacher2/project2.jpg",
       "description": "A complete brand identity project."
     },
     {
       "id": 3,
       "title": "Online Business Strategy",
-      "img": "./assets/img/projects/project3.jpg",
+      "img": "./assets/img/teacher/teacher2/project3.jpg",
       "description": "A digital business development project."
     }
   ],
@@ -1942,21 +1957,21 @@
     {
       "id": 1,
       "name": "Emily Johnson",
-      "img": "./assets/img/students/student1.jpg",
+      "img": "./assets/img/teacher3/review1.jpeg",
       "rating": 5,
       "text": "Sophia explains complex marketing concepts in a very simple and practical way."
     },
     {
       "id": 2,
       "name": "Daniel Smith",
-      "img": "./assets/img/students/student2.jpg",
+      "img": "./assets/img/teacher/teacher2/student3.jpg",
       "rating": 5,
       "text": "Her courses helped me improve my business and marketing skills."
     },
     {
       "id": 3,
       "name": "Olivia Brown",
-      "img": "./assets/img/students/student3.jpg",
+      "img": "./assets/img/teacher/teacher2/student2.jpg",
       "rating": 4,
       "text": "A creative and supportive instructor with excellent teaching methods."
     }
@@ -1969,7 +1984,7 @@
   "id": 3,
   "name": "Michael Roberts",
   "position": "Professor of Computer Science at University of Oxford",
-  "img": "./assets/img/search/jane.svg",
+  "img": "./assets/img/instructor-profile/3.teacher.png",
   "cover": "./images/instructors/michael-cover.jpg",
   "description": "Michael Roberts is an experienced software developer and computer science educator with over twelve years of experience in programming, software engineering and web development. He is passionate about helping students become confident programmers through practical learning and real-world projects.",
   "rating": "4.9",
@@ -2022,99 +2037,74 @@
     {
       "id": 1,
       "title": "JavaScript From Zero to Hero",
-      "img": "./assets/img/books/book1.jpg",
+      "img": "./assets/img/teacher3/book1.png",
       "price": 39
     },
     {
       "id": 2,
       "title": "Modern Web Development",
-      "img": "./assets/img/books/book2.jpg",
+      "img": "./assets/img/teacher3/book2.png",
       "price": 45
     },
     {
       "id": 3,
       "title": "Python Programming Guide",
-      "img": "./assets/img/books/book3.jpg",
+      "img": "./assets/img/teacher3/book3.png",
       "price": 35
     },
     {
       "id": 4,
       "title": "Clean Code Principles",
-      "img": "./assets/img/books/book4.jpg",
+      "img": "./assets/img/teacher3/book4.jpeg",
       "price": 50
     },
     {
       "id": 5,
       "title": "HTML and CSS Essentials",
-      "img": "./assets/img/books/book5.jpg",
+      "img": "./assets/img/teacher3/book5.jpeg",
       "price": 28
     },
     {
       "id": 6,
       "title": "Advanced JavaScript",
-      "img": "./assets/img/books/book6.jpg",
+      "img": "./assets/img/teacher3/book3.png",
       "price": 42
     },
     {
       "id": 7,
       "title": "Software Engineering Basics",
-      "img": "./assets/img/books/book7.jpg",
+      "img": "./assets/img/teacher3/book3.png",
       "price": 48
     },
     {
       "id": 8,
       "title": "Learning React",
-      "img": "./assets/img/books/book8.jpg",
+      "img": "./assets/img/teacher3/book3.png",
       "price": 40
     }
   ],
   "courses": [
-    {
-      "id": 1,
-      "title": "JavaScript for Beginners",
-      "img": "./assets/img/courses/course1.jpg",
-      "price": 69,
-      "duration": "6 Weeks"
-    },
-    {
-      "id": 2,
-      "title": "Advanced Web Development",
-      "img": "./assets/img/courses/course2.jpg",
-      "price": 89,
-      "duration": "10 Weeks"
-    },
-    {
-      "id": 3,
-      "title": "Python Programming",
-      "img": "./assets/img/courses/course3.jpg",
-      "price": 75,
-      "duration": "8 Weeks"
-    },
-    {
-      "id": 4,
-      "title": "HTML and CSS Masterclass",
-      "img": "./assets/img/courses/course4.jpg",
-      "price": 55,
-      "duration": "5 Weeks"
-    }
+    {"id":45,"title":"JavaScript for Beginners","img":"./assets/img/Course/card1.svg","price":69,"duration":"2 Month"},
+   {"id":46,"title":"Advanced Web Development","img":"./assets/img/Course/development5.jpg","price":89,"duration":"3 Month"},
+   {"id":47,"title":"HTML and CSS Masterclass","img":"./assets/img/Course/recommend4.jpg","price":55,"duration":"1 Month"}
   ],
   "notes": [
     {
       "id": 1,
       "title": "JavaScript Complete Notes",
-      "img": "./assets/img/notes/note1.jpg",
+      "img": "./assets/img/instructor-profile/js-notes.png",
       "description": "Important JavaScript concepts and examples."
     },
     {
       "id": 2,
       "title": "Web Development Handbook",
-      "img": "./assets/img/notes/note2.jpg",
+      "img": "./assets/img/instructor-profile/web-handbook.png",
       "description": "A practical guide to modern web development."
     },
     {
       "id": 3,
       "title": "Python Programming Notes",
-      "img": "./assets/img/notes/note3.jpg",
+      "img": "./assets/img/instructor-profile/python-notes.png",
       "description": "Essential Python programming lessons."
     }
   ],
@@ -2122,19 +2112,19 @@
     {
       "id": 1,
       "title": "Online Learning Platform",
-      "img": "./assets/img/projects/project1.jpg",
+      "img": "./assets/img/teacher3/p-teach3.jpg",
       "description": "A responsive online education platform."
     },
     {
       "id": 2,
       "title": "E-commerce Website",
-      "img": "./assets/img/projects/project2.jpg",
+      "img": "./assets/img/teacher3/p3-4.png",
       "description": "A modern online shopping website."
     },
     {
       "id": 3,
       "title": "Task Management App",
-      "img": "./assets/img/projects/project3.jpg",
+      "img": "./assets/img/teacher3/p-3-3.jpg",
       "description": "A web application for managing daily tasks."
     }
   ],
@@ -2162,24 +2152,583 @@
     {
       "id": 1,
       "name": "James Wilson",
-      "img": "./assets/img/students/student1.jpg",
+      "img": "./assets/img/teacher3/review2.jpeg",
       "rating": 5,
       "text": "Michael makes programming easy to understand and his practical examples are excellent."
     },
     {
       "id": 2,
       "name": "Emma Davis",
-      "img": "./assets/img/students/student2.jpg",
+      "img": "./assets/img/teacher3/review1.jpeg",
       "rating": 5,
       "text": "His courses helped me build my first real-world web application."
     },
     {
       "id": 3,
       "name": "Noah Taylor",
-      "img": "./assets/img/students/student3.jpg",
+      "img": "./assets/img/teacher3/review3.jpeg",
       "rating": 5,
       "text": "An amazing instructor with clear explanations and useful projects."
     }
+  ]
+},
+{
+  "id": 4,
+  "name": "Sara Williams",
+  "position": "Senior Lecturer in Graphic Design",
+  "img": "./assets/img/teacher3/teacher3.jpeg",
+  "cover": "./images/instructors/sara-cover.jpg",
+  "description": "Sara Williams teaches practical design courses with real projects for beginners. She helps students learn graphic design and UI/UX step by step, from the first sketch to a finished portfolio piece.",
+  "rating": "4.7",
+  "students": "2,760",
+  "coursesCount": 9,
+  "social": {
+    "twitter": "twitter.com/sarawilliams",
+    "youtube": "youtube.com/@sarawilliams",
+    "instagram": "instagram.com/sara.williams"
+  },
+  "about": {
+    "title": "About Sara Williams",
+    "description": "Sara teaches practical design courses built around real projects. Her classes are made for beginners who want to learn by doing and finish with work they can show.",
+    "secondDescription": "She guides students through graphic design, branding and digital product design, helping them build confidence and a strong portfolio.",
+    "teachingOverview": {
+      "experience": "9+ Years",
+      "students": "2,760",
+      "courses": 9,
+      "languages": "English, Spanish"
+    },
+    "education": [
+      "Master's Degree in Visual Communication",
+      "Bachelor's Degree in Graphic Design"
+    ],
+    "expertise": [
+      { "title": "Graphic Design", "value": 96 },
+      { "title": "UI/UX Design", "value": 92 },
+      { "title": "Brand Identity", "value": 90 },
+      { "title": "Typography", "value": 88 }
+    ],
+    "achievements": {
+      "award": "Creative Education Award",
+      "books": 4,
+      "satisfaction": "96%"
+    }
+  },
+  "books": [
+    { "id": 1, "title": "Design Thinking Basics", "img": "./assets/img/teacher4/book1.png", "price": 33 },
+    { "id": 2, "title": "The Art of Typography", "img": "./assets/img/teacher4/book2.png", "price": 41 },
+    { "id": 3, "title": "UI Design Essentials", "img": "./assets/img/teacher4/book3.png", "price": 37 },
+    { "id": 4, "title": "Brand Identity Guide", "img": "./assets/img/teacher4/book1.png", "price": 44 },
+    { "id": 5, "title": "Color Theory in Practice", "img": "./assets/img/teacher4/book2.png", "price": 29 },
+    { "id": 6, "title": "User Experience Handbook", "img": "./assets/img/teacher4/book3.png", "price": 46 },
+    { "id": 7, "title": "Layout and Composition", "img": "./assets/img/teacher4/book1.png", "price": 35 },
+    { "id": 8, "title": "Portfolio Design Secrets", "img": "./assets/img/teacher4/book2.png", "price": 39 }
+  ],
+  "courses": [
+    { "id": 48, "title": "Graphic Design for Beginners", "img": "./assets/img/Course/card1.svg", "price": 60, "duration": "6 Weeks" },
+    { "id": 49, "title": "UI/UX Design Masterclass", "img": "./assets/img/Course/development5.jpg", "price": 90, "duration": "10 Weeks" },
+    { "id": 50, "title": "Brand Identity Workshop", "img": "./assets/img/Course/recommend4.jpg", "price": 70, "duration": "8 Weeks" }
+  ],
+  "notes": [
+    { "id": 1, "title": "Design Principles Notes", "img": "./assets/img/teacher4/note1.png", "description": "Core principles of visual design." },
+    { "id": 2, "title": "Typography Handbook", "img": "./assets/img/teacher4/note2.png", "description": "A practical guide to choosing and pairing fonts." },
+    { "id": 3, "title": "UX Research Guide", "img": "./assets/img/teacher4/note3.png", "description": "Essential user research methods." }
+  ],
+  "projects": [
+    { "id": 1, "title": "Mobile Banking App", "img": "./assets/img/teacher4/project1.jpg", "description": "A clean and modern banking app interface." },
+    { "id": 2, "title": "Coffee Shop Branding", "img": "./assets/img/teacher4/project2.jpg", "description": "A complete brand identity for a local cafe." },
+    { "id": 3, "title": "Travel Website Redesign", "img": "./assets/img/teacher4/project3.jpg", "description": "A responsive redesign of a travel booking site." }
+  ],
+  "podcasts": [
+    { "id": 1, "title": "The Future of Design", "img": "./assets/img/teacher4/podcast1.jpg", "duration": "27 min" },
+    { "id": 2, "title": "Building Your Design Portfolio", "img": "./assets/img/teacher4/podcast2.jpg", "duration": "31 min" },
+    { "id": 3, "title": "Creativity in the Age of AI", "img": "./assets/img/teacher4/podcast3.jpg", "duration": "34 min" }
+  ],
+  "reviews": [
+    { "id": 1, "name": "Isabella Garcia", "date": "Nov 14, 2026", "rating": 5, "text": "Sara makes design concepts feel simple, and her feedback on my projects was incredibly helpful." },
+    { "id": 2, "name": "Ethan Walker", "date": "Nov 6, 2026", "rating": 5, "text": "The UI/UX course helped me build a portfolio that finally got me interviews." },
+    { "id": 3, "name": "Mia Thompson", "date": "Oct 30, 2026", "rating": 4, "text": "Creative, supportive and full of practical tips. I would love a few more case studies." },
+    { "id": 4, "name": "Lucas Harris", "date": "Oct 22, 2026", "rating": 5, "text": "Her typography lessons completely changed the way I look at layouts." },
+    { "id": 5, "name": "Charlotte Young", "date": "Oct 15, 2026", "rating": 4, "text": "Great pace and great projects. Some tools could be explained a little slower." },
+    { "id": 6, "name": "Henry Scott", "date": "Oct 7, 2026", "rating": 5, "text": "One of the best design instructors I have learned from, clear and very encouraging." }
+  ]
+},
+{
+  "id": 5,
+  "name": "Daniel Brown",
+  "position": "Web Development Instructor",
+  "img": "./assets/img/teacher/teacher5/teacher4.jpeg",
+  "cover": "./images/instructors/daniel-cover.jpg",
+  "description": "Daniel Brown helps students build real websites, step by step, from scratch. His beginner-friendly classes turn HTML, CSS and JavaScript into projects students are proud to show.",
+  "rating": "4.8",
+  "students": "2,950",
+  "coursesCount": 7,
+  "social": {
+    "twitter": "twitter.com/danielbrown",
+    "youtube": "youtube.com/@danielbrown",
+    "instagram": "instagram.com/daniel.brown"
+  },
+  "about": {
+    "title": "About Daniel Brown",
+    "description": "Daniel helps students build real websites, step by step, from scratch. Every lesson ends with something working on the screen, so beginners stay motivated.",
+    "secondDescription": "He teaches web fundamentals, responsive design and modern front-end tools through hands-on projects that grow into a full portfolio.",
+    "teachingOverview": {
+      "experience": "8+ Years",
+      "students": "2,950",
+      "courses": 7,
+      "languages": "English"
+    },
+    "education": [
+      "Master's Degree in Software Engineering",
+      "Bachelor's Degree in Computer Science"
+    ],
+    "expertise": [
+      { "title": "HTML and CSS", "value": 97 },
+      { "title": "JavaScript", "value": 92 },
+      { "title": "Responsive Design", "value": 94 },
+      { "title": "Front-End Tools", "value": 88 }
+    ],
+    "achievements": {
+      "award": "Best Beginner Instructor",
+      "books": 3,
+      "satisfaction": "96%"
+    }
+  },
+  "books": [
+    { "id": 1, "title": "Build Your First Website", "img": "./assets/img/teacher/teacher5/book1.png", "price": 30 },
+    { "id": 2, "title": "HTML From Scratch", "img": "./assets/img/teacher/teacher5/book2.png", "price": 26 },
+    { "id": 3, "title": "CSS Step by Step", "img": "./assets/img/teacher/teacher2/book3.jpeg", "price": 28 },
+    { "id": 4, "title": "Responsive Web Design", "img": "./assets/img/teacher/teacher5/book1.png", "price": 36 },
+    { "id": 5, "title": "JavaScript for Beginners", "img": "./assets/img/teacher/teacher5/book2.png", "price": 34 },
+    { "id": 6, "title": "Flexbox in Practice", "img": "./assets/img/teacher/teacher2/book1.jpeg", "price": 27 },
+    { "id": 7, "title": "Tailwind CSS Basics", "img": "./assets/img/teacher/teacher5/book1.png", "price": 32 },
+    { "id": 8, "title": "Launch Your Portfolio Site", "img": "./assets/img/teacher/teacher5/book2.png", "price": 31 }
+  ],
+  "courses": [
+    { "id": 51, "title": "Web Development for Beginners", "img": "./assets/img/Course/card1.svg", "price": 62, "duration": "2 Month" },
+    { "id": 52, "title": "Responsive Websites with CSS", "img": "./assets/img/Course/development5.jpg", "price": 78, "duration": "2 Month" },
+    { "id": 53, "title": "Build a Portfolio Website", "img": "./assets/img/Course/recommend4.jpg", "price": 58, "duration": "1 Month" }
+  ],
+  "notes": [
+    { "id": 1, "title": "HTML Essentials", "type": "Summary", "pages": 12, "format": "PDF", "file": "./assets/files/html-essentials.pdf" },
+    { "id": 2, "title": "CSS Layout Cheat Sheet", "type": "Cheat Sheet", "pages": 8, "format": "PDF", "file": "./assets/files/css-layout-cheat-sheet.pdf" },
+    { "id": 3, "title": "JavaScript Basics", "type": "Summary", "pages": 18, "format": "PDF", "file": "./assets/files/javascript-basics.pdf" }
+  ],
+  "projects": [
+    { "id": 1, "title": "Personal Portfolio Website", "img": "./assets/img/teacher/teacher5/project1.jpg", "description": "A responsive portfolio built from scratch." },
+    { "id": 2, "title": "Restaurant Landing Page", "img": "./assets/img/teacher/teacher5/project2.jpg", "description": "A clean landing page with a menu and booking form." },
+    { "id": 3, "title": "Blog Website", "img": "./assets/img/teacher/teacher5/project3.jpg", "description": "A simple blog layout with article cards." }
+  ],
+  "podcasts": [
+    { "id": 1, "title": "Your First Website in a Weekend", "img": "./assets/img/teacher/teacher5/podcast1.jpg", "duration": "24 min" },
+    { "id": 2, "title": "Common Beginner Mistakes in CSS", "img": "./assets/img/teacher/teacher5/podcast2.jpg", "duration": "29 min" },
+    { "id": 3, "title": "How to Learn Web Development", "img": "./assets/img/teacher/teacher5/podcast3.jpg", "duration": "33 min" }
+  ],
+  "reviews": [
+    { "id": 1, "name": "Grace Miller", "date": "Nov 15, 2026", "rating": 5, "text": "Daniel explains every step so clearly that I built my first website in two weeks." },
+    { "id": 2, "name": "Jack Turner", "date": "Nov 8, 2026", "rating": 5, "text": "Starting from scratch felt easy with his projects and simple examples." },
+    { "id": 3, "name": "Ella Roberts", "date": "Oct 31, 2026", "rating": 4, "text": "Very patient and practical. I would love a few more JavaScript exercises." },
+    { "id": 4, "name": "Owen Foster", "date": "Oct 24, 2026", "rating": 5, "text": "The responsive design lessons finally made CSS click for me." },
+    { "id": 5, "name": "Lily Parker", "date": "Oct 16, 2026", "rating": 4, "text": "Great pace for beginners. Some lessons could include more real-world examples." },
+    { "id": 6, "name": "Jacob Reed", "date": "Oct 9, 2026", "rating": 5, "text": "I finished the course with a portfolio site I am proud to share." }
+  ]
+},{
+  "id": 6,
+  "name": "Emily Davis",
+  "position": "Literature and Writing Instructor",
+  "img": "./assets/img/teacher/teacher6/teacher6.jpg",
+  "cover": "./images/instructors/emily-cover.jpg",
+  "description": "Emily Davis is a literature and writing instructor with a passion for storytelling. She helps students read closely, write clearly and find their own voice through discussion and creative practice.",
+  "rating": "4.9",
+  "students": "2,480",
+  "coursesCount": 6,
+  "social": {
+    "twitter": "twitter.com/emilydavis",
+    "youtube": "youtube.com/@emilydavis",
+    "instagram": "instagram.com/emily.davis"
+  },
+  "about": {
+    "title": "About Emily Davis",
+    "description": "Emily is a literature and writing instructor with a passion for storytelling. Her classes mix close reading with writing workshops so students learn from great authors and practice on their own work.",
+    "secondDescription": "She guides students through fiction, essay writing and creative storytelling, helping them become confident readers and writers.",
+    "teachingOverview": {
+      "experience": "9+ Years",
+      "students": "2,480",
+      "courses": 6,
+      "languages": "English, Italian"
+    },
+    "education": [
+      "Master's Degree in English Literature",
+      "Bachelor's Degree in Creative Writing"
+    ],
+    "expertise": [
+      { "title": "Creative Writing", "value": 96 },
+      { "title": "Storytelling", "value": 95 },
+      { "title": "Literary Analysis", "value": 91 },
+      { "title": "Essay Writing", "value": 89 }
+    ],
+    "achievements": {
+      "award": "Teaching Excellence in Writing",
+      "books": 4,
+      "satisfaction": "97%"
+    }
+  },
+  "books": [
+    { "id": 1, "title": "The Art of Storytelling", "img": "./assets/img/teacher/teacher6/book1.png", "price": 31 },
+    { "id": 2, "title": "Writing With Confidence", "img": "./assets/img/teacher/teacher6/book2.png", "price": 27 },
+    { "id": 3, "title": "Reading Fiction Closely", "img": "./assets/img/teacher/teacher6/book3.png", "price": 34 },
+    { "id": 4, "title": "Finding Your Voice", "img": "./assets/img/teacher/teacher6/book1.png", "price": 29 },
+    { "id": 5, "title": "The Essay Workshop", "img": "./assets/img/teacher/teacher6/book2.png", "price": 33 },
+    { "id": 6, "title": "Characters That Live", "img": "./assets/img/teacher/teacher6/book3.png", "price": 30 },
+    { "id": 7, "title": "Plot and Structure", "img": "./assets/img/teacher/teacher6/book1.png", "price": 35 },
+    { "id": 8, "title": "Editing Your First Draft", "img": "./assets/img/teacher/teacher6/book2.png", "price": 28 }
+  ],
+  "courses": [
+    { "id": 54, "title": "Creative Writing Fundamentals", "img": "./assets/img/Course/card1.svg", "price": 59, "duration": "6 Weeks" },
+    { "id": 55, "title": "The Art of Storytelling", "img": "./assets/img/Course/development5.jpg", "price": 72, "duration": "8 Weeks" },
+    { "id": 56, "title": "Essay Writing Workshop", "img": "./assets/img/Course/recommend4.jpg", "price": 54, "duration": "5 Weeks" }
+  ],
+  "notes": [
+    { "id": 1, "title": "Elements of a Short Story", "type": "Summary", "pages": 10, "format": "PDF", "file": "./assets/files/elements-of-a-short-story.pdf" },
+    { "id": 2, "title": "Essay Structure Guide", "type": "Guide", "pages": 14, "format": "PDF", "file": "./assets/files/essay-structure-guide.pdf" },
+    { "id": 3, "title": "Character Building Worksheet", "type": "Worksheet", "pages": 6, "format": "PDF", "file": "./assets/files/character-building-worksheet.pdf" }
+  ],
+  "projects": [
+    { "id": 1, "title": "Short Story Collection", "img": "./assets/img/teacher/teacher6/project1.jpg", "description": "A collection of original short stories written during the course." },
+    { "id": 2, "title": "Personal Essay Portfolio", "img": "./assets/img/teacher/teacher6/project2.jpg", "description": "A set of polished personal essays." },
+    { "id": 3, "title": "Class Anthology", "img": "./assets/img/teacher/teacher6/project3.jpg", "description": "A shared anthology of student writing." }
+  ],
+  "podcasts": [
+    { "id": 1, "title": "Why Stories Matter", "img": "./assets/img/teacher/teacher6/podcast1.jpg", "duration": "26 min" },
+    { "id": 2, "title": "Beating the Blank Page", "img": "./assets/img/teacher/teacher6/podcast2.jpg", "duration": "30 min" },
+    { "id": 3, "title": "How to Read Like a Writer", "img": "./assets/img/teacher/teacher6/podcast3.jpg", "duration": "33 min" }
+  ],
+  "reviews": [
+    { "id": 1, "name": "Hannah Collins", "date": "Nov 16, 2026", "rating": 5, "text": "Emily made me fall in love with writing again. Her feedback is kind and very specific." },
+    { "id": 2, "name": "Ryan Mitchell", "date": "Nov 9, 2026", "rating": 5, "text": "The storytelling course gave me the confidence to finish my first short story." },
+    { "id": 3, "name": "Zoe Campbell", "date": "Nov 1, 2026", "rating": 4, "text": "Inspiring classes and great reading lists. I would love a few more live workshops." },
+    { "id": 4, "name": "Aiden Price", "date": "Oct 25, 2026", "rating": 5, "text": "She explains literary analysis in a way that finally makes sense." },
+    { "id": 5, "name": "Chloe Bailey", "date": "Oct 17, 2026", "rating": 4, "text": "Warm and encouraging. The pace is sometimes fast, but the notes help a lot." },
+    { "id": 6, "name": "Nathan Cooper", "date": "Oct 10, 2026", "rating": 5, "text": "My essays improved more in one month than in a whole year before." }
+  ]
+},
+{
+  "id": 7,
+  "name": "Michael Smith",
+  "position": "Senior Full-Stack Developer and Instructor",
+  "img": "./assets/img/teacher/teacher7/teacher7.jpg",
+  "cover": "./images/instructors/michael-cover.jpg",
+  "description": "Michael Smith teaches JavaScript, APIs and modern web development through real projects. He helps beginners go from their first script to a full-stack app they can show in a portfolio.",
+  "rating": "4.8",
+  "students": "18,500",
+  "coursesCount": 3,
+  "social": {
+    "twitter": "twitter.com/michaelsmithdev",
+    "youtube": "youtube.com/@michaelsmithdev",
+    "instagram": "instagram.com/michael.smith.dev"
+  },
+  "about": {
+    "title": "About Michael Smith",
+    "description": "Michael has spent more than ten years building web applications for startups and large teams. His classes are practical, project-based and made for beginners who want to learn by building.",
+    "secondDescription": "He guides students through JavaScript, working with APIs and full-stack workflows, helping them gain confidence and finish with real projects they can show.",
+    "teachingOverview": {
+      "experience": "10+ Years",
+      "students": "18,500",
+      "courses": 3,
+      "languages": "English, German"
+    },
+    "education": [
+      "Master's Degree in Computer Science",
+      "Bachelor's Degree in Software Engineering"
+    ],
+    "expertise": [
+      { "title": "JavaScript", "value": 96 },
+      { "title": "APIs and Back-End", "value": 92 },
+      { "title": "Front-End Tooling", "value": 90 },
+      { "title": "Clean Code", "value": 88 }
+    ],
+    "achievements": {
+      "award": "Developer Education Award",
+      "books": 8,
+      "satisfaction": "97%"
+    }
+  },
+  "books": [
+    { "id": 1, "title": "JavaScript From Zero", "img": "./assets/img/teacher/teacher7/book1.png", "price": 29 },
+    { "id": 2, "title": "Building REST APIs", "img": "./assets/img/teacher/teacher7/book2.png", "price": 32 },
+    { "id": 3, "title": "Async JavaScript Explained", "img": "./assets/img/teacher/teacher7/book3.png", "price": 27 },
+    { "id": 4, "title": "Modern Front-End Tooling", "img": "./assets/img/teacher/teacher7/book1.png", "price": 34 },
+    { "id": 5, "title": "Node.js in Practice", "img": "./assets/img/teacher/teacher7/book2.png", "price": 36 },
+    { "id": 6, "title": "Clean Code for Web Developers", "img": "./assets/img/teacher/teacher7/book3.png", "price": 30 },
+    { "id": 7, "title": "Debugging Like a Pro", "img": "./assets/img/teacher/teacher7/book1.png", "price": 28 },
+    { "id": 8, "title": "From Junior to Full-Stack", "img": "./assets/img/teacher/teacher7/book2.png", "price": 38 }
+  ],
+  "courses": [
+    { "id": 51, "title": "JavaScript Essentials", "img": "./assets/img/Course/recommend1.jpg", "price": 49, "duration": "8 Weeks" },
+    { "id": 52, "title": "APIs and Fetch in Practice", "img": "./assets/img/Course/recommend2.jpg", "price": 55, "duration": "6 Weeks" },
+    { "id": 53, "title": "Full-Stack Project Workshop", "img": "./assets/img/Course/recommend4.jpg", "price": 69, "duration": "10 Weeks" }
+  ],
+  "notes": [
+    { "id": 1, "title": "JavaScript Cheat Sheet", "img": "./assets/img/teacher/teacher7/note1.png", "description": "The core syntax and concepts on one page." },
+    { "id": 2, "title": "API Design Handbook", "img": "./assets/img/teacher/teacher7/note2.png", "description": "A practical guide to planning and testing endpoints." },
+    { "id": 3, "title": "Git and Workflow Guide", "img": "./assets/img/teacher/teacher7/note3.png", "description": "Essential commands and habits for working in a team." }
+  ],
+  "projects": [
+    { "id": 1, "title": "Task Manager App", "img": "./assets/img/teacher/teacher7/project1.jpg", "description": "A clean to-do app with filters and local storage." },
+    { "id": 2, "title": "Weather Dashboard", "img": "./assets/img/teacher/teacher7/project2.jpg", "description": "A responsive dashboard that loads live data from an API." },
+    { "id": 3, "title": "Online Bookstore", "img": "./assets/img/teacher/teacher7/project3.jpg", "description": "A full-stack store with a JSON API and a shopping cart." }
+  ],
+  "podcasts": [
+    { "id": 1, "title": "How to Learn JavaScript Faster", "img": "./assets/img/teacher/teacher7/podcast1.jpg", "duration": "32 min" },
+    { "id": 2, "title": "APIs Explained Simply", "img": "./assets/img/teacher/teacher7/podcast2.jpg", "duration": "41 min" },
+    { "id": 3, "title": "Debugging Like a Pro", "img": "./assets/img/teacher/teacher7/podcast3.jpg", "duration": "27 min" }
+  ],
+  "reviews": [
+    { "id": 1, "name": "Daniel Foster", "date": "Nov 18, 2026", "rating": 5, "text": "Michael explains JavaScript so clearly that async code finally makes sense to me." },
+    { "id": 2, "name": "Olivia Bennett", "date": "Nov 10, 2026", "rating": 5, "text": "The API course was full of real examples, and I built my first project in a week." },
+    { "id": 3, "title": "Noah Parker", "name": "Noah Parker", "date": "Nov 2, 2026", "rating": 4, "text": "Very practical and well paced. I would love a few more exercises at the end of each section." },
+    { "id": 4, "name": "Emma Collins", "date": "Oct 26, 2026", "rating": 5, "text": "His feedback on my code was honest and helped me write much cleaner functions." },
+    { "id": 5, "name": "Liam Brooks", "date": "Oct 19, 2026", "rating": 4, "text": "Great workshop project. Some setup steps could be explained a little slower." },
+    { "id": 6, "name": "Ava Mitchell", "date": "Oct 11, 2026", "rating": 5, "text": "One of the most encouraging instructors I have learned from, and the projects are excellent." }
+  ]
+},
+{
+  "id": 8,
+  "name": "Olivia Johnson",
+  "position": "Graphic Designer and Instructor",
+  "img": "./assets/img/teacher/teacher8/teacher8.jpg",
+  "cover": "./images/instructors/olivia-cover.jpg",
+  "description": "Olivia Johnson shares color, typography and branding skills through hands-on projects. She helps beginners turn simple ideas into polished designs they can put in a portfolio.",
+  "rating": "4.7",
+  "students": "6,240",
+  "coursesCount": 3,
+  "social": {
+    "twitter": "twitter.com/oliviajohnsondesign",
+    "youtube": "youtube.com/@oliviajohnsondesign",
+    "instagram": "instagram.com/olivia.johnson.design"
+  },
+  "about": {
+    "title": "About Olivia Johnson",
+    "description": "Olivia is a graphic designer with years of experience in branding and visual identity. Her classes are friendly, practical and built around projects that students can finish and share.",
+    "secondDescription": "She guides students through color, typography and brand design, helping them develop a confident personal style and a strong portfolio.",
+    "teachingOverview": {
+      "experience": "8+ Years",
+      "students": "6,240",
+      "courses": 3,
+      "languages": "English, French"
+    },
+    "education": [
+      "Master's Degree in Visual Communication",
+      "Bachelor's Degree in Graphic Design"
+    ],
+    "expertise": [
+      { "title": "Branding", "value": 95 },
+      { "title": "Typography", "value": 92 },
+      { "title": "Color Theory", "value": 90 },
+      { "title": "Layout Design", "value": 87 }
+    ],
+    "achievements": {
+      "award": "Design Educator of the Year",
+      "books": 8,
+      "satisfaction": "96%"
+    }
+  },
+  "books": [
+    { "id": 1, "title": "Color Theory Made Simple", "img": "./assets/img/teacher/teacher8/book1.png", "price": 31 },
+    { "id": 2, "title": "Typography Essentials", "img": "./assets/img/teacher/teacher8/book2.png", "price": 35 },
+    { "id": 3, "title": "Building a Brand Identity", "img": "./assets/img/teacher/teacher8/book3.png", "price": 42 },
+    { "id": 4, "title": "Layout and Grids", "img": "./assets/img/teacher/teacher8/book1.png", "price": 33 },
+    { "id": 5, "title": "Logo Design Step by Step", "img": "./assets/img/teacher/teacher8/book2.png", "price": 39 },
+    { "id": 6, "title": "Visual Storytelling", "img": "./assets/img/teacher/teacher8/book3.png", "price": 37 },
+    { "id": 7, "title": "Packaging Design Basics", "img": "./assets/img/teacher/teacher8/book1.png", "price": 40 },
+    { "id": 8, "title": "Your Design Portfolio", "img": "./assets/img/teacher/teacher8/book2.png", "price": 34 }
+  ],
+  "courses": [
+    { "id": 54, "title": "Color Theory for Designers", "img": "./assets/img/Course/card1.svg", "price": 45, "duration": "4 Weeks" },
+    { "id": 55, "title": "Typography Essentials", "img": "./assets/img/Course/development5.jpg", "price": 59, "duration": "6 Weeks" },
+    { "id": 56, "title": "Brand Identity Basics", "img": "./assets/img/Course/recommend4.jpg", "price": 75, "duration": "8 Weeks" }
+  ],
+  "notes": [
+    { "id": 1, "title": "Color Palette Guide", "img": "./assets/img/teacher/teacher8/note1.png", "description": "How to pick and combine colors with confidence." },
+    { "id": 2, "title": "Font Pairing Cheat Sheet", "img": "./assets/img/teacher/teacher8/note2.png", "description": "Simple rules for choosing fonts that work together." },
+    { "id": 3, "title": "Brand Checklist", "img": "./assets/img/teacher/teacher8/note3.png", "description": "Everything a small brand needs before launch." }
+  ],
+  "projects": [
+    { "id": 1, "title": "Bakery Brand Identity", "img": "./assets/img/teacher/teacher8/project1.jpg", "description": "A warm logo and color system for a local bakery." },
+    { "id": 2, "title": "Poster Series", "img": "./assets/img/teacher/teacher8/project2.jpg", "description": "A set of typographic posters for an art festival." },
+    { "id": 3, "title": "Magazine Layout", "img": "./assets/img/teacher/teacher8/project3.jpg", "description": "A clean editorial layout with strong visual hierarchy." }
+  ],
+  "podcasts": [
+    { "id": 1, "title": "Choosing Colors That Feel Right", "img": "./assets/img/teacher/teacher8/podcast1.jpg", "duration": "29 min" },
+    { "id": 2, "title": "Why Typography Matters", "img": "./assets/img/teacher/teacher8/podcast2.jpg", "duration": "35 min" },
+    { "id": 3, "title": "Building a Brand From Zero", "img": "./assets/img/teacher/teacher8/podcast3.jpg", "duration": "40 min" }
+  ],
+  "reviews": [
+    { "id": 1, "name": "Grace Turner", "date": "Nov 16, 2026", "rating": 5, "text": "Olivia makes color theory easy, and my designs look far more professional now." },
+    { "id": 2, "name": "Jack Reynolds", "date": "Nov 8, 2026", "rating": 5, "text": "The typography course changed how I choose fonts. Very clear and practical." },
+    { "id": 3, "name": "Sophie Allen", "date": "Oct 31, 2026", "rating": 4, "text": "Friendly teacher and great projects. I would like a few more examples in the branding part." },
+    { "id": 4, "name": "Owen Carter", "date": "Oct 24, 2026", "rating": 5, "text": "Her feedback on my logo was detailed and really helped me improve." },
+    { "id": 5, "name": "Lily Morgan", "date": "Oct 16, 2026", "rating": 4, "text": "Well organized lessons. Some of the tools could be shown a bit slower." },
+    { "id": 6, "name": "Henry Price", "date": "Oct 9, 2026", "rating": 5, "text": "Inspiring and encouraging. I finished the course with a portfolio piece I am proud of." }
+  ]
+},
+{
+  "id": 8,
+  "name": "Olivia Johnson",
+  "position": "Graphic Designer and Instructor",
+  "img": "./assets/img/teacher/teacher8/teacher8.jpg",
+  "cover": "./images/instructors/olivia-cover.jpg",
+  "description": "Olivia Johnson shares color, typography and branding skills through hands-on projects. She helps beginners turn simple ideas into polished designs they can put in a portfolio.",
+  "rating": "4.7",
+  "students": "6,240",
+  "coursesCount": 3,
+  "social": {
+    "twitter": "twitter.com/oliviajohnsondesign",
+    "youtube": "youtube.com/@oliviajohnsondesign",
+    "instagram": "instagram.com/olivia.johnson.design"
+  },
+  "about": {
+    "title": "About Olivia Johnson",
+    "description": "Olivia is a graphic designer with years of experience in branding and visual identity. Her classes are friendly, practical and built around projects that students can finish and share.",
+    "secondDescription": "She guides students through color, typography and brand design, helping them develop a confident personal style and a strong portfolio.",
+    "teachingOverview": {
+      "experience": "8+ Years",
+      "students": "6,240",
+      "courses": 3,
+      "languages": "English, French"
+    },
+    "education": [
+      "Master's Degree in Visual Communication",
+      "Bachelor's Degree in Graphic Design"
+    ],
+    "expertise": [
+      { "title": "Branding", "value": 95 },
+      { "title": "Typography", "value": 92 },
+      { "title": "Color Theory", "value": 90 },
+      { "title": "Layout Design", "value": 87 }
+    ],
+    "achievements": {
+      "award": "Design Educator of the Year",
+      "books": 8,
+      "satisfaction": "96%"
+    }
+  },
+  "books": [
+    { "id": 1, "title": "Color Theory Made Simple", "img": "./assets/img/teacher/teacher8/book1.png", "price": 31 },
+    { "id": 2, "title": "Typography Essentials", "img": "./assets/img/teacher/teacher8/book2.png", "price": 35 },
+    { "id": 3, "title": "Building a Brand Identity", "img": "./assets/img/teacher/teacher8/book3.png", "price": 42 },
+    { "id": 4, "title": "Layout and Grids", "img": "./assets/img/teacher/teacher8/book1.png", "price": 33 },
+    { "id": 5, "title": "Logo Design Step by Step", "img": "./assets/img/teacher/teacher8/book2.png", "price": 39 },
+    { "id": 6, "title": "Visual Storytelling", "img": "./assets/img/teacher/teacher8/book3.png", "price": 37 },
+    { "id": 7, "title": "Packaging Design Basics", "img": "./assets/img/teacher/teacher8/book1.png", "price": 40 },
+    { "id": 8, "title": "Your Design Portfolio", "img": "./assets/img/teacher/teacher8/book2.png", "price": 34 }
+  ],
+  "courses": [
+    { "id": 54, "title": "Color Theory for Designers", "img": "./assets/img/Course/card1.svg", "price": 45, "duration": "4 Weeks" },
+    { "id": 55, "title": "Typography Essentials", "img": "./assets/img/Course/development5.jpg", "price": 59, "duration": "6 Weeks" },
+    { "id": 56, "title": "Brand Identity Basics", "img": "./assets/img/Course/recommend4.jpg", "price": 75, "duration": "8 Weeks" }
+  ],
+  "notes": [
+    { "id": 1, "title": "Color Palette Guide", "img": "./assets/img/teacher/teacher8/note1.png", "description": "How to pick and combine colors with confidence." },
+    { "id": 2, "title": "Font Pairing Cheat Sheet", "img": "./assets/img/teacher/teacher8/note2.png", "description": "Simple rules for choosing fonts that work together." },
+    { "id": 3, "title": "Brand Checklist", "img": "./assets/img/teacher/teacher8/note3.png", "description": "Everything a small brand needs before launch." }
+  ],
+  "projects": [
+    { "id": 1, "title": "Bakery Brand Identity", "img": "./assets/img/teacher/teacher8/project1.jpg", "description": "A warm logo and color system for a local bakery." },
+    { "id": 2, "title": "Poster Series", "img": "./assets/img/teacher/teacher8/project2.jpg", "description": "A set of typographic posters for an art festival." },
+    { "id": 3, "title": "Magazine Layout", "img": "./assets/img/teacher/teacher8/project3.jpg", "description": "A clean editorial layout with strong visual hierarchy." }
+  ],
+  "podcasts": [
+    { "id": 1, "title": "Choosing Colors That Feel Right", "img": "./assets/img/teacher/teacher8/podcast1.jpg", "duration": "29 min" },
+    { "id": 2, "title": "Why Typography Matters", "img": "./assets/img/teacher/teacher8/podcast2.jpg", "duration": "35 min" },
+    { "id": 3, "title": "Building a Brand From Zero", "img": "./assets/img/teacher/teacher8/podcast3.jpg", "duration": "40 min" }
+  ],
+  "reviews": [
+    { "id": 1, "name": "Grace Turner", "date": "Nov 16, 2026", "rating": 5, "text": "Olivia makes color theory easy, and my designs look far more professional now." },
+    { "id": 2, "name": "Jack Reynolds", "date": "Nov 8, 2026", "rating": 5, "text": "The typography course changed how I choose fonts. Very clear and practical." },
+    { "id": 3, "name": "Sophie Allen", "date": "Oct 31, 2026", "rating": 4, "text": "Friendly teacher and great projects. I would like a few more examples in the branding part." },
+    { "id": 4, "name": "Owen Carter", "date": "Oct 24, 2026", "rating": 5, "text": "Her feedback on my logo was detailed and really helped me improve." },
+    { "id": 5, "name": "Lily Morgan", "date": "Oct 16, 2026", "rating": 4, "text": "Well organized lessons. Some of the tools could be shown a bit slower." },
+    { "id": 6, "name": "Henry Price", "date": "Oct 9, 2026", "rating": 5, "text": "Inspiring and encouraging. I finished the course with a portfolio piece I am proud of." }
+  ]
+},
+{
+  "id": 9,
+  "name": "James Wilson",
+  "position": "Business and Marketing Coach",
+  "img": "./assets/img/teacher/teacher9/teacher10.jpg",
+  "cover": "./images/instructors/james-cover.jpg",
+  "description": "James Wilson coaches freelancers and online creators on business and marketing. He teaches simple, proven steps to find clients, price work fairly and grow an audience.",
+  "rating": "4.8",
+  "students": "11,900",
+  "coursesCount": 3,
+  "social": {
+    "twitter": "twitter.com/jameswilsoncoach",
+    "youtube": "youtube.com/@jameswilsoncoach",
+    "instagram": "instagram.com/james.wilson.coach"
+  },
+  "about": {
+    "title": "About James Wilson",
+    "description": "James has helped thousands of freelancers and creators turn their skills into steady income. His courses focus on clear actions, real examples and results you can measure.",
+    "secondDescription": "He guides students through marketing, pricing and client management, helping them build a sustainable business with less stress.",
+    "teachingOverview": {
+      "experience": "12+ Years",
+      "students": "11,900",
+      "courses": 3,
+      "languages": "English, Italian"
+    },
+    "education": [
+      "MBA in Business Administration",
+      "Bachelor's Degree in Marketing"
+    ],
+    "expertise": [
+      { "title": "Digital Marketing", "value": 95 },
+      { "title": "Freelance Business", "value": 93 },
+      { "title": "Personal Branding", "value": 90 },
+      { "title": "Sales and Pricing", "value": 88 }
+    ],
+    "achievements": {
+      "award": "Creator Economy Mentor Award",
+      "books": 8,
+      "satisfaction": "97%"
+    }
+  },
+  "books": [
+    { "id": 1, "title": "The Freelancer Playbook", "img": "./assets/img/teacher/teacher9/book1.png", "price": 32 },
+    { "id": 2, "title": "Marketing for Creators", "img": "./assets/img/teacher/teacher9/book2.png", "price": 36 },
+    { "id": 3, "title": "Pricing Your Work", "img": "./assets/img/teacher/teacher9/book3.png", "price": 29 },
+    { "id": 4, "title": "Finding Your First Clients", "img": "./assets/img/teacher/teacher9/book1.png", "price": 34 },
+    { "id": 5, "title": "Build Your Personal Brand", "img": "./assets/img/teacher/teacher9/book2.png", "price": 38 },
+    { "id": 6, "title": "Social Media That Sells", "img": "./assets/img/teacher/teacher9/book3.png", "price": 31 },
+    { "id": 7, "title": "Email Marketing Basics", "img": "./assets/img/teacher/teacher9/book1.png", "price": 28 },
+    { "id": 8, "title": "From Side Hustle to Business", "img": "./assets/img/teacher/teacher9/book2.png", "price": 41 }
+  ],
+  "courses": [
+    { "id": 57, "title": "Freelancing Starter Kit", "img": "./assets/img/Course/recommend1.jpg", "price": 52, "duration": "5 Weeks" },
+    { "id": 58, "title": "Marketing for Creators", "img": "./assets/img/Course/recommend2.jpg", "price": 64, "duration": "7 Weeks" },
+    { "id": 59, "title": "Pricing and Client Management", "img": "./assets/img/Course/card1.svg", "price": 58, "duration": "6 Weeks" }
+  ],
+  "notes": [
+    { "id": 1, "title": "Client Outreach Templates", "img": "./assets/img/teacher/teacher9/note1.png", "description": "Simple message templates for reaching new clients." },
+    { "id": 2, "title": "Pricing Cheat Sheet", "img": "./assets/img/teacher/teacher9/note2.png", "description": "How to set rates and explain your value clearly." },
+    { "id": 3, "title": "Content Planning Guide", "img": "./assets/img/teacher/teacher9/note3.png", "description": "A weekly plan for staying consistent online." }
+  ],
+  "projects": [
+    { "id": 1, "title": "Freelancer Website", "img": "./assets/img/teacher/teacher9/project1.jpg", "description": "A simple portfolio site that attracts the right clients." },
+    { "id": 2, "title": "30-Day Content Calendar", "img": "./assets/img/teacher/teacher9/project2.jpg", "description": "A month of posts planned around one clear goal." },
+    { "id": 3, "title": "Launch Email Sequence", "img": "./assets/img/teacher/teacher9/project3.jpg", "description": "A five-email sequence to launch a digital product." }
+  ],
+  "podcasts": [
+    { "id": 1, "title": "Landing Your First Client", "img": "./assets/img/teacher/teacher9/podcast1.jpg", "duration": "33 min" },
+    { "id": 2, "title": "Pricing Without Fear", "img": "./assets/img/teacher/teacher9/podcast2.jpg", "duration": "28 min" },
+    { "id": 3, "title": "Growing an Audience Online", "img": "./assets/img/teacher/teacher9/podcast3.jpg", "duration": "37 min" }
+  ],
+  "reviews": [
+    { "id": 1, "name": "Ryan Hughes", "date": "Nov 17, 2026", "rating": 5, "text": "James gave me a clear plan, and I landed my first two clients within a month." },
+    { "id": 2, "name": "Chloe Adams", "date": "Nov 9, 2026", "rating": 5, "text": "The pricing lessons helped me finally charge what my work is worth." },
+    { "id": 3, "name": "Nathan Cole", "date": "Nov 1, 2026", "rating": 4, "text": "Very practical and easy to follow. A few more real case studies would make it perfect." },
+    { "id": 4, "name": "Zoe Ramirez", "date": "Oct 25, 2026", "rating": 5, "text": "His content planning method saved me hours every week." },
+    { "id": 5, "name": "Dylan Fisher", "date": "Oct 17, 2026", "rating": 4, "text": "Great energy and useful templates. I wish the email lessons were a bit longer." },
+    { "id": 6, "name": "Hannah Grant", "date": "Oct 8, 2026", "rating": 5, "text": "Honest, motivating and full of actions I could use right away." }
   ]
 }
 ]

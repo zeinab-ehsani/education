@@ -35,10 +35,64 @@ function renderCards(items, selector, type) {
         const price = item.price !== undefined && item.price !== null ? `<p class="mt-2 font-semibold text-[#49BBBD]">${escapeHTML(item.price)}$</p>` : "";
         const duration = item.duration ? `<p class="mt-2 text-sm text-gray-500">${escapeHTML(item.duration)}</p>` : "";
         const rating = item.rating !== undefined ? `<p class="mt-2 text-sm text-amber-500">★ ${escapeHTML(item.rating)}</p>` : "";
+        if (type === "podcast") {
+            return `
+                <div class="flex w-full xl:w-[48%]">
+                    <div class="flex w-full flex-col gap-4 rounded-xl bg-white p-3 shadow-[0_0_10px_rgba(0,0,0,0.15)] dark:bg-[#0A0A0A] cream:bg-[#F5E9DC] md:flex-row md:p-4 xl:p-5">
+                        <div class="relative h-40 w-full shrink-0 overflow-hidden rounded-lg bg-[#49BBBD33] md:h-auto md:min-h-28 md:w-40 xl:w-44">
+                                                        <img src="./assets/img/teacher3/pad.jpg" alt="${title}" class="absolute inset-0 h-full w-full object-cover">
 
+                        </div>
+                        <div class="flex min-w-0 flex-1 flex-col justify-between gap-2">
+                            <span class="w-fit rounded-full bg-[#49BBBD33] px-3 py-0.5 text-xs font-medium text-[#49BBBD] md:text-sm">EP ${escapeHTML(item.id)}</span>
+                            <h3 class="text-base font-semibold text-slate-900 dark:text-[#f5f5f5] cream:text-[#2C1B12] md:text-lg xl:text-xl">${title}</h3>
+                            <div class="flex items-center justify-between gap-2 pt-2">
+                                <span class="text-sm text-gray-500 dark:text-gray-400 cream:text-[#6F4E37]"><i class="fa-regular fa-clock me-1"></i>${escapeHTML(item.duration || "")}</span>
+                                <span class="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-[#49BBBD] text-white md:h-11 md:w-11"><i class="fa-solid fa-play"></i></span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            `;
+        }
+
+        if (type === "book") {
+            return `
+        <article class="mb-6 w-full rounded-xl bg-white p-3 shadow-[0_0_8px_rgba(0,0,0,0.12)] dark:bg-[#0A0A0A] cream:bg-[#F5E9DC] sm:w-[48%] lg:w-[31%]">
+            <img src="${image}" alt="${escapeHTML(title)}" class="mx-auto aspect-[2/3] w-[75%] rounded-lg object-cover sm:w-[70%] xl:w-[68%]">
+            <div class="mt-3 flex items-center justify-between gap-2">
+                <h3 class="min-w-0 truncate text-sm text-slate-900 dark:text-[#f5f5f5] cream:text-[#2C1B12] md:text-base">${escapeHTML(title)}</h3>
+                <span class="shrink-0 text-sm font-bold text-[#49BBBD] md:text-base">${escapeHTML(item.price)}$</span>
+            </div>
+        </article>
+    `;
+        }
+        if (type === "note") {
+            return `
+        <article class="mb-6 w-full rounded-2xl bg-white p-4 shadow-[0_0_10px_rgba(0,0,0,0.1)] dark:bg-[#0A0A0A] cream:bg-[#F5E9DC] sm:w-[48%] md:p-5 lg:w-[31%]">
+            <div class="flex items-start gap-3">
+                <i class="fa-solid fa-book mt-1 text-xl text-[#0B84D8] md:text-2xl"></i>
+                <h3 class="text-base font-semibold text-slate-900 dark:text-[#f5f5f5] cream:text-[#2C1B12] md:text-lg xl:text-xl">${title}</h3>
+            </div>
+
+            <div class="mt-4 flex flex-col gap-1 text-sm text-gray-600 dark:text-gray-300 cream:text-[#6F4E37] md:text-base">
+                <span>${escapeHTML(item.type)}</span>
+                <span>${escapeHTML(item.pages)} pages</span>
+                <span>${escapeHTML(item.format)} format</span>
+            </div>
+
+
+            <a href="${escapeHTML(item.file)}" download
+                class="mt-5 block w-full rounded-lg border border-[#49BBBD] py-2 text-center text-sm text-[#49BBBD] transition hover:bg-[#49BBBD] hover:text-white md:text-base">
+                Download Note
+            </a>
+        </article>
+    `;
+        }
         return `
-            <article class="mb-6 w-full overflow-hidden rounded-xl border border-gray-200 bg-white shadow-sm sm:w-[48%] lg:w-[31%]">
-                ${image ? `<img src="${image}" alt="${title}" class="h-48 w-full object-cover">` : ""}
+            <article class="mb-6 w-full overflow-hidden rounded-xl border border-gray-200 bg-white shadow-sm dark:bg-[#0A0A0A] cream:bg-[#F5E9DC] sm:w-[48%] lg:w-[31%]">
+
+${image ? `<img src="${image}" alt="${title}" class="h-48 w-full ${type === "book" ? "object-contain bg-[#0b1020] p-2" : "object-cover"}">` : ""}
                 <div class="p-4">
                     <h3 class="text-lg font-semibold">${title}</h3>
                     ${description ? `<p class="mt-2 text-sm leading-6 text-gray-600">${description}</p>` : ""}
@@ -160,10 +214,11 @@ xml5.onload = () => {
 
     <section class="books" data-tab-content="books">
 
-        <div class="px-4 md:px-10 xl:px-[120px]">
-            <h1 class="text-xl font-medium md:mb-8 md:text-2xl xl:text-[30px]">
-                Literature course
-            </h1>
+        <div class="px-4 md:px-10 xl:px-[120px] ">
+           <h1 class="books-title text-xl font-medium md:mb-8 md:text-2xl xl:text-[30px]">
+    Books
+</h1>
+
         </div>
 
         <section class="books-techer1 flex flex-row flex-wrap px-4 md:px-10 xl:px-[120px] justify-between">
@@ -249,7 +304,7 @@ xml5.onload = () => {
                             </span>
                         </div>
 
-                        <div class="flex items-center justify-between py-2 border-b border-dashed border-base-300 gap-3">
+                        <div class="flex items-center justify-between py-2 border-b border-dashed border-base-300 gap-3 ">
                             <span class="text-sm md:text-base text-base-content/60">
                                 Courses Published
                             </span>
@@ -356,7 +411,7 @@ xml5.onload = () => {
         </section>
     </section>
 
-    <div data-tab-content="projects" class="hidden pt-6 md:pt-8 xl:pt-10 md:pb-16 xl:pb-24">
+    <div data-tab-content="projects" class="hidden pt-6 md:pt-8 xl:pt-10 md:pb-16 xl:pb-24 bg-white p-4 shadow-[0_0_10px_rgba(0,0,0,0.1)] dark:bg-[#0A0A0A] cream:bg-[#F5E9DC]">
         <div class="px-4 md:px-10 xl:px-[120px]">
             <h2 class="mb-4 text-xl font-medium md:mb-6 md:text-2xl xl:mb-8 xl:text-[30px]">Projects by ${elem.name || "Teacher"}</h2>
         </div>
@@ -377,15 +432,15 @@ xml5.onload = () => {
         <section class="podcasts-teacher1 flex flex-row flex-wrap justify-between gap-y-4 px-4 md:gap-y-6 md:px-10 xl:gap-y-8 xl:px-[120px]"></section>
     </div>
 
-    <div data-tab-content="reviews" class="hidden pt-6 pb-10 md:pt-8 md:pb-16 xl:pt-10 xl:pb-24">
-        <div class="px-4 md:px-10 xl:px-[120px]">
+    <div data-tab-content="reviews" class="hidden pt-6 pb-10 md:pt-8 md:pb-16 xl:pt-10 xl:pb-24 ">
+        <div class="px-4 md:px-10 xl:px-[120px] ">
             <h2 class="mb-4 text-xl font-medium md:mb-6 md:text-2xl xl:mb-8 xl:text-[30px]">Reviews for ${elem.name || "Teacher"}</h2>
         </div>
         <section class="reviews-teacher1 flex flex-row flex-wrap justify-between gap-y-4 px-4 md:gap-y-6 md:px-10 xl:gap-y-8 xl:px-[120px]"></section>
     </div>
 
-    <div data-tab-content="courses" class="hidden pt-6 pb-10 md:pt-8 md:pb-16 xl:pt-10 xl:pb-24">
-        <div class="px-4 md:px-10 xl:px-[120px]">
+    <div data-tab-content="courses" class="hidden pt-6 pb-10 md:pt-8 md:pb-16 xl:pt-10 xl:pb-24 ">
+        <div class="px-4 md:px-10 xl:px-[120px] ">
             <h2 class="mb-4 text-xl font-medium md:mb-6 md:text-2xl xl:mb-8 xl:text-[30px]">Courses by ${elem.name || "Teacher"}</h2>
         </div>
         <section class="courses-teacher1 flex flex-row flex-wrap justify-between gap-y-6 px-4 md:gap-y-8 md:px-10 xl:gap-y-[50px] xl:px-[120px]"></section>
@@ -393,17 +448,20 @@ xml5.onload = () => {
 
     `;
 
-    // نمایش تب‌ها؛ در شروع فقط About باز است.
     const tabButtons = main.querySelectorAll("[data-tab]");
     const tabSections = main.querySelectorAll("[data-tab-content]");
-
+    const ACTIVE_CLASSES = ["bg-[#49BBBD]", "text-white"];
+    const INACTIVE_CLASSES = ["bg-gray-200", "text-gray-600", "dark:bg-[#0A0A0A]", "dark:text-[#19D3E6]"];
     function showTab(tabName) {
         tabSections.forEach(section => {
             section.classList.toggle("hidden", section.dataset.tabContent !== tabName);
         });
 
         tabButtons.forEach(button => {
-            button.classList.toggle("btn-active", button.dataset.tab === tabName);
+            // button.classList.toggle("btn-active", button.dataset.tab === tabName);
+            const isActive = button.dataset.tab === tabName;
+            ACTIVE_CLASSES.forEach(cls => button.classList.toggle(cls, isActive));
+            INACTIVE_CLASSES.forEach(cls => button.classList.toggle(cls, !isActive));
         });
     }
 
@@ -413,14 +471,12 @@ xml5.onload = () => {
 
     showTab("about");
 
-    // کارت‌های بخش‌های مختلف
     renderCards(elem.courses, ".courses-teacher1", "course");
     renderCards(elem.notes, ".notes-teacher1", "note");
     renderCards(elem.projects, ".projects-techer1", "project");
     renderCards(elem.podcasts, ".podcasts-teacher1", "podcast");
     renderCards(elem.reviews, ".reviews-teacher1", "review");
 
-    // صفحه‌بندی کتاب‌ها؛ هر صفحه ۳ کتاب دارد.
     const books = Array.isArray(elem.books) ? elem.books : [];
 
     const bookSections = [
@@ -438,9 +494,18 @@ xml5.onload = () => {
     const prevButton = main.querySelector(".btn-prev-book");
     const nextButton = main.querySelector(".btn-next-book");
 
-    const pageCount = Math.min(3, Math.max(1, Math.ceil(books.length / 3)));
+    const pageCount = Math.min(3, Math.max(1, Math.ceil(books.length / 6)));
     let currentPage = 1;
+    const activeClasses = ["bg-[#49BBBD]!", "text-white!"];
 
+    const normalClasses = [
+        "bg-white!",
+        "text-slate-900!",
+        "dark:bg-[#0A0A0A]!",
+        "dark:text-[#f5f5f5]!",
+        "cream:bg-[#F5E9DC]!",
+        "cream:text-[#2C1B12]!",
+    ];
     function showBooks(page) {
         currentPage = Math.max(1, Math.min(page, pageCount));
 
@@ -450,7 +515,7 @@ xml5.onload = () => {
             section.classList.toggle("hidden", index !== currentPage - 1);
 
             if (index === currentPage - 1) {
-                const pageBooks = books.slice(index * 3, index * 3 + 3);
+                const pageBooks = books.slice(index * 6, index * 6 + 6);
 
                 renderCards(
                     pageBooks,
@@ -463,10 +528,12 @@ xml5.onload = () => {
         pageButtons.forEach((button, index) => {
             if (!button) return;
 
-            button.classList.toggle("hidden", index >= pageCount);
-            button.classList.toggle("btn-active", index + 1 === currentPage);
-        });
+            const isActive = index + 1 === currentPage;
 
+            button.classList.toggle("hidden", index >= pageCount);
+            button.classList.remove(...(isActive ? normalClasses : activeClasses));
+            button.classList.add(...(isActive ? activeClasses : normalClasses));
+        });
         if (prevButton) prevButton.disabled = currentPage === 1;
         if (nextButton) nextButton.disabled = currentPage === pageCount;
     }
@@ -488,7 +555,7 @@ xml5.onload = () => {
     const pagination = prevButton && prevButton.parentElement;
 
     if (pagination) {
-        pagination.classList.toggle("hidden", books.length <= 3);
+        pagination.classList.toggle("hidden", books.length <= 6);
     }
 
     showBooks(1);
