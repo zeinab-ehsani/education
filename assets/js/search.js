@@ -63,20 +63,51 @@ function render(products){
         
     });
 }
-let input =document.querySelector(".input-search")
-input.addEventListener("input",(e)=>{
-let harchi=e.target.value.toLowerCase().trim()
+let input = document.querySelector(".input-search")
+const filterIds = ["subject", "partner", "program", "language", "availability", "learningType"]
+const getKey = (id) => (id === "subject" ? "category" : id)
 
-let filteredProducts=allProducts.filter(product=>
+function fillSelects() {
+  filterIds.forEach((id) => {
+    const select = document.getElementById(id)
+    const label = select.options[0].textContent
+    const values = [...new Set(allProducts.map((p) => p[getKey(id)]).filter(Boolean))]
 
-product.title.toLowerCase().includes(harchi)
-)
-render(filteredProducts)
+    select.innerHTML =
+      `<option value="">${label}</option>` +
+      values.map((v) => `<option value="${v}">${v}</option>`).join("")
+  })
+}
 
+function applyFilters() {
+  const text = input.value.toLowerCase().trim()
+
+  const filtered = allProducts.filter((product) => {
+    const matchText = product.title.toLowerCase().includes(text)
+
+    const matchSelects = filterIds.every((id) => {
+      const value = document.getElementById(id).value
+      return value === "" || product[getKey(id)] === value
+    })
+
+    return matchText && matchSelects
+  })
+
+  render(filtered)
+}
+
+input.addEventListener("input", applyFilters)
+
+filterIds.forEach((id) => {
+  document.getElementById(id).addEventListener("change", applyFilters)
 })
-fetchData()
 
+input.form.addEventListener("submit", (e) => {
+  e.preventDefault()
+  applyFilters()
+})
 
+fetchData().then(fillSelects)
 
 
 
@@ -166,9 +197,13 @@ let showeDatatecher=()=>{
   xml.responseType="json"
   xml.onload=()=>{
     xml.response.slice(0, 6).forEach((elem)=>{
+        const link = Number(elem.id) === 1
+          ? "./instructor-profile.html"
+          : `./instructor-profile2.html?id=${elem.id}`;
+
       document.querySelector("div.instructors-details ").innerHTML+=`
-      
-      <a href="./instructor-profile.html" class="block w-full max-w-sm sm:w-[calc(50%-0.75rem)] sm:max-w-none lg:w-[calc(33.333%-1rem)] ">
+
+      <a href="${link}" class="block w-full max-w-sm sm:w-[calc(50%-0.75rem)] sm:max-w-none lg:w-[calc(33.333%-1rem)] ">
             <div
                 class="relative bg-white dark:bg-[#0A0A0A] cream:bg-[#F3EBDD]  cream:shadow-[0_8px_28px_rgba(31,41,55,0.08)]  px-4 pb-6 pt-[70px] text-center shadow-[0_0_4px_rgba(0,0,0,0.25)] md:px-6 md:pb-8 md:pt-20 xl:pt-[88px]">
                 <img src=${elem.image} alt=${elem.name}

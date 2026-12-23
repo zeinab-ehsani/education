@@ -1,19 +1,4 @@
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 document.getElementById("header-placeholder").innerHTML=`
 
 
@@ -77,7 +62,7 @@ document.getElementById("header-placeholder").innerHTML=`
             class="dropdown-content menu bg-base-100 text-base-content rounded-box z-20 mt-3 w-40 p-2 shadow">
             <li><button id="light" data-set-theme="light">Light</button></li>
             <li><button id="dark" data-set-theme="dark">Dark</button></li>
-            <li><button id="cupcake" data-set-theme="cream">cream</button></li>
+            <li><button id="cream" data-set-theme="cream">cream</button></li>
           </ul>
         </div>
             <div class="dropdown dropdown-end mx-0 lg:mx-2 ">
@@ -114,15 +99,17 @@ document.getElementById("header-placeholder").innerHTML=`
 
                 </div>
                 <ul tabindex="-1"
-                    class="menu menu-sm dropdown-content bg-[#ffffff] rounded-box z-1 mt-3 w-52 p-2 shadow">
+                    class="menu menu-sm dropdown-content bg-white rounded-box z-11 mt-3 w-52 p-2 shadow">
                     <li>
-                        <a class="justify-between">
-                            Profile
+                        <a class="justify-between" href="./course.html">
+                           My Courses
 
                         </a>
                     </li>
                     <li><a href="./membership.html">Upgrade</a></li>
-                    <li><a>Logout</a></li>
+                    <li><button onclick="document.getElementById('logout_modal').showModal()">
+    Log Out
+</button></li>
                 </ul>
             </div>
 
@@ -133,7 +120,50 @@ document.getElementById("header-placeholder").innerHTML=`
 
 
     <!-- end menu light -->
+<dialog id="logout_modal" class="modal">
+    <div class="modal-box max-w-sm text-center">
 
+        <div class="flex justify-center mb-4">
+           <div class="logout-icon bg-[#EAF4FF] text-[#1558C9] rounded-full p-4">
+  <svg xmlns="http://www.w3.org/2000/svg"
+         width="24" height="24"
+         viewBox="0 0 24 24"
+         fill="none"
+         stroke="currentColor"
+         stroke-width="2"
+         stroke-linecap="round"
+         stroke-linejoin="round">
+        <path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"/>
+        <polyline points="16 17 21 12 16 7"/>
+        <line x1="21" y1="12" x2="9" y2="12"/>
+    </svg></div>
+        </div>
+
+        <h3 class="font-bold text-xl mb-3">
+            Are you sure?
+        </h3>
+
+        <p class="text-base-content/70 mb-6">
+            Do you really want to log out of your account?
+        </p>
+
+        <div class="flex justify-center gap-3">
+
+            <button class="btn btn-ghost"
+                onclick="document.getElementById('logout_modal').close()">
+                Cancel
+            </button>
+
+          <button class="logout-confirm btn bg-[#35aeb2] cream:bg-[#6F4E37] text-white border-none hover:opacity-90">
+    Yes, Log Out
+</button>
+        </div>
+    </div>
+
+    <form method="dialog" class="modal-backdrop">
+        <button>close</button>
+    </form>
+</dialog>
 
 `
 
@@ -169,8 +199,8 @@ const rows = [
   ["bg-[#252641]", "dark:bg-[#0A0A0A]","bg-[#6F4E37]"],
   ["bg-[#EBF5FF]", "dark:bg-[#1B2A41]", "bg-[#F5E9DC]"],
   ["bg-[#252847]", "dark:bg-[#0A0A0A]", "bg-[#2C1B12]"]
+  
 ];
-
 let current = 0
 
 const groups = rows.map(row => document.querySelectorAll("." + CSS.escape(row[0])))

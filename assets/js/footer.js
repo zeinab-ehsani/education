@@ -25,9 +25,9 @@
     <div class="flex flex-row justify-center items-center gap-6 md:gap-10 xl:gap-14 2xl:gap-20">
       <img class="w-20 md:w-24 2xl:w-28.5" src="./assets/img/img-home/logo-footer.svg" alt="">
       <span
-        class="text-sm md:text-base xl:text-xl 2xl:text-[22px] text-white font-bold ps-5 md:ps-7 2xl:ps-10 border-s-2">
-        <span class="lang-en tracking-wider">Virtual Class<br>for Zoom</span>
-        <span class="lang-fa hidden">کلاس مجازی<br>برای زوم</span>
+        class="text-sm md:text-base xl:text-xl 2xl:text-[22px] text-white dark:text-white font-bold ps-5 md:ps-7 2xl:ps-10 border-s-2">
+        <span class="lang-en tracking-wider dark:text-white">Virtual Class<br>for Zoom</span>
+        <span class="lang-fa hidden text-white">کلاس مجازی<br>برای زوم</span>
       </span>
     </div>
 
