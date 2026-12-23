@@ -1094,7 +1094,8 @@
     {
       "id": 1,
       "name": "Jane Cooper",
-      "image": "./assets/img/search/jane.svg",
+      
+      "image": "./assets/img/instructor-profile/img.png",
       "description": "Senior web designer with 8 years of experience in UI and front-end."
     },
     {
@@ -1883,34 +1884,13 @@
   ],
 
   "notes": [
-    
-    {
-      "id": 1,
-      "title": "Digital Marketing Study Notes",
-      "img": "./assets/img/notes/note1.jpg",
-      "description": "Essential digital marketing concepts.",
-            "file": "./assets/files/key-themes.pdf"
-
-    },
-    {
-      "id": 2,
-      "title": "Business Strategy Guide",
-      "img": "./assets/img/notes/note2.jpg",
-      "description": "A practical guide to business planning.",
-            "file": "./assets/files/key-themes.pdf"
-
-    },
-    {
-      "id": 3,
-      "title": "Brand Development Notes",
-      "img": "./assets/img/notes/note3.jpg",
-      "description": "Important branding strategies.",
-            "file": "./assets/files/key-themes.pdf"
-
-    }
-  ],
-
-  "projects": [
+    { "id": 1, "title": "Digital Marketing Study Notes", "img": "./assets/img/notes/note1.jpg", "description": "Essential digital marketing concepts.", "type": "Study Notes", "pages": 15, "format": "PDF", "file": "./assets/files/key-themes.pdf" },
+    { "id": 2, "title": "Business Strategy Guide", "img": "./assets/img/notes/note2.jpg", "description": "A practical guide to business planning.", "type": "Guide", "pages": 20, "format": "PDF", "file": "./assets/files/key-themes.pdf" },
+    { "id": 3, "title": "Brand Development Notes", "img": "./assets/img/notes/note3.jpg", "description": "Important branding strategies.", "type": "Notes", "pages": 10, "format": "PDF", "file": "./assets/files/key-themes.pdf" },
+    { "id": 4, "title": "Social Media Marketing Guide", "img": "./assets/img/notes/note4.jpg", "description": "Practical tips for planning social content.", "type": "Guide", "pages": 18, "format": "PDF", "file": "./assets/files/key-themes.pdf" },
+    { "id": 5, "title": "SEO Cheat Sheet", "img": "./assets/img/notes/note5.jpg", "description": "Key SEO basics on a single page.", "type": "Cheat Sheet", "pages": 1, "format": "PDF", "file": "./assets/files/key-themes.pdf" },
+    { "id": 6, "title": "Market Research Summary", "img": "./assets/img/notes/note6.jpg", "description": "Core methods for understanding your audience.", "type": "Summary", "pages": 12, "format": "PDF", "file": "./assets/files/key-themes.pdf" }
+  ],  "projects": [
     {
       "id": 1,
       "title": "Social Media Campaign",
@@ -2468,11 +2448,40 @@
     { "id": 53, "title": "Full-Stack Project Workshop", "img": "./assets/img/Course/recommend4.jpg", "price": 69, "duration": "10 Weeks" }
   ],
   "notes": [
-    { "id": 1, "title": "JavaScript Cheat Sheet", "img": "./assets/img/teacher/teacher7/note1.png", "description": "The core syntax and concepts on one page." },
-    { "id": 2, "title": "API Design Handbook", "img": "./assets/img/teacher/teacher7/note2.png", "description": "A practical guide to planning and testing endpoints." },
-    { "id": 3, "title": "Git and Workflow Guide", "img": "./assets/img/teacher/teacher7/note3.png", "description": "Essential commands and habits for working in a team." }
-  ],
-  "projects": [
+    {
+      "id": 1,
+      "instructorId": 7,
+      "title": "JavaScript Cheat Sheet",
+      "img": "./assets/img/teacher/teacher7/note1.png",
+      "description": "The core syntax and concepts on one page.",
+      "type": "Cheat Sheet",
+      "pages": 1,
+      "format": "PDF",
+      "file": "./assets/files/javascript-cheat-sheet.pdf"
+    },
+    {
+      "id": 2,
+      "instructorId": 7,
+      "title": "API Design Handbook",
+      "img": "./assets/img/teacher/teacher7/note2.png",
+      "description": "A practical guide to planning and testing endpoints.",
+      "type": "Handbook",
+      "pages": 24,
+      "format": "PDF",
+      "file": "./assets/files/api-design-handbook.pdf"
+    },
+    {
+      "id": 3,
+      "instructorId": 7,
+      "title": "Git and Workflow Guide",
+      "img": "./assets/img/teacher/teacher7/note3.png",
+      "description": "Essential commands and habits for working in a team.",
+      "type": "Guide",
+      "pages": 12,
+      "format": "PDF",
+      "file": "./assets/files/git-workflow-guide.pdf"
+    }
+  ],  "projects": [
     { "id": 1, "title": "Task Manager App", "img": "./assets/img/teacher/teacher7/project1.jpg", "description": "A clean to-do app with filters and local storage." },
     { "id": 2, "title": "Weather Dashboard", "img": "./assets/img/teacher/teacher7/project2.jpg", "description": "A responsive dashboard that loads live data from an API." },
     { "id": 3, "title": "Online Bookstore", "img": "./assets/img/teacher/teacher7/project3.jpg", "description": "A full-stack store with a JSON API and a shopping cart." }
@@ -2548,9 +2557,12 @@
     { "id": 56, "title": "Brand Identity Basics", "img": "./assets/img/Course/recommend4.jpg", "price": 75, "duration": "8 Weeks" }
   ],
   "notes": [
-    { "id": 1, "title": "Color Palette Guide", "img": "./assets/img/teacher/teacher8/note1.png", "description": "How to pick and combine colors with confidence." },
-    { "id": 2, "title": "Font Pairing Cheat Sheet", "img": "./assets/img/teacher/teacher8/note2.png", "description": "Simple rules for choosing fonts that work together." },
-    { "id": 3, "title": "Brand Checklist", "img": "./assets/img/teacher/teacher8/note3.png", "description": "Everything a small brand needs before launch." }
+    { "id": 1, "title": "Color Palette Guide", "img": "./assets/img/teacher/teacher8/note1.png", "description": "How to pick and combine colors with confidence.","pages": 10,"format": "PDF","file": "./assets/files/key-themes.pdf",      "type": "Summary"
+ },
+    { "id": 2, "title": "Font Pairing Cheat Sheet", "img": "./assets/img/teacher/teacher8/note2.png", "description": "Simple rules for choosing fonts that work together.","pages": 35,"format": "PDF","file": "./assets/files/key-themes.pdf",      "type": "Summary"
+},
+    { "id": 3, "title": "Brand Checklist", "img": "./assets/img/teacher/teacher8/note3.png", "description": "Everything a small brand needs before launch.","pages": 5,"format": "PDF","file": "./assets/files/key-themes.pdf",      "type": "Summary"
+ }
   ],
   "projects": [
     { "id": 1, "title": "Bakery Brand Identity", "img": "./assets/img/teacher/teacher8/project1.jpg", "description": "A warm logo and color system for a local bakery." },
@@ -2628,9 +2640,11 @@
     { "id": 59, "title": "Pricing and Client Management", "img": "./assets/img/Course/card1.svg", "price": 58, "duration": "6 Weeks" }
   ],
   "notes": [
-    { "id": 1, "title": "Client Outreach Templates", "img": "./assets/img/teacher/teacher9/note1.png", "description": "Simple message templates for reaching new clients." },
-    { "id": 2, "title": "Pricing Cheat Sheet", "img": "./assets/img/teacher/teacher9/note2.png", "description": "How to set rates and explain your value clearly." },
-    { "id": 3, "title": "Content Planning Guide", "img": "./assets/img/teacher/teacher9/note3.png", "description": "A weekly plan for staying consistent online." }
+    { "id": 1, "title": "Client Outreach Templates", "img": "./assets/img/teacher/teacher9/note1.png", "description": "Simple message templates for reaching new clients.","pages": 15,"format": "PDF","file": "./assets/files/key-themes.pdf"
+ },
+    { "id": 2, "title": "Pricing Cheat Sheet", "img": "./assets/img/teacher/teacher9/note2.png", "description": "How to set rates and explain your value clearly.","pages": 25,"format": "PDF","file": "./assets/files/key-themes.pdf"},
+    { "id": 3, "title": "Content Planning Guide", "img": "./assets/img/teacher/teacher9/note3.png", "description": "A weekly plan for staying consistent online.","pages": 10,"format": "PDF","file": "./assets/files/key-themes.pdf" }
+    
   ],
   "projects": [
     { "id": 1, "title": "Freelancer Website", "img": "./assets/img/teacher/teacher9/project1.jpg", "description": "A simple portfolio site that attracts the right clients." },

@@ -263,6 +263,11 @@ function changeLanguage(lang) {
   document.querySelectorAll(".lang-fa").forEach((elem) => {
     elem.classList.toggle("hidden", !isFa);
   });
+  const emailInput = document.querySelector(".input-sub");
+if (emailInput) {
+  emailInput.placeholder = isFa ? "ایمیل شما" : "Your Email";
+  
+}
 }
 
 btnFa.addEventListener("click", function () {
