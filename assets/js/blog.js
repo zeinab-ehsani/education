@@ -1,12 +1,12 @@
 new Swiper(".blog-swiper", {
-  slidesPerView: 1.6,
+  slidesPerView: 1.15,
   spaceBetween: 16,
   breakpoints: {
-    640: { slidesPerView: 3, spaceBetween: 24 },
+    480: { slidesPerView: 2, spaceBetween: 16 },
+    768: { slidesPerView: 3, spaceBetween: 24 },
     1024: { slidesPerView: 4, spaceBetween: 44 }
   }
 })
-
 // end swiper 
 
 
@@ -142,14 +142,14 @@ fetch("http://localhost:3000/allProducts")
     <img src="./assets/img/blog/time.svg" alt="" class="w-4 h-4">
     ${elem.duration}
   </span>
-</div>    <h3 class="text-base xl:text-xl font-medium text-[#252641] cream:text-[#2C1B12]">${elem.title}</h3>
+</div>    <h3 class="text-base xl:text-xl font-medium text-[#252641] cream:text-[#2C1B12] dark:text-[#8C9EFF]">${elem.title}</h3>
 
     <p class="text-xs xl:text-sm text-[#696984] cream:text-[#6F4E37] line-clamp-3">${elem.description}</p>
 
     <div class="mt-auto flex items-center justify-between gap-2">
       <span class="flex items-center gap-2">
         <img src="${elem.teacherImage}" alt="${elem.teacher}" class="w-7 h-7 xl:w-9 xl:h-9 rounded-full object-cover transition-all duration-500 ease-out hover:scale-105">
-        <span class="text-xs xl:text-sm text-[#252641]">${elem.teacher}</span>
+        <span class="text-xs xl:text-sm text-[#252641] dark:text-gray-300">${elem.teacher}</span>
       </span>
 
       <span class="flex items-baseline gap-2">

@@ -13,7 +13,9 @@
     --color-amber-500: oklch(76.9% 0.188 70.08);
     --color-yellow-400: oklch(85.2% 0.199 91.936);
     --color-sky-600: oklch(58.8% 0.158 241.966);
+    --color-indigo-300: oklch(78.5% 0.115 274.713);
     --color-indigo-500: oklch(58.5% 0.233 277.117);
+    --color-slate-100: oklch(96.8% 0.007 247.896);
     --color-slate-300: oklch(86.9% 0.022 252.894);
     --color-slate-900: oklch(20.8% 0.042 265.755);
     --color-gray-100: oklch(96.7% 0.003 264.542);
@@ -3731,6 +3733,9 @@
   .w-7 {
     width: calc(var(--spacing) * 7);
   }
+  .w-8 {
+    width: calc(var(--spacing) * 8);
+  }
   .w-9 {
     width: calc(var(--spacing) * 9);
   }
@@ -4981,6 +4986,9 @@
   .pb-\[80px\] {
     padding-bottom: 80px;
   }
+  .pl-2 {
+    padding-left: calc(var(--spacing) * 2);
+  }
   .pl-4 {
     padding-left: calc(var(--spacing) * 4);
   }
@@ -5160,6 +5168,9 @@
   .text-\[\#0B84D8\] {
     color: #0B84D8;
   }
+  .text-\[\#0F172A\] {
+    color: #0F172A;
+  }
   .text-\[\#00BCD4\] {
     color: #00BCD4;
   }
@@ -5180,6 +5191,9 @@
   }
   .text-\[\#2F327D\] {
     color: #2F327D;
+  }
+  .text-\[\#3F4170\] {
+    color: #3F4170;
   }
   .text-\[\#4FC3C3\] {
     color: #4FC3C3;
@@ -5261,6 +5275,9 @@
   }
   .text-\[\#696984\] {
     color: #696984;
+  }
+  .text-\[\#25264176\] {
+    color: #25264176;
   }
   .text-\[\#B2B3CF\] {
     color: #B2B3CF;
@@ -6074,6 +6091,9 @@
     }
     .md\:w-8 {
       width: calc(var(--spacing) * 8);
+    }
+    .md\:w-10 {
+      width: calc(var(--spacing) * 10);
     }
     .md\:w-11 {
       width: calc(var(--spacing) * 11);
@@ -6955,6 +6975,9 @@
     }
     .xl\:w-28 {
       width: calc(var(--spacing) * 28);
+    }
+    .xl\:w-36 {
+      width: calc(var(--spacing) * 36);
     }
     .xl\:w-44 {
       width: calc(var(--spacing) * 44);
@@ -7965,8 +7988,14 @@
   .dark\:bg-\[\#161A20\]:where([data-theme=dark], [data-theme=dark] *) {
     background-color: #161A20;
   }
+  .dark\:bg-\[\#161a20\]:where([data-theme=dark], [data-theme=dark] *) {
+    background-color: #161a20;
+  }
   .dark\:bg-\[\#FF1493\]\/10:where([data-theme=dark], [data-theme=dark] *) {
     background-color: color-mix(in oklab, #FF1493 10%, transparent);
+  }
+  .dark\:bg-\[161a20\]:where([data-theme=dark], [data-theme=dark] *) {
+    background-color: 161a20;
   }
   .dark\:bg-black:where([data-theme=dark], [data-theme=dark] *) {
     background-color: var(--color-black);
@@ -8010,14 +8039,32 @@
   .dark\:pt-\[30px\]:where([data-theme=dark], [data-theme=dark] *) {
     padding-top: 30px;
   }
+  .dark\:dark\:text-\[\#8C9EFF\]:where([data-theme=dark], [data-theme=dark] *):where([data-theme=dark], [data-theme=dark] *) {
+    color: #8C9EFF;
+  }
+  .dark\:text-\[\#0F172A\]:where([data-theme=dark], [data-theme=dark] *) {
+    color: #0F172A;
+  }
+  .dark\:text-\[\#3F4170\]:where([data-theme=dark], [data-theme=dark] *) {
+    color: #3F4170;
+  }
+  .dark\:text-\[\#4F5BD5\]:where([data-theme=dark], [data-theme=dark] *) {
+    color: #4F5BD5;
+  }
   .dark\:text-\[\#4ce5ea\]:where([data-theme=dark], [data-theme=dark] *) {
     color: #4ce5ea;
+  }
+  .dark\:text-\[\#8C9EFF\]:where([data-theme=dark], [data-theme=dark] *) {
+    color: #8C9EFF;
   }
   .dark\:text-\[\#19D3E6\]:where([data-theme=dark], [data-theme=dark] *) {
     color: #19D3E6;
   }
   .dark\:text-\[\#48BABB\]:where([data-theme=dark], [data-theme=dark] *) {
     color: #48BABB;
+  }
+  .dark\:text-\[\#49bbbd\]:where([data-theme=dark], [data-theme=dark] *) {
+    color: #49bbbd;
   }
   .dark\:text-\[\#777\]:where([data-theme=dark], [data-theme=dark] *) {
     color: #777;
@@ -8034,6 +8081,9 @@
   .dark\:text-\[\#f5f5f5\]\!:where([data-theme=dark], [data-theme=dark] *) {
     color: #f5f5f5 !important;
   }
+  .dark\:text-\[dark\:text-slate-100\]:where([data-theme=dark], [data-theme=dark] *) {
+    color: text-slate-100;
+  }
   .dark\:text-gray-100:where([data-theme=dark], [data-theme=dark] *) {
     color: var(--color-gray-100);
   }
@@ -8045,6 +8095,12 @@
   }
   .dark\:text-gray-500:where([data-theme=dark], [data-theme=dark] *) {
     color: var(--color-gray-500);
+  }
+  .dark\:text-indigo-300:where([data-theme=dark], [data-theme=dark] *) {
+    color: var(--color-indigo-300);
+  }
+  .dark\:text-slate-100:where([data-theme=dark], [data-theme=dark] *) {
+    color: var(--color-slate-100);
   }
   .dark\:text-slate-300:where([data-theme=dark], [data-theme=dark] *) {
     color: var(--color-slate-300);
