@@ -32,22 +32,22 @@
     </div>
 
     <div class="flex flex-col gap-3 md:gap-4 2xl:gap-5">
-      <p class="text-base md:text-lg xl:text-xl 2xl:text-[26px] font-medium text-center text-[#B2B3CF]">
+      <p class="text-base md:text-lg xl:text-xl 2xl:text-[26px] font-medium text-center text-[#B2B3CF] cream:text-[#FAF6F0]">
         <span class="lang-en">Subscribe to get our Newsletter</span>
         <span class="lang-fa hidden">برای دریافت خبرنامه عضو شوید</span>
       </p>
       <form class="flex email-div flex-col min-[590px]:flex-row items-center gap-3 md:gap-4 justify-center">
-        <input type="email" placeholder="Your Email" class="input input-sub input-bordered border-2 w-full max-w-xs min-[590px]:w-auto h-11 md:h-12 xl:h-14 2xl:h-15 border-[#696984] text-[#696984] text-sm md:text-base xl:text-lg 2xl:text-xl ps-5 2xl:ps-7 py-3.5 rounded-full! bg-transparent focus:border-[#49BBBD]" required>
+        <input type="email" placeholder="Your Email" class="input input-sub input-bordered border-2 w-full max-w-xs min-[590px]:w-auto h-11 md:h-12 xl:h-14 2xl:h-15 border-[#696984] text-[#696984] cream:border-[#C9B39B] cream:text-[#FAF6F0] cream:placeholder:text-[#C9B39B] text-sm md:text-base xl:text-lg 2xl:text-xl ps-5 2xl:ps-7 py-3.5 rounded-full! bg-transparent focus:border-[#49BBBD]" required>
         <button
-          class="btn btn-sub h-11 md:h-12 xl:h-14 2xl:h-15 rounded-full text-sm md:text-base xl:text-xl 2xl:text-[22px] font-medium bg-[#49BBBD] hover:bg-[#7ECCCE] text-white border-none shadow-none">
+          class="btn btn-sub w-full max-w-xs min-[590px]:w-auto h-11 md:h-12 xl:h-14 2xl:h-15 rounded-full text-sm md:text-base xl:text-xl 2xl:text-[22px] font-medium bg-[#49BBBD] hover:bg-[#7ECCCE] text-white border-none shadow-none">
           <span class="loading loading-dots loading-xl hidden"></span>
 
           <span class="text-sub">
-            <span class="lang-en">Subscribe</span>
+            <span class="lang-en ">Subscribe</span>
             <span class="lang-fa hidden">عضویت</span>
           </span>
           <span class="text-sub-finally hidden">
-            <span class="lang-en">Please wait, baby!</span>
+            <span class="lang-en">Please wait...</span>
             <span class="lang-fa hidden">لطفاً صبر کنید</span>
           </span>
           <span class="end-sub hidden">
@@ -60,12 +60,12 @@
 
     <div class="flex flex-col gap-3 md:gap-4 2xl:gap-5">
       <div
-        class="flex flex-row flex-wrap justify-center gap-y-2 text-sm md:text-base xl:text-xl 2xl:text-[22px] text-[#696984]">
+        class="flex flex-row flex-wrap justify-center gap-y-2 text-sm md:text-base xl:text-xl 2xl:text-[22px] text-[#696984] cream:text-[#C9B39B]">
         <a class="px-3 md:px-4 2xl:px-5 border-e-2 hover:text-white transition-colors" href="./careers.html">
           <span class="lang-en">Careers</span>
           <span class="lang-fa hidden">فرصت‌های شغلی</span>
         </a>
-        <a class="px-3 md:px-4 2xl:px-5 border-e-2 hover:text-white transition-colors" href="#">
+        <a class="px-3 md:px-4 2xl:px-5 border-e-2 max-sm:border-e-0 hover:text-white transition-colors" href="#">
           <span class="lang-en">Privacy Policy</span>
           <span class="lang-fa hidden">حریم خصوصی</span>
         </a>
@@ -74,7 +74,7 @@
           <span class="lang-fa hidden">قوانین و مقررات</span>
         </a>
       </div>
-      <p class="text-sm md:text-base xl:text-xl 2xl:text-[22px] text-center text-[#696984]">
+      <p class="text-sm md:text-base xl:text-xl 2xl:text-[22px] text-center text-[#696984] cream:text-[#C9B39B]">
         <span class="lang-en">© 2021 Class Technologies Inc.</span>
         <span class="lang-fa hidden">© ۲۰۲۱ تمامی حقوق محفوظ است</span>
       </p>
@@ -82,8 +82,6 @@
 
   </div>
 </footer>
-
-
   <!-- end footer -->
 `
 

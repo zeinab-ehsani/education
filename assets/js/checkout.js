@@ -71,7 +71,7 @@ let showeDataoffers=()=>{
    style="background-image: url('${elem.img}');">
 
   <div class="flex h-full flex-col  bg-black/40 p-8 text-white lg:p-5 xl:p-6 2xl:p-10 ">
-    <span class="flex h-20 w-20 shrink-0 items-center justify-center rounded-[10px] bg-[#FF000099] text-[32px] font-semibold lg:h-14 lg:w-14 lg:text-2xl xl:h-16 xl:w-16 xl:text-[28px] 2xl:h-24 2xl:w-24 2xl:text-[40px]">${elem.count}%</span>
+    <span class="flex h-20 w-20 shrink-0 items-center justify-center rounded-[10px] bg-[#FF000099] cream:bg-[#FFFAF4] cream:text-[#6F4E37] text-[32px] font-semibold lg:h-14 lg:w-14 lg:text-2xl xl:h-16 xl:w-16 xl:text-[28px] 2xl:h-24 2xl:w-24 2xl:text-[40px]">${elem.count}%</span>
     <p class="mt-6 text-xl font-semibold lg:mt-4 lg:text-base xl:mt-5 xl:text-lg 2xl:text-2xl mt-[20px]">${elem.title}</p>
     <p class="mt-2 line-clamp-4 text-sm lg:text-xs xl:text-[13px] 2xl:text-base">${elem.description}</p>
   </div>

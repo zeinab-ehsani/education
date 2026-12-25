@@ -6,7 +6,7 @@
 xml.response.slice(0,6).forEach((elem)=>{
     document.querySelector(".books-techer1").innerHTML+=`
      <div class="w-full  w-full sm:w-[48%] xl:w-[30%]  xl:py-[30px]">
-            <div class="card card-book flex flex-col gap-3 rounded-xl bg-white dark:bg-[#0A0A0A] p-3 shadow-[0_0_10px_rgba(0,0,0,0.15)] md:gap-5 xl:p-5">
+            <div class="card card-book flex flex-col gap-3 rounded-xl bg-white cream:bg-[#F8F0E3] dark:bg-[#0A0A0A] p-3 shadow-[0_0_10px_rgba(0,0,0,0.15)] md:gap-5 xl:p-5">
                 <img src=${elem.image} alt="Build Your Dream Network "
                     class="aspect-[7/8] w-full rounded-lg object-cover transition-all duration-500 ease-out hover:scale-105">
 
@@ -43,7 +43,7 @@ let showeDetabookTeacher1Section2 = () => {
 xml.response.slice(6,12).forEach((elem)=>{
     document.querySelector(".books-techer1-section2").innerHTML+=`
      <div class="w-full  w-full sm:w-[48%] xl:w-[30%]  xl:py-[30px]  ">
-            <div class="card card-book flex flex-col gap-3 rounded-xl  bg-white dark:bg-[#0A0A0A]  p-3 shadow-[0_0_10px_rgba(0,0,0,0.15)] md:gap-5 xl:p-5">
+            <div class="card card-book flex flex-col gap-3 rounded-xl  bg-white cream:bg-[#F8F0E3]  dark:bg-[#0A0A0A]  p-3 shadow-[0_0_10px_rgba(0,0,0,0.15)] md:gap-5 xl:p-5">
                 <img src=${elem.image} alt="Build Your Dream Network"
                     class="aspect-[7/8] w-full rounded-lg object-cover transition-all duration-500 ease-out hover:scale-105">
 
@@ -209,8 +209,8 @@ xml.onload=()=>{
     xml.response.forEach((elem)=>{
 projectsBox.innerHTML+=`
 
- <div class="flex w-full sm:w-[48%] xl:w-[30%] bg-white dark:bg-[#0A0A0A] cream:bg-[#F5E9DC] ">
-        <div class="flex w-full flex-col gap-3 rounded-xl bg-white dark:bg-[#0A0A0A] p-3 shadow-[0_0_10px_rgba(0,0,0,0.15)] md:gap-4 xl:p-4">
+ <div class="flex w-full sm:w-[48%] xl:w-[30%] rounded-xl bg-white dark:bg-[#0A0A0A] cream:bg-[#F5E9DC] ">
+        <div class="flex w-full flex-col gap-3 rounded-xl bg-white cream:bg-[#F5E9DC] dark:bg-[#0A0A0A] p-3 shadow-[0_0_10px_rgba(0,0,0,0.15)] md:gap-4 xl:p-4">
 
             <img src="${elem.image}" alt="${elem.title}"
                 class="aspect-[16/10] w-full rounded-lg object-cover transition-all duration-500 ease-out hover:scale-105">

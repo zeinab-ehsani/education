@@ -250,15 +250,13 @@ xml5.onload = () => {
 
     </section>
 
-    <section class="about hidden" data-tab-content="about">
+    <section class="about hidden " data-tab-content="about">
 
         <section class="w-full max-w-[1200px] mx-auto px-4 py-8">
 
-            <!-- Top Row -->
             <div class="grid grid-cols-1 lg:grid-cols-3 gap-4 mb-4">
 
-                <!-- About -->
-                <div class="card bg-base-100 border border-base-300 shadow-sm lg:col-span-2 rounded-2xl">
+\                <div class="card bg-base-100 border border-base-300 shadow-sm lg:col-span-2 rounded-2xl cream:bg-[#F5E9DC]">
                     <div class="card-body p-5 md:p-6">
 
                         <h2 class="text-xl font-bold text-[#49BBBD] mb-2">
@@ -276,8 +274,7 @@ xml5.onload = () => {
                     </div>
                 </div>
 
-                <!-- Teaching Overview -->
-                <div class="card bg-base-100 border border-base-300 shadow-sm rounded-2xl">
+                <div class="card bg-base-100 border border-base-300 shadow-sm rounded-2xl cream:bg-[#F5E9DC]">
                     <div class="card-body p-5 md:p-6">
 
                         <h2 class="text-xl font-bold text-[#49BBBD] mb-3">
@@ -329,11 +326,9 @@ xml5.onload = () => {
 
             </div>
 
-            <!-- Middle Row -->
             <div class="grid grid-cols-1 lg:grid-cols-2 gap-4 mb-4">
 
-                <!-- Education -->
-                <div class="card bg-base-100 border border-base-300 shadow-sm rounded-2xl">
+                <div class="card bg-base-100 border border-base-300 shadow-sm rounded-2xl cream:bg-[#F5E9DC]">
                     <div class="card-body p-5 md:p-6">
 
                         <h2 class="text-xl font-bold text-[#49BBBD] mb-3">
@@ -349,8 +344,7 @@ xml5.onload = () => {
                     </div>
                 </div>
 
-                <!-- Areas of Expertise -->
-                <div class="card bg-base-100 border border-base-300 shadow-sm rounded-2xl">
+                <div class="card bg-base-100 border border-base-300 shadow-sm rounded-2xl cream:bg-[#F5E9DC]">
                     <div class="card-body p-5 md:p-6">
 
                         <h2 class="text-xl font-bold text-[#49BBBD] mb-4">
@@ -364,8 +358,7 @@ xml5.onload = () => {
 
             </div>
 
-            <!-- Achievements -->
-            <div class="card bg-base-100 border border-base-300 shadow-sm rounded-2xl">
+            <div class="card bg-base-100 border border-base-300 shadow-sm rounded-2xl cream:bg-[#F5E9DC]">
                 <div class="card-body p-4 md:p-5">
 
                     <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
@@ -381,7 +374,6 @@ xml5.onload = () => {
                             </p>
                         </div>
 
-                        <!-- Books -->
                         <div class="rounded-2xl bg-[#49BBBD33] p-4 text-center">
                             <div class="text-xl md:text-2xl font-bold text-[#49BBBD]">
                                 ${(elem.about && elem.about.achievements && elem.about.achievements.books) || ""}
@@ -392,7 +384,6 @@ xml5.onload = () => {
                             </p>
                         </div>
 
-                        <!-- Satisfaction -->
                         <div class="rounded-2xl bg-[#49BBBD33] p-4 text-center">
                             <div class="text-xl md:text-2xl font-bold text-[#49BBBD]">
                                 ${(elem.about && elem.about.achievements && elem.about.achievements.satisfaction) || ""}
@@ -411,7 +402,7 @@ xml5.onload = () => {
         </section>
     </section>
 
-    <div data-tab-content="projects" class="hidden pt-6 md:pt-8 xl:pt-10 md:pb-16 xl:pb-24 bg-white p-4 shadow-[0_0_10px_rgba(0,0,0,0.1)] dark:bg-[#0A0A0A] cream:bg-[#F5E9DC]">
+    <div data-tab-content="projects" class="hidden pt-6 md:pt-8 xl:pt-10 md:pb-16 xl:pb-24 bg-white p-4 dark:bg-[#0A0A0A]  cream:bg-[#FFFAF4]">
         <div class="px-4 md:px-10 xl:px-[120px]">
             <h2 class="mb-4 text-xl font-medium md:mb-6 md:text-2xl xl:mb-8 xl:text-[30px]">Projects by ${elem.name || "Teacher"}</h2>
         </div>

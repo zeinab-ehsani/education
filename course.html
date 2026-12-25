@@ -1,252 +1,292 @@
 <!DOCTYPE html>
 <html lang="en" data-theme="light">
-  <html data-theme="cream">  
+<html data-theme="cream">
 
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Course</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Course</title>
 
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
-    <link rel="stylesheet" href="./src/output.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
+  <link rel="stylesheet" href="./src/output.css">
 
 </head>
 
 <body class="bg-white dark:bg-[#0A0A0A]">
 
-        <div id="header-placeholder" class="mt-0"></div>
+  <div id="header-placeholder" class="mt-0"></div>
 
-    <section
-        class="welcome-course w-full px-4 py-6 md:px-8 md:py-8 xl:px-16 xl:py-10 2xl:px-[113px] 2xl:py-[50px] bg-[#9DCCFF]/20 cream:bg-[#F5E9DC]">
-        <div class="flex flex-row justify-between items-center">
-            <h class="text-xl  md:text-2xl xl:text-3xl 2xl:text-[36px] text-[#252641] font-bold">Welcome back, ready for
-                your next lesson?</h>
-            <a class="text-[#49BBBD] font-bold font-[20px]" href="./course-details.html?id=31">View hisotry</a>
-        </div>
-        <div class="swiper welcome-swiper mt-4 md:mt-6 xl:mt-9 2xl:mt-[50px]">
-            <div class="swiper-wrapper">
+  <section
+    class="welcome-course w-full px-4 py-6 md:px-8 md:py-8 xl:px-16 xl:py-10 2xl:px-[113px] 2xl:py-[50px] bg-[#9DCCFF]/20 cream:bg-[#F5E9DC]">
+    <div class="flex flex-row justify-between items-center">
+      <h2 class="text-xl  md:text-2xl xl:text-3xl 2xl:text-[36px] text-[#252641] font-bold">Welcome back, ready for
+        your next lesson?</h2>
+      <button type="button" onclick="history_modal.showModal()"
+        class="text-[#49BBBD] font-bold text-sm md:text-base xl:text-[20px] cursor-pointer hover:underline">
+        View history
+      </button>
+    </div>
+    <div class="swiper welcome-swiper mt-4 md:mt-6 xl:mt-9 2xl:mt-[50px]">
+      <div class="swiper-wrapper">
 
-                <!-- 
+        <!-- 
                 <div class="swiper-slide">
 
 
                 </div> -->
-            </div>
+      </div>
 
-            <div class="flex justify-end gap-2 mt-4 md:mt-6 xl:mt-8">
-                <button
-                    class="welcome-prev w-7 h-7 md:w-8 md:h-8 2xl:w-10 2xl:h-10 rounded bg-[#7eccce] text-white flex items-center justify-center [&.swiper-button-disabled]:opacity-50">
-                    <svg class="w-3 h-3 md:w-4 md:h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                        stroke-width="3">
-                        <path d="M15 18l-6-6 6-6" />
-                    </svg>
-                </button>
-                <button
-                    class="welcome-next w-7 h-7 md:w-8 md:h-8 2xl:w-10 2xl:h-10 rounded bg-[#7eccce] text-white flex items-center justify-center [&.swiper-button-disabled]:opacity-50">
-                    <svg class="w-3 h-3 md:w-4 md:h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                        stroke-width="3">
-                        <path d="M9 18l6-6-6-6" />
-                    </svg>
-                </button>
-            </div>
-        </div>
-
-    </section>
-
-
-    <!-- start section category -->
-
-
-
-    <section class="category-main px-4 md:px-8 xl:px-16 2xl:px-[120px] mt-10 md:mt-14 xl:mt-16 2xl:mt-[80px]">
-
-        <h2 class="text-lg md:text-2xl xl:text-3xl 2xl:text-[36px] text-[#252641] font-semibold">
-            Choice favourite course from top category
-        </h2>
-        <div
-            class="category flex flex-wrap mt-[53px] gap-[var(--gap)] [--gap:1rem] md:[--gap:1.5rem] 2xl:[--gap:2.5rem]">
-        </div>
-
-    </section>
-
-
-
-    <!-- end section category -->
-
-    <!-- start swiper Recommended  -->
-<section class="swiper-recommended px-4 md:px-8 xl:px-16 2xl:px-[140px] pt-10 md:pt-14 xl:pt-20 2xl:pt-[97px] pb-10 md:pb-16 xl:pb-20 2xl:pb-[113px] mt-12 md:mt-16 xl:mt-20 2xl:mt-[100px] bg-[#9DCCFF]/20 ">
-  <div class="flex flex-row justify-between items-center">
-    <h2 class="text-lg md:text-2xl xl:text-3xl 2xl:text-[30px] font-medium text-[#252641] mb-6 md:mb-8 xl:mb-[47px] 2xl:mb-[56px]">Recommended for you</h2>
-    <a class="text-sm md:text-base 2xl:text-[20px] text-[#49BBBD] font-bold" href="./search.html">See all</a>
-  </div>
-
-  <!-- start swiper2 -->
-  <div class="swiper recommend-swiper pt-12 md:pt-14 xl:pt-[68px] 2xl:pt-[82px] pb-[70px] -mb-[70px] -mx-4 px-4 md:-mx-8 md:px-8 xl:-mx-12 xl:px-12">
-
-
-<div class="swiper-wrapper swiper-wrapper-recommend !items-stretch"></div>
-
-    <div class="flex justify-end gap-2 mt-4 md:mt-6 xl:mt-8">
-      <button
-        class="recommend-prev w-7 h-7 md:w-8 md:h-8 2xl:w-10 2xl:h-10 rounded bg-[#7eccce] text-white flex items-center justify-center [&.swiper-button-disabled]:opacity-50">
-        <svg class="w-3 h-3 md:w-4 md:h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3">
-          <path d="M15 18l-6-6 6-6" />
-        </svg>
-      </button>
-      <button
-        class="recommend-next w-7 h-7 md:w-8 md:h-8 2xl:w-10 2xl:h-10 rounded bg-[#49BBBD] text-white flex items-center justify-center [&.swiper-button-disabled]:opacity-50">
-        <svg class="w-3 h-3 md:w-4 md:h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3">
-          <path d="M9 18l6-6-6-6" />
-        </svg>
-      </button>
+      <div class="flex justify-end gap-2 mt-4 md:mt-6 xl:mt-8">
+        <button
+          class="welcome-prev w-7 h-7 md:w-8 md:h-8 2xl:w-10 2xl:h-10 rounded bg-[#7eccce] text-white flex items-center justify-center [&.swiper-button-disabled]:opacity-50">
+          <svg class="w-3 h-3 md:w-4 md:h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3">
+            <path d="M15 18l-6-6 6-6" />
+          </svg>
+        </button>
+        <button
+          class="welcome-next w-7 h-7 md:w-8 md:h-8 2xl:w-10 2xl:h-10 rounded bg-[#7eccce] text-white flex items-center justify-center [&.swiper-button-disabled]:opacity-50">
+          <svg class="w-3 h-3 md:w-4 md:h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3">
+            <path d="M9 18l6-6-6-6" />
+          </svg>
+        </button>
+      </div>
     </div>
-  </div>
-  <!-- end swiper2 -->
-</section>
-<!-- end swiper Recommended -->
+
+  </section>
+
+
+  <!-- start section category -->
+
+
+
+  <section class="category-main px-4 md:px-8 xl:px-16 2xl:px-[120px] mt-10 md:mt-14 xl:mt-16 2xl:mt-[80px]">
+
+    <h2 class="text-lg md:text-2xl xl:text-3xl 2xl:text-[36px] text-[#252641] font-semibold">
+      Choice favourite course from top category
+    </h2>
+    <div class="category flex flex-wrap mt-[53px] gap-[var(--gap)] [--gap:1rem] md:[--gap:1.5rem] 2xl:[--gap:2.5rem]">
+    </div>
+
+  </section>
+
+
+
+  <!-- end section category -->
+
+  <!-- start swiper Recommended  -->
+  <section
+    class="swiper-recommended px-4 md:px-8 xl:px-16 2xl:px-[140px] pt-10 md:pt-14 xl:pt-20 2xl:pt-[97px] pb-10 md:pb-16 xl:pb-20 2xl:pb-[113px] mt-12 md:mt-16 xl:mt-20 2xl:mt-[100px] bg-[#9DCCFF]/20 ">
+    <div class="flex flex-row justify-between items-center">
+      <h2
+        class="text-lg md:text-2xl xl:text-3xl 2xl:text-[30px] font-medium text-[#252641] mb-6 md:mb-8 xl:mb-[47px] 2xl:mb-[56px]">
+        Recommended for you</h2>
+      <a class="text-sm md:text-base 2xl:text-[20px] text-[#49BBBD] font-bold" href="./search.html">See all</a>
+    </div>
+
+    <!-- start swiper2 -->
+    <div
+      class="swiper recommend-swiper pt-12 md:pt-14 xl:pt-[68px] 2xl:pt-[82px] pb-[70px] -mb-[70px] -mx-4 px-4 md:-mx-8 md:px-8 xl:-mx-12 xl:px-12">
+
+
+      <div class="swiper-wrapper swiper-wrapper-recommend !items-stretch"></div>
+
+      <div class="flex justify-end gap-2 mt-4 md:mt-6 xl:mt-8">
+        <button
+          class="recommend-prev w-7 h-7 md:w-8 md:h-8 2xl:w-10 2xl:h-10 rounded bg-[#7eccce] text-white flex items-center justify-center [&.swiper-button-disabled]:opacity-50">
+          <svg class="w-3 h-3 md:w-4 md:h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3">
+            <path d="M15 18l-6-6 6-6" />
+          </svg>
+        </button>
+        <button
+          class="recommend-next w-7 h-7 md:w-8 md:h-8 2xl:w-10 2xl:h-10 rounded bg-[#49BBBD] text-white flex items-center justify-center [&.swiper-button-disabled]:opacity-50">
+          <svg class="w-3 h-3 md:w-4 md:h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3">
+            <path d="M9 18l6-6-6-6" />
+          </svg>
+        </button>
+      </div>
+    </div>
+    <!-- end swiper2 -->
+  </section>
+  <!-- end swiper Recommended -->
 
 
 
 
 
 
-<!-- start section choice -->
-<!-- <div class="bg-white"></div> -->
+  <!-- start section choice -->
+  <!-- <div class="bg-white"></div> -->
 
-<section class="main-choice px-4 md:px-8 xl:px-16 2xl:px-[140px]   mt-12 md:mt-16 xl:mt-20 2xl:mt-[100px] ">
-  <div class="flex flex-row justify-between items-center">
-    <h2 class="text-lg md:text-2xl xl:text-3xl 2xl:text-[30px] font-medium text-[#252641]">Get choice of your course</h2>
-    <a class="text-sm md:text-base 2xl:text-[20px] text-[#49BBBD] font-bold cream:text-[#8A7564]" href="./search.html">See all</a>
-  </div>
+  <section class="main-choice px-4 md:px-8 xl:px-16 2xl:px-[140px]   mt-12 md:mt-16 xl:mt-20 2xl:mt-[100px] ">
+    <div class="flex flex-row justify-between items-center">
+      <h2 class="text-lg md:text-2xl xl:text-3xl 2xl:text-[30px] font-medium text-[#252641]">Get choice of your course
+      </h2>
+      <a class="text-sm md:text-base 2xl:text-[20px] text-[#49BBBD] font-bold cream:text-[#8A7564]"
+        href="./search.html">See all</a>
+    </div>
 
-  <!-- start swiper3 -->
-  <div class="swiper choice-swiper  ">
-
-
-<div class="swiper-wrapper swiper-wrapper-choice !items-stretch !pt-4 md:!pt-6 xl:!pt-9 2xl:!pt-[50px] pb-10 md:pb-16 xl:pb-20 2xl:pb-[113px]"></div>
-  </div>
-  <!-- end swiper3 -->
-</section>
-<!-- end swiper choice -->
+    <!-- start swiper3 -->
+    <div class="swiper choice-swiper  ">
 
 
+      <div
+        class="swiper-wrapper swiper-wrapper-choice !items-stretch !pt-4 md:!pt-6 xl:!pt-9 2xl:!pt-[50px] pb-10 md:pb-16 xl:pb-20 2xl:pb-[113px]">
+      </div>
+    </div>
+    <!-- end swiper3 -->
+  </section>
+  <!-- end swiper choice -->
 
-<section class="coaching px-4 md:px-8 xl:px-16 2xl:px-[120px] hover-3d">
-    <div class="flex flex-col bg-[#252641] dark:bg-[#0A0A0A]  items-center justify-around
+
+
+  <section class="coaching px-4 md:px-8 xl:px-16 2xl:px-[120px] hover-3d">
+    <div class="flex flex-col bg-[#252641] dark:bg-[#0A0A0A] cream:bg-[#2C1B12]  items-center justify-around
                 rounded-2xl md:rounded-3xl xl:rounded-[30px] 2xl:rounded-[37px]
                 px-4 md:px-8
                 pt-10 pb-12 md:pt-12 md:pb-14 xl:pt-16 xl:pb-[72px] 2xl:pt-[70px] 2xl:pb-[83px]
                 gap-4 md:gap-5 xl:gap-6 2xl:gap-[30px]
               dark:shadow-[0_0_0_1px_#ff1493,0_0_10px_#ff1493,0_0_30px_#ff149388,0_0_70px_#ff149344]">
 
-        <h4 class="text-xl md:text-2xl xl:text-3xl 2xl:text-[36px] text-[#ffffff] font-semibold text-center">
-            Online coaching lessons for remote learning.
-        </h4>
+      <h4 class="text-xl md:text-2xl xl:text-3xl 2xl:text-[36px] text-[#ffffff] font-semibold text-center">
+        Online coaching lessons for remote learning.
+      </h4>
 
-   <p class="text-sm md:text-base xl:text-xl 2xl:text-[24px] text-[#ffffff] text-center
+      <p class="text-sm md:text-base xl:text-xl 2xl:text-[24px] text-[#ffffff] text-center
           max-w-full md:max-w-[90%] 2xl:max-w-[80%]">
-    Join interactive live sessions, guided weekly practice and one-on-one mentor feedback to build real-world technical and career skills at your own pace, from anywhere.
-</p>
+        Join interactive live sessions, guided weekly practice and one-on-one mentor feedback to build real-world
+        technical and career skills at your own pace, from anywhere.
+      </p>
 
-        <a class="text-[#ffffff] bg-[#49BBBD] cream:bg-[#8A7564] dark:bg-transparent dark:border dark:border-[#00e5d4] hover:bg-[#7ECCCE] transition-colors rounded-lg 2xl:rounded-[12px]
+      <a class="text-[#ffffff] bg-[#49BBBD] cream:bg-[#8A7564] dark:bg-transparent dark:border dark:border-[#00e5d4] hover:bg-[#7ECCCE] transition-colors rounded-lg 2xl:rounded-[12px]
                   py-2 px-6 md:py-3 md:px-8 2xl:px-[40px]
                   text-sm md:text-base
-                  mt-4 md:mt-6 xl:mt-8 2xl:mt-[40px]"
-           href="">Start learning now</a>
+                  mt-4 md:mt-6 xl:mt-8 2xl:mt-[40px]" href="">Start learning now</a>
     </div>
-</section>
-<!-- start section development -->
+  </section>
+  <!-- start section development -->
 
 
-<section class="main-development  pt-10 md:pt-14 xl:pt-20 2xl:pt-[97px] pb-10 md:pb-16 xl:pb-20 2xl:pb-[113px] px-4! md:px-8! xl:px-16! 2xl:px-[140px]!  2xl:pe-[140px]!">
-  <div class="flex flex-row justify-between items-center ">
-    <h2 class="text-lg md:text-2xl xl:text-3xl 2xl:text-[30px] font-medium text-[#252641]">The course in personal development</h2>
-    <a class="text-sm md:text-base 2xl:text-[20px] text-[#49BBBD] font-bold" href="./search.html">See all</a>
-  </div>
-
-  <!-- start swiper4 -->
-  <div class="swiper development-swiper    pt-12 md:pt-14! xl:pt-[68px]! 2xl:pt-[82px]! pb-[70px]! -mb-[70px] -mx-4  md:-mx-8 ">
-
-
-<div class="swiper-wrapper swiper-wrapper-development !items-stretch"></div>
-  </div>
-  <!-- end swiper4 -->
-</section>
-<!-- end section development -->
-
-
-
-
-
-
-
-
-
-
-    <!-- start swiper Student are viewing  -->
-<section class="swiper-viewing px-4  md:px-8 xl:px-16 2xl:px-[140px] pt-10 md:pt-14 xl:pt-20 2xl:pt-[97px] pb-10 md:pb-16 xl:pb-20 2xl:pb-[113px] mt-12 md:mt-16 xl:mt-20 2xl:mt-[100px] bg-[#9DCCFF]/20 dark:bg-[#3EA0FF]/20 dark:border border-[#3EA0FF] ">
-  <div class="flex flex-row justify-between items-center">
-    <h2 class="text-lg md:text-2xl xl:text-3xl 2xl:text-[30px] font-medium text-[#252641]">Student are viewing</h2>
-    <a class="text-sm md:text-base 2xl:text-[20px] text-[#49BBBD] font-bold" href="./search.html">See all</a>
-  </div>
-
-  <!-- start swiper5 -->
-  <div class="swiper viewing-swiper mt-4 md:mt-6 xl:mt-9 2xl:mt-[50px]">
-
-
-
-
-<div class="swiper-wrapper swiper-wrapper-viewing !items-stretch"></div>
-
-
-
-
-
-    <div class="flex justify-end gap-2 mt-4 md:mt-6 xl:mt-8">
-      <button
-        class="viewing-prev w-7 h-7 md:w-8 md:h-8 2xl:w-10 2xl:h-10 rounded bg-[#7eccce] text-white flex items-center justify-center [&.swiper-button-disabled]:opacity-50">
-        <svg class="w-3 h-3 md:w-4 md:h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3">
-          <path d="M15 18l-6-6 6-6" />
-        </svg>
-      </button>
-      <button
-        class="viewing-next w-7 h-7 md:w-8 md:h-8 2xl:w-10 2xl:h-10 rounded bg-[#49BBBD] text-white flex items-center justify-center [&.swiper-button-disabled]:opacity-50">
-        <svg class="w-3 h-3 md:w-4 md:h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3">
-          <path d="M9 18l6-6-6-6" />
-        </svg>
-      </button>
+  <section
+    class="main-development  pt-10 md:pt-14 xl:pt-20 2xl:pt-[97px] pb-10 md:pb-16 xl:pb-20 2xl:pb-[113px] px-4! md:px-8! xl:px-16! 2xl:px-[140px]!  2xl:pe-[140px]!">
+    <div class="flex flex-row justify-between items-center ">
+      <h2 class="text-lg md:text-2xl xl:text-3xl 2xl:text-[30px] font-medium text-[#252641]">The course in personal
+        development</h2>
+      <a class="text-sm md:text-base 2xl:text-[20px] text-[#49BBBD] font-bold" href="./search.html">See all</a>
     </div>
+
+    <!-- start swiper4 -->
+    <div
+      class="swiper development-swiper    pt-12 md:pt-14! xl:pt-[68px]! 2xl:pt-[82px]! pb-[70px]! -mb-[70px] -mx-4  md:-mx-8 ">
+
+
+      <div class="swiper-wrapper swiper-wrapper-development !items-stretch"></div>
+    </div>
+    <!-- end swiper4 -->
+  </section>
+  <!-- end section development -->
+
+
+
+
+
+
+
+
+
+
+  <!-- start swiper Student are viewing  -->
+  <section
+    class="swiper-viewing px-4  md:px-8 xl:px-16 2xl:px-[140px] pt-10 md:pt-14 xl:pt-20 2xl:pt-[97px] pb-10 md:pb-16 xl:pb-20 2xl:pb-[113px] mt-12 md:mt-16 xl:mt-20 2xl:mt-[100px] bg-[#9DCCFF]/20 dark:bg-[#3EA0FF]/20 dark:border border-[#3EA0FF] ">
+    <div class="flex flex-row justify-between items-center">
+      <h2 class="text-lg md:text-2xl xl:text-3xl 2xl:text-[30px] font-medium text-[#252641]">Student are viewing</h2>
+      <a class="text-sm md:text-base 2xl:text-[20px] text-[#49BBBD] font-bold" href="./search.html">See all</a>
+    </div>
+
+    <!-- start swiper5 -->
+    <div class="swiper viewing-swiper mt-4 md:mt-6 xl:mt-9 2xl:mt-[50px]">
+
+
+
+
+      <div class="swiper-wrapper swiper-wrapper-viewing !items-stretch"></div>
+
+
+
+
+
+      <div class="flex justify-end gap-2 mt-4 md:mt-6 xl:mt-8">
+        <button
+          class="viewing-prev w-7 h-7 md:w-8 md:h-8 2xl:w-10 2xl:h-10 rounded bg-[#7eccce] text-white flex items-center justify-center [&.swiper-button-disabled]:opacity-50">
+          <svg class="w-3 h-3 md:w-4 md:h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3">
+            <path d="M15 18l-6-6 6-6" />
+          </svg>
+        </button>
+        <button
+          class="viewing-next w-7 h-7 md:w-8 md:h-8 2xl:w-10 2xl:h-10 rounded bg-[#49BBBD] text-white flex items-center justify-center [&.swiper-button-disabled]:opacity-50">
+          <svg class="w-3 h-3 md:w-4 md:h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3">
+            <path d="M9 18l6-6-6-6" />
+          </svg>
+        </button>
+      </div>
+    </div>
+    <!-- end swiper5 -->
+  </section>
+  <!-- end swiper viewing -->
+
+  <div id="footer-placeholder" class="mt-0"></div>
+
+
+
+
+
+
+
+<dialog id="history_modal" class="modal modal-bottom sm:modal-middle">
+  <div class="modal-box flex flex-col gap-4 md:max-w-2xl">
+    <h3 class="text-lg md:text-2xl font-bold">Learning History</h3>
+
+    <div class="flex flex-col gap-2 p-3 md:p-4 rounded-xl shadow">
+      <p class="text-sm md:text-base font-medium">AWS Certified Solutions Architect</p>
+      <progress class="progress progress-info w-full" value="5" max="7"></progress>
+      <span class="text-xs text-right">Lesson 5 of 7</span>
+    </div>
+
+    <div class="flex flex-col gap-2 p-3 md:p-4 rounded-xl shadow">
+      <p class="text-sm md:text-base font-medium">UI/UX Design Fundamentals</p>
+      <progress class="progress progress-info w-full" value="2" max="10"></progress>
+      <span class="text-xs text-right">Lesson 2 of 10</span>
+    </div>
+
+    <div class="flex flex-col gap-2 p-3 md:p-4 rounded-xl shadow">
+      <p class="text-sm md:text-base font-medium">JavaScript from Zero to Hero</p>
+      <progress class="progress progress-info w-full" value="8" max="12"></progress>
+      <span class="text-xs text-right">Lesson 8 of 12</span>
+    </div>
+
+    <form method="dialog" class="modal-action">
+      <button class="btn">Close</button>
+    </form>
   </div>
-  <!-- end swiper5 -->
-</section>
-<!-- end swiper viewing -->
+  <form method="dialog" class="modal-backdrop">
+    <button>close</button>
+  </form>
+</dialog>
 
-    <div id="footer-placeholder" class="mt-0"></div>
+  <script type="module"
+    src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092"
+    integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw=="
+    data-cf-beacon='{"version":"2024.11.0","token":"ec9a6c21600d4161aa74e6a2c77efad2","r":1,"spa":2}'
+    crossorigin="anonymous"></script>
 
-
-
-
-
-
-
-
-
-
-    <script type="module"
-        src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092"
-        integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw=="
-        data-cf-beacon='{"version":"2024.11.0","token":"ec9a6c21600d4161aa74e6a2c77efad2","r":1,"spa":2}'
-        crossorigin="anonymous"></script>
-
-    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
 
 
 
 
 
-    <script src="./assets/js/course.js"></script>
-<script src="./assets/js/footer.js"></script>
-<script src="./assets/js/header.js"></script>
+  <script src="./assets/js/course.js"></script>
+  <script src="./assets/js/footer.js"></script>
+  <script src="./assets/js/header.js"></script>
 
 </body>
 

@@ -25,9 +25,9 @@ let showeDetaswiperwelcom = () => {
       document.querySelector("div.swiper-wrapper").innerHTML += `
                     
 
-           <div class="swiper-slide h-auto">
-           <a href="./course-full-view.html">
-  <div class="h-full flex flex-col gap-2 md:gap-3 bg-white  rounded-[20px] p-3 md:p-4 2xl:p-5 shadow-[0_4px_20px_rgba(0,0,0,0.08)]">
+           <div class="swiper-slide h-auto!">
+<a href="./course-full-view.html" class="block h-full">
+  <div class="h-full flex! flex-col gap-2 md:gap-3 bg-white  rounded-[20px] p-3 md:p-4 2xl:p-5 shadow-[0_4px_20px_rgba(0,0,0,0.08)]">
 
     <img class="w-full rounded-xl aspect-[3/2] object-cover transition-all duration-500 ease-out hover:scale-105"
          src=${elem.image} alt="">
@@ -42,11 +42,10 @@ let showeDetaswiperwelcom = () => {
       <span class="text-xs md:text-sm 2xl:text-base text-[#252641]">Lina</span>
     </div>
 
-     <div class="w-full">
-    <progress class="progress progress-accent w-56" value="${elem.completed}" max="${elem.total}"></progress>
+<div class="w-full mt-auto">
 
-    <p class="text-[10px] md:text-xs text-right text-[#696984]">Lesson  ${elem.total} of  ${elem.completed}</p>
-
+<progress class="progress progress-accent w-full" value="${elem.completed}" max="${elem.total}"></progress>
+<p class="text-[10px] md:text-xs text-right text-[#696984]">Lesson ${elem.completed} of ${elem.total}</p>
     </div>
   </div>
       </a>
@@ -135,7 +134,7 @@ xml.response.forEach((elem)=>{
         </span>
       </div>
 
-      <h3 class="text-base md:text-lg 2xl:text-xl font-medium text-[#252641]">${elem.title}</h3>
+      <h3 class="text-base md:text-lg 2xl:text-xl font-medium text-[#252641] dark:text-[#f5f5f5]">${elem.title}</h3>
       <p class="text-xs md:text-sm 2xl:text-base text-[#696984] line-clamp-3">${elem.description}</p>
 
       <div class="mt-auto flex items-center justify-between">
@@ -228,13 +227,13 @@ xml.response.forEach((elem)=>{
         </span>
       </div>
 
-      <h3 class="text-base md:text-lg 2xl:text-xl font-medium text-[#252641]">${elem.title}</h3>
+      <h3 class="text-base md:text-lg 2xl:text-xl font-medium text-[#252641] dark:text-[#f5f5f5]">${elem.title}</h3>
       <p class="text-xs md:text-sm 2xl:text-base text-[#696984] line-clamp-3">${elem.description}</p>
 
       <div class="mt-auto flex items-center justify-between">
         <span class="flex items-center gap-2">
           <img class="w-6 h-6 md:w-7 md:h-7 2xl:w-9 2xl:h-9 rounded-full transition-all duration-500 ease-out hover:scale-105" src="${elem.teacherImage}" alt="${elem.teacher}">
-          <span class="text-xs md:text-sm 2xl:text-base text-[#252641]">${elem.teacher}</span>
+          <span class="text-xs md:text-sm 2xl:text-base text-[#252641] dark:text-[#f5f5f5]">${elem.teacher}</span>
         </span>
         <span class="flex items-baseline gap-2">
           <s class="text-[10px] md:text-xs 2xl:text-sm text-[#696984]">$${elem.oldPrice}</s>
@@ -315,7 +314,7 @@ xml.response.forEach((elem)=>{
         </span>
       </div>
 
-      <h3 class="text-base md:text-lg 2xl:text-xl font-medium text-[#252641]">${elem.title}</h3>
+      <h3 class="text-base md:text-lg 2xl:text-xl font-medium text-[#252641] dark:text-[#f5f5f5]">${elem.title}</h3>
       <p class="text-xs md:text-sm 2xl:text-base text-[#696984] line-clamp-3">${elem.description}</p>
 
       <div class="mt-auto flex items-center justify-between">

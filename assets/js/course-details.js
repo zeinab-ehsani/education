@@ -56,9 +56,9 @@ fetch("http://localhost:3000/allProducts")
             </div>
 
             <aside
-                class="relative z-10 order-first -mt-[70px] w-full shrink-0 self-center sm:-mt-[100px] md:w-[420px] lg:order-last lg:-mt-[160px] lg:w-[340px] lg:self-start xl:-mt-[240px] xl:w-[380px]">
+                class="relative z-10 order-first -mt-[70px] w-full shrink-0 self-center sm:-mt-[100px] md:w-[420px] lg:order-last lg:-mt-[160px] lg:w-[340px] lg:self-start xl:-mt-[240px] xl:w-[380px] ">
 
-                <div class="card w-full rounded-[20px] bg-white dark:bg-[#0A0A0A] p-3 shadow-sm xl:p-4">
+                <div class="card w-full border-0  rounded-[20px] bg-white dark:bg-[#0A0A0A] cream:bg-[#f5e9dc] p-3  xl:p-4">
 
                     <img id="course-img" src="${course.img}" alt="Course"
                         class="h-[160px] w-full rounded-[12px] object-cover md:h-[180px] xl:h-[200px] ">
@@ -185,7 +185,7 @@ const box = "rounded-[10px] bg-[#E1F1FF] p-5 sm:p-6 xl:p-8";
 
         const tabs = {
             overview: (c) => `
-    <div class="${box} dark:bg-[#0A0A0A]">
+    <div class="${box} dark:bg-[#0A0A0A] cream:bg-[#F5E9DC]">
       <h2 class="text-[22px] font-bold text-[#222] dark:text-white xl:text-2xl">Course Overview</h2>
       <p class="mt-4 text-[14px] leading-7 text-[#777] xl:text-base">${c.overview?.about || c.description}</p>
 
@@ -199,7 +199,7 @@ const box = "rounded-[10px] bg-[#E1F1FF] p-5 sm:p-6 xl:p-8";
       <div class="mt-4 flex flex-wrap gap-4 ">
         ${[["Category", c.category], ["Duration", c.duration], ["Language", c.language], ["Learning Type", c.learningType]]
                     .map(([k, v]) => `
-            <div class="rounded-lg bg-white dark:bg-[#1d232a] p-4">
+            <div class="rounded-lg bg-white dark:bg-[#1d232a] cream:bg-[#fffaf4] p-4">
               <p class="text-xs text-[#777]">${k}</p>
               <p class="mt-1 font-semibold">${v}</p>
             </div>`).join("")}
@@ -207,11 +207,11 @@ const box = "rounded-[10px] bg-[#E1F1FF] p-5 sm:p-6 xl:p-8";
     </div>`,
 
             curriculum: (c) => `
-    <div class="${box} dark:bg-[#0A0A0A]">
+    <div class="${box} dark:bg-[#0A0A0A] cream:bg-[#F5E9DC]">
       <h2 class="text-[22px] font-bold text-[#222] dark:text-white xl:text-2xl">Course Curriculum</h2>
       <div class="mt-6 flex flex-col gap-3">
         ${(c.curriculum || []).map((m, i) => `
-          <div class="flex flex-wrap items-center justify-between gap-2 rounded-lg bg-white dark:bg-[#1d232a] p-4">
+          <div class="flex flex-wrap items-center justify-between gap-2 rounded-lg bg-white dark:bg-[#1d232a] cream:bg-[#fffaf4] p-4">
             <h3 class="font-semibold text-[#222] dark:text-white ">${String(i + 1).padStart(2, "0")}. ${m.title}</h3>
             <p class="text-sm text-[#777]">${m.lessons} lessons · ${m.duration}</p>
           </div>`).join("")}
@@ -219,7 +219,7 @@ const box = "rounded-[10px] bg-[#E1F1FF] p-5 sm:p-6 xl:p-8";
     </div>`,
 
             instructor: (c) => `
-    <div class="${box} dark:bg-[#0A0A0A]">
+    <div class="${box} dark:bg-[#0A0A0A] cream:bg-[#F5E9DC]">
       <h2 class="text-[22px] font-bold text-[#222] dark:text-white xl:text-2xl">Instructor</h2>
       <div class="mt-6 flex flex-col items-start gap-4 sm:flex-row sm:items-center">
         <img src="${c.teacherImage}" alt="" class="h-20 w-20 rounded-full object-cover">
@@ -232,9 +232,9 @@ const box = "rounded-[10px] bg-[#E1F1FF] p-5 sm:p-6 xl:p-8";
     </div>`,
 
             reviews: (c) => `
-    <div class="${box} dark:bg-[#0A0A0A]">
+    <div class="${box} dark:bg-[#0A0A0A] cream:bg-[#F5E9DC]">
       <div class="flex flex-col gap-6 sm:flex-row sm:items-center">
-        <div class="rounded-lg bg-white dark:bg-[#1d232a] p-5 text-center">
+        <div class="rounded-lg bg-white cream:bg-[#fffaf4] dark:bg-[#1d232a] p-5 text-center">
           <p class="font-semibold text-[#777]">${c.rating?.average ?? 4} out of 5</p>
           <p class="mt-2 text-[#F6B100]">★★★★★</p>
         </div>
@@ -336,13 +336,13 @@ xml.response.forEach((elem)=>{
         </span>
       </div>
 
-      <h3 class="text-base md:text-lg 2xl:text-xl font-medium text-[#252641]">${elem.title}</h3>
+      <h3 class="text-base md:text-lg 2xl:text-xl font-medium text-[#252641] dark:text-[#E2E8F0]">${elem.title}</h3>
       <p class="text-xs md:text-sm 2xl:text-base text-[#696984] line-clamp-3">${elem.description}</p>
 
       <div class="mt-auto flex items-center justify-between">
         <span class="flex items-center gap-2">
           <img class="w-6 h-6 md:w-7 md:h-7 2xl:w-9 2xl:h-9 rounded-full transition-all duration-500 ease-out hover:scale-105" src="${elem.teacherImage}" alt="${elem.teacher}">
-          <span class="text-xs md:text-sm 2xl:text-base text-[#252641]">${elem.teacher}</span>
+          <span class="text-xs md:text-sm 2xl:text-base text-[#252641] dark:text-[#D1D5DB]">${elem.teacher}</span>
         </span>
         <span class="flex items-baseline gap-2">
           <s class="text-[10px] md:text-xs 2xl:text-sm text-[#696984]">$${elem.oldPrice}</s>
@@ -409,7 +409,7 @@ let showeDataoffers=()=>{
    style="background-image: url('${elem.img}');">
 
   <div class="flex h-full flex-col  bg-black/40 p-8 text-white lg:p-5 xl:p-6 2xl:p-10 ">
-    <span class="flex h-20 w-20 shrink-0 items-center justify-center rounded-[10px] bg-[#FF000099] text-[32px] font-semibold lg:h-14 lg:w-14 lg:text-2xl xl:h-16 xl:w-16 xl:text-[28px] 2xl:h-24 2xl:w-24 2xl:text-[40px]">${elem.count}%</span>
+    <span class="flex h-20 w-20 shrink-0 items-center justify-center rounded-[10px] bg-[#FF000099] cream:bg-[#fffaf4] cream:text-[#6F4E37] text-[32px] font-semibold lg:h-14 lg:w-14 lg:text-2xl xl:h-16 xl:w-16 xl:text-[28px] 2xl:h-24 2xl:w-24 2xl:text-[40px]">${elem.count}%</span>
     <p class="mt-6 text-xl font-semibold lg:mt-4 lg:text-base xl:mt-5 xl:text-lg 2xl:text-2xl mt-[20px]">${elem.title}</p>
     <p class="mt-2 line-clamp-4 text-sm lg:text-xs xl:text-[13px] 2xl:text-base">${elem.description}</p>
   </div>

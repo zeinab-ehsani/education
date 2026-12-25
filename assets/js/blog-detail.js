@@ -21,7 +21,7 @@ xml.onload=()=>{
 
   blog.tags.forEach((tag) => {
     document.querySelector("#detail-tags").innerHTML +=
-      `<span class="rounded-full bg-[#EBF5FF] px-4 py-1 text-xs md:text-sm text-[#696984]">${tag}</span>`
+      `<span class="rounded-full bg-[#EBF5FF] dark:shadow-[0_3px_6px_#FF149370,0_0_8px_#FF149340] dark:bg-[#0A0A0A] dark:dark:text-[#FF1493] dark:border-[#FF1493]/30 dark:border px-4 py-1 text-xs md:text-sm text-[#696984] cream:bg-[#6F4E37] cream:text-white">${tag}</span>`
   })
 }
 xml.onerror=()=>{

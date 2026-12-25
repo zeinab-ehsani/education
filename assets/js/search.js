@@ -47,7 +47,7 @@ function render(products){
       <div class="mt-auto flex items-center justify-between">
         <span class="flex items-center gap-2">
           <img class="w-6 h-6 md:w-7 md:h-7 2xl:w-9 2xl:h-9 rounded-full transition-all duration-500 ease-out hover:scale-105" src="${elem.teacherImage}" alt="${elem.teacher}">
-          <span class="text-xs md:text-sm 2xl:text-base text-[#252641]">${elem.teacher}</span>
+          <span class="text-xs md:text-sm 2xl:text-base text-[#252641] dark:text-gray-500">${elem.teacher}</span>
         </span>
         <span class="flex items-baseline gap-2">
           <s class="text-[10px] md:text-xs 2xl:text-sm text-[#696984] ">$${elem.oldPrice}</s>
@@ -143,13 +143,13 @@ xml.response.forEach((elem)=>{
         </span>
       </div>
 
-      <h3 class="text-base md:text-lg 2xl:text-xl font-medium text-[#252641]">${elem.title}</h3>
+      <h3 class="text-base md:text-lg 2xl:text-xl font-medium text-[#252641] dark:text-[#E6E7F0]">${elem.title}</h3>
       <p class="text-xs md:text-sm 2xl:text-base text-[#696984] line-clamp-3">${elem.description}</p>
 
       <div class="mt-auto flex items-center justify-between">
         <span class="flex items-center gap-2">
           <img class="w-6 h-6 md:w-7 md:h-7 2xl:w-9 2xl:h-9 rounded-full" src="${elem.teacherImage}" alt="${elem.teacher}">
-          <span class="text-xs md:text-sm 2xl:text-base text-[#252641]">${elem.teacher}</span>
+          <span class="text-xs md:text-sm 2xl:text-base text-[#252641] dark:text-gray-400">${elem.teacher}</span>
         </span>
         <span class="flex items-baseline gap-2">
           <s class="text-[10px] md:text-xs 2xl:text-sm text-[#696984]">$${elem.oldPrice}</s>
@@ -205,7 +205,7 @@ let showeDatatecher=()=>{
 
       <a href="${link}" class="block w-full max-w-sm sm:w-[calc(50%-0.75rem)] sm:max-w-none lg:w-[calc(33.333%-1rem)] ">
             <div
-                class="relative bg-white dark:bg-[#0A0A0A] cream:bg-[#F3EBDD]  cream:shadow-[0_8px_28px_rgba(31,41,55,0.08)]  px-4 pb-6 pt-[70px] text-center shadow-[0_0_4px_rgba(0,0,0,0.25)] md:px-6 md:pb-8 md:pt-20 xl:pt-[88px]">
+                class="relative bg-white dark:bg-[#041228] cream:bg-[#F3EBDD]  cream:shadow-[0_8px_28px_rgba(31,41,55,0.08)]  px-4 pb-6 pt-[70px] text-center shadow-[0_0_4px_rgba(0,0,0,0.25)] md:px-6 md:pb-8 md:pt-20 xl:pt-[88px]">
                 <img src=${elem.image} alt=${elem.name}
                     class="absolute left-1/2 top-0 h-[100px] w-[100px] -translate-x-1/2 -translate-y-1/2 object-cover md:h-[120px] md:w-[120px] xl:h-[138px] xl:w-[138px]" />
                 <h1 class="name-techer text-[24px] text-[#252641] dark:text-white font-medium cream:text-[#2C1B12]">${elem.name}</h1>
