@@ -81,7 +81,7 @@ let showeDetaCategory = () => {
       document.querySelector("div.category").innerHTML += `
   
 <a href="./search.html" class="card-category w-full sm:w-[calc((100%_-_var(--gap))/2)] lg:w-[calc((100%_-_3*var(--gap))/4)]
-            bg-white cream:bg-[#F3EBDD] dark:shadow-[0_0_0_1px_#ff1493,0_0_8px_#ff1493,0_0_20px_#ff149388,0_0_40px_#ff149344] rounded-[20px] flex flex-col justify-center items-center gap-2 md:gap-3 p-4 md:p-6 2xl:p-[30px] shadow text-center">
+            bg-white dark:bg-[#0A0A0A] cream:bg-[#F3EBDD] dark:shadow-[0_0_0_1px_#ff1493,0_0_8px_#ff1493,0_0_20px_#ff149388,0_0_40px_#ff149344] rounded-[20px] flex flex-col justify-center items-center gap-2 md:gap-3 p-4 md:p-6 2xl:p-[30px] shadow text-center">
 
   <div class="flex items-center justify-center rounded-[4px] w-14 h-14 md:w-[70px] md:h-[70px] xl:w-20 xl:h-20 2xl:w-[90px] 2xl:h-[90px]"
        style="background-color:${elem.color}">
@@ -114,7 +114,7 @@ xml.response.forEach((elem)=>{
   `
   
    <a href="./course-details.html?id=${elem.id}" class="swiper-slide h-auto swiper-slide !h-auto !flex">
-    <div class="h-full bg-white rounded-[20px] p-3 md:p-4 2xl:p-[18px] shadow-[0_4px_20px_rgba(0,0,0,0.08)] flex flex-col gap-2 md:gap-3">
+    <div class="h-full bg-white dark:bg-[#0A0A0A] rounded-[20px] p-3 md:p-4 2xl:p-[18px] shadow-[0_4px_20px_rgba(0,0,0,0.08)] flex flex-col gap-2 md:gap-3">
 
       <img class="w-full rounded-[15px] aspect-[4/3] object-cover transition-all duration-500 ease-out hover:scale-105" src="${elem.img}" alt="${elem.title}">
 

@@ -179,10 +179,10 @@ tabBtns.forEach((btn) => {
     btn.addEventListener("click", function () {
 
         tabBtns.forEach((b) => {
-            b.classList.remove("!bg-[#49BBBD]", "text-white")
+            b.classList.remove("!bg-[#49BBBD]", "!text-white")
         })
 
-        btn.classList.add("!bg-[#49BBBD]", "text-white")
+        btn.classList.add("!bg-[#49BBBD]", "!text-white")
 
         tabSections.forEach((section) => {
             section.classList.add("hidden")

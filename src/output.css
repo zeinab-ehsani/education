@@ -4700,6 +4700,9 @@
   .whitespace-nowrap {
     white-space: nowrap;
   }
+  .\!text-white {
+    color: var(--color-white) !important;
+  }
   @layer daisyui.l1.l2 {
     .progress-accent {
       color: var(--color-accent);
@@ -7606,6 +7609,9 @@
   }
   .dark\:bg-\[\#041228\]:where([data-theme=dark], [data-theme=dark] *) {
     background-color: #041228;
+  }
+  .dark\:bg-\[ecommended\]:where([data-theme=dark], [data-theme=dark] *) {
+    background-color: ecommended;
   }
   .dark\:bg-black:where([data-theme=dark], [data-theme=dark] *) {
     background-color: var(--color-black);
